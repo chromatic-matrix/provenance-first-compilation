@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Conflict Record",
+  "type": "object",
+  "required": [
+    "id",
+    "topic",
+    "positions"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "topic": {
+      "type": "string"
+    },
+    "positions": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "value",
+          "source_id"
+        ],
+        "properties": {
+          "value": {
+            "type": "string"
+          },
+          "source_id": {
+            "type": "string"
+          },
+          "anchor": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "resolution": {
+      "const": null,
+      "description": "Never silently resolved; null by design"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Execution Ledger Entry",
+  "type": "object",
+  "required": [
+    "run_id",
+    "timestamp",
+    "specialist",
+    "inputs_hash",
+    "outputs_hash",
+    "status"
+  ],
+  "properties": {
+    "run_id": {
+      "type": "string"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "specialist": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "inputs_hash": {
+      "type": "string"
+    },
+    "outputs_hash": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "complete",
+        "blocked",
+        "failed"
+      ]
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Secrets — never commit (privacy firewall)
+*.key
+*.pem
+.env
+.env.*
+credentials*
+*secret*
+id_rsa*
+
+# Private/personal material — never commit
+*private*
+*natal*
+*personal*
+
+# Build / temp
+__pycache__/
+node_modules/
+dist/
+*.zip
+*.log
+tmp/

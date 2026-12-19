@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Provenance Edge",
+  "type": "object",
+  "required": [
+    "id",
+    "subject",
+    "relation",
+    "object",
+    "epistemic_tag",
+    "provenance"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "subject": {
+      "type": "string"
+    },
+    "relation": {
+      "type": "string"
+    },
+    "object": {
+      "type": "string"
+    },
+    "epistemic_tag": {
+      "enum": [
+        "empirical",
+        "computational",
+        "historical",
+        "symbolic",
+        "ritual",
+        "speculative"
+      ]
+    },
+    "tradition": {
+      "type": "string"
+    },
+    "variant_group": {
+      "type": "string"
+    },
+    "verified_state": {
+      "enum": [
+        "source_extracted",
+        "combinatorial",
+        "pending_verification",
+        "verified"
+      ]
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "source_id"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string"
+        },
+        "anchor": {
+          "type": "string",
+          "description": "page/chapter/table"
+        },
+        "edition": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
