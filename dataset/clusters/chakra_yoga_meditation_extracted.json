@@ -1,0 +1,1856 @@
+{
+ "cluster": "T",
+ "title": "Chakra / Yoga / Meditation / Tantra",
+ "generated": "2026-12-19",
+ "index_matches": 236,
+ "book_format_matches": 213,
+ "unique_titles_after_dedupe_approx": 104,
+ "sources_read": [
+  {
+   "file": "[Vedanta Philosophy] Swami Vivekananda - Raja Yoga (1920).md",
+   "role": "classical raja yoga / eight limbs / nadi-kundalini",
+   "words": 66165
+  },
+  {
+   "file": "HOLISTIC - Anodea Judith - Wheels of Life_ A Users Guide to the Chakra System (2002, Llewellyn Publications) - libgen.li.md",
+   "role": "modern seven-chakra system, petals, koshas",
+   "words": 108113
+  },
+  {
+   "file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "role": "encyclopedic: modern 7, traditional tattva, Tibetan 4, Incan 9, Cayce 7",
+   "words": 319189
+  },
+  {
+   "file": "Advanced_Yoga_Practices_eBook.md",
+   "role": "practice system: spinal breathing, twice-daily pacing",
+   "words": 250075
+  },
+  {
+   "file": "Sri_Swami_Sivananda_-_The_Science_Of_Pranayama_cd2_id1325886092_size785.md",
+   "role": "pranayama ratios, nadis, five pranas, shat-chakra",
+   "words": 37248
+  },
+  {
+   "file": "Modern Tantra Donald Michael Kraig  2015.md",
+   "role": "tantra: 6+1, koshas, planets, stones, yantra pairs",
+   "words": 156584
+  },
+  {
+   "file": "A Meditator's Practice Guide to - Culadasa.md",
+   "role": "meditation stage taxonomy (10 stages)",
+   "words": 29996
+  },
+  {
+   "file": "COMPLETE BOOK Llewellyns Complete Book of Meditation a Comprehensive Guide to Effective Techniques for Calming Your Mind and Spirit.md",
+   "role": "meditation technique taxonomy + chakra chapters",
+   "words": 118123
+  },
+  {
+   "file": "Serpent+Rising+The+Kundalini+Compendium.md",
+   "role": "kundalini compendium claims, granthis, orientation",
+   "words": 248753
+  },
+  {
+   "file": "76381810-Egyptian-Yoga-Vol-1-the-Philosophy-of-E-Muata-Ashby.md",
+   "role": "Egyptian/Kamitan yoga taxonomy, seven centers",
+   "words": 117769
+  },
+  {
+   "file": "Mind Your Breathing - The Yogi’s Handbook with 37 Pranayama Exercises.md",
+   "role": "37 pranayama exercise taxonomy",
+   "words": 30150
+  },
+  {
+   "file": "Phil_Hine_-_Aspects_of_Tantra_cd2_id1670495288_size312.md",
+   "role": "tantra count variants, literalism critique",
+   "words": 14432
+  }
+ ],
+ "ocr_queue": [
+  {
+   "file": "MahasiSayadaw-TheSatipatthanaVipassanaMeditation.md",
+   "reason": "114 PDF pages, no extracted text (scanned) - downloaded, verified empty, not mined"
+  },
+  {
+   "file": "David_Frawley_Mantra_Yoga_and_Primal.pdf",
+   "reason": "PDF-only in index; already on ledger OCR queue"
+  },
+  {
+   "file": "Gertrud Hirschi - Mudras, Yoga in Your Hand.pdf",
+   "reason": "PDF-only mudra title, not downloaded this wave"
+  },
+  {
+   "file": "x chakras.pdf",
+   "reason": "PDF-only, unidentified, not downloaded this wave"
+  },
+  {
+   "file": "Kundalini-An-Occult-Experience-by-G.-S.-Arundale-1938-LightWarriorsLegion.pdf",
+   "reason": "PDF-only, not downloaded this wave"
+  }
+ ],
+ "records": [
+  {
+   "id": "T001",
+   "category": "chakra",
+   "scheme": "Dale modern Hindu seven (pocket snapshot)",
+   "name": "Muladhara",
+   "attributes": {
+    "order": 1,
+    "location": "hips",
+    "endocrine_gland_claim": "adrenals",
+    "color": "red",
+    "bija": "Lam",
+    "element": "earth",
+    "sense": "smell/nose"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.64-67 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "safety_label": "gland/anatomy mapping is author claim, not empirical anatomy"
+  },
+  {
+   "id": "T002",
+   "category": "chakra",
+   "scheme": "Dale modern Hindu seven (pocket snapshot)",
+   "name": "Svadhisthana",
+   "attributes": {
+    "order": 2,
+    "location": "abdomen",
+    "endocrine_gland_claim": "ovaries or testes",
+    "color": "orange",
+    "bija": "Vam",
+    "element": "water",
+    "sense": "taste/tongue"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.64-67 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "safety_label": "gland/anatomy mapping is author claim, not empirical anatomy"
+  },
+  {
+   "id": "T003",
+   "category": "chakra",
+   "scheme": "Dale modern Hindu seven (pocket snapshot)",
+   "name": "Manipura",
+   "attributes": {
+    "order": 3,
+    "location": "solar plexus",
+    "endocrine_gland_claim": "pancreas",
+    "color": "yellow",
+    "bija": "Ram",
+    "element": "fire",
+    "sense": "sight/eyes"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.64-67 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "safety_label": "gland/anatomy mapping is author claim, not empirical anatomy"
+  },
+  {
+   "id": "T004",
+   "category": "chakra",
+   "scheme": "Dale modern Hindu seven (pocket snapshot)",
+   "name": "Anahata",
+   "attributes": {
+    "order": 4,
+    "location": "heart",
+    "endocrine_gland_claim": "heart (thymus listed in physical functions)",
+    "color": "green",
+    "bija": "Yam",
+    "element": "air",
+    "sense": "touch/skin"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.64-67 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "safety_label": "gland/anatomy mapping is author claim, not empirical anatomy"
+  },
+  {
+   "id": "T005",
+   "category": "chakra",
+   "scheme": "Dale modern Hindu seven (pocket snapshot)",
+   "name": "Vishuddha",
+   "attributes": {
+    "order": 5,
+    "location": "throat",
+    "endocrine_gland_claim": "thyroid",
+    "color": "blue",
+    "bija": "Ham",
+    "element": "akasha/ether",
+    "sense": "hearing/ears"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.64-67 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "safety_label": "gland/anatomy mapping is author claim, not empirical anatomy"
+  },
+  {
+   "id": "T006",
+   "category": "chakra",
+   "scheme": "Dale modern Hindu seven (pocket snapshot)",
+   "name": "Ajna",
+   "attributes": {
+    "order": 6,
+    "location": "forehead",
+    "endocrine_gland_claim": "pituitary",
+    "color": "purple",
+    "bija": "Om",
+    "element": "light",
+    "sense": null
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.64-67 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "safety_label": "gland/anatomy mapping is author claim, not empirical anatomy"
+  },
+  {
+   "id": "T007",
+   "category": "chakra",
+   "scheme": "Dale modern Hindu seven (pocket snapshot)",
+   "name": "Sahasrara",
+   "attributes": {
+    "order": 7,
+    "location": "top of head",
+    "endocrine_gland_claim": "pineal",
+    "color": "white",
+    "bija": "Visarga (breathing sound)",
+    "element": null,
+    "sense": null
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.64-67 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "safety_label": "gland/anatomy mapping is author claim, not empirical anatomy"
+  },
+  {
+   "id": "T008",
+   "category": "chakra",
+   "scheme": "Dale traditional Hindu component parts (tattva layer)",
+   "name": "Muladhara",
+   "attributes": {
+    "order": 1,
+    "gross_element": "earth",
+    "subtle_element_tanmatra": "attraction/smell",
+    "element_color": "yellow",
+    "bija": "Lam",
+    "petals": 4,
+    "sound_carrier": "elephant (Airavata)",
+    "deity_association": "Indra (bija association)"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "p.130 (PDF p.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "T009",
+   "category": "chakra",
+   "scheme": "Dale traditional Hindu component parts (tattva layer)",
+   "name": "Svadhisthana",
+   "attributes": {
+    "order": 2,
+    "gross_element": "water",
+    "subtle_element_tanmatra": "attraction/taste",
+    "element_color": "transparent/white/light blue (color of water)",
+    "bija": "Vam",
+    "petals": 6,
+    "sound_carrier": "makara (crocodile)",
+    "deity_association": "Varuna"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "p.145 (PDF p.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "T010",
+   "category": "chakra",
+   "scheme": "Dale traditional Hindu component parts (tattva layer)",
+   "name": "Manipura",
+   "attributes": {
+    "order": 3,
+    "gross_element": "fire",
+    "subtle_element_tanmatra": "form/sight",
+    "element_color": "fire red",
+    "bija": "Ram",
+    "petals": 10,
+    "sound_carrier": "ram",
+    "deity_association": "Agni"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "p.161 (PDF p.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "T011",
+   "category": "chakra",
+   "scheme": "Dale traditional Hindu component parts (tattva layer)",
+   "name": "Anahata",
+   "attributes": {
+    "order": 4,
+    "gross_element": "air",
+    "subtle_element_tanmatra": "impact/touch",
+    "element_color": "colorless/gray/tepid green; 12 vermillion petals; smoke-gray lotus",
+    "bija": "Yam",
+    "petals": 12,
+    "sound_carrier": "black antelope/gazelle",
+    "deity_association": "Vayu; Ishana; Kakini Shakti"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "p.177 (PDF p.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "T012",
+   "category": "chakra",
+   "scheme": "Dale traditional Hindu component parts (tattva layer)",
+   "name": "Vishuddha",
+   "attributes": {
+    "order": 5,
+    "gross_element": "ether/akasha",
+    "subtle_element_tanmatra": "vibration/sound",
+    "element_color": "smoky purple",
+    "bija": "Ham",
+    "petals": 16,
+    "sound_carrier": "elephant Airavata",
+    "deity_association": "Indra association"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "p.194 (PDF p.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "T013",
+   "category": "chakra",
+   "scheme": "Dale traditional Hindu component parts (tattva layer)",
+   "name": "Ajna",
+   "attributes": {
+    "order": 6,
+    "gross_element": "light",
+    "subtle_element_tanmatra": "supreme element (all elements present)",
+    "element_color": "transparent; white moon-like lotus",
+    "bija": "Om",
+    "petals": 2,
+    "sound_carrier": "black antelope (when assigned)",
+    "deity_association": "Shiva (ham, left petal) / Shakti (ksham, right petal)"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "p.214 (PDF p.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "T014",
+   "category": "chakra",
+   "scheme": "Dale traditional Hindu component parts (tattva layer)",
+   "name": "Sahasrara",
+   "attributes": {
+    "order": 7,
+    "gross_element": null,
+    "subtle_element_tanmatra": null,
+    "element_color": "none associated; white/rainbow thousand-petal lotus, ~20 layers x ~50",
+    "bija": "Visarga",
+    "petals": 1000,
+    "sound_carrier": "bindu motion",
+    "deity_association": null
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "p.245 (PDF p.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "T015",
+   "category": "chakra",
+   "scheme": "Tibetan four vital chakras (as reported by Dale)",
+   "name": "Mahasukha/Svabhavika (Great Bliss)",
+   "attributes": {
+    "location": "head",
+    "spokes": 32,
+    "shape": "triangular",
+    "color": "white",
+    "activity": "physical/waking",
+    "deities": "wrathful deities"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.716-717 (PDF pp.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "T016",
+   "category": "chakra",
+   "scheme": "Tibetan four vital chakras (as reported by Dale)",
+   "name": "Sambhoga (Enjoyment)",
+   "attributes": {
+    "location": "throat",
+    "spokes": 16,
+    "shape": "circular",
+    "color": "red",
+    "activity": "talking/dreaming",
+    "deities": "wise deities"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.716-717 (PDF pp.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "T017",
+   "category": "chakra",
+   "scheme": "Tibetan four vital chakras (as reported by Dale)",
+   "name": "Dharma",
+   "attributes": {
+    "location": "heart",
+    "spokes": 8,
+    "shape": "circular",
+    "color": "white",
+    "activity": "mental/sleeping",
+    "deities": "peaceful deities"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.716-717 (PDF pp.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "T018",
+   "category": "chakra",
+   "scheme": "Tibetan four vital chakras (as reported by Dale)",
+   "name": "Nirmana (Transformation/Manifesting)",
+   "attributes": {
+    "location": "navel",
+    "spokes": 64,
+    "shape": "triangular",
+    "color": "red",
+    "activity": "procreation/creative power",
+    "deities": null
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.716-717 (PDF pp.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "T019",
+   "category": "chakra",
+   "scheme": "Incan nine pukios (Villoldo via Dale)",
+   "name": "First Pukio",
+   "attributes": {
+    "order": 1,
+    "color": "red",
+    "element": "earth",
+    "gland_claim": "ovaries/testes",
+    "archetype": "serpent",
+    "in_body": true
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.875-879 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T020",
+   "category": "chakra",
+   "scheme": "Incan nine pukios (Villoldo via Dale)",
+   "name": "Second Pukio",
+   "attributes": {
+    "order": 2,
+    "color": "orange",
+    "element": "water",
+    "gland_claim": "adrenals",
+    "archetype": "jaguar",
+    "in_body": true
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.875-879 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T021",
+   "category": "chakra",
+   "scheme": "Incan nine pukios (Villoldo via Dale)",
+   "name": "Third Pukio",
+   "attributes": {
+    "order": 3,
+    "color": "yellow",
+    "element": "fire",
+    "gland_claim": "pancreas",
+    "archetype": "hummingbird",
+    "in_body": true
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.875-879 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T022",
+   "category": "chakra",
+   "scheme": "Incan nine pukios (Villoldo via Dale)",
+   "name": "Fourth Pukio",
+   "attributes": {
+    "order": 4,
+    "color": "green",
+    "element": "air",
+    "gland_claim": "thymus",
+    "archetype": "condor",
+    "in_body": true
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.875-879 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T023",
+   "category": "chakra",
+   "scheme": "Incan nine pukios (Villoldo via Dale)",
+   "name": "Fifth Pukio",
+   "attributes": {
+    "order": 5,
+    "color": "blue (light blue in archetype list)",
+    "element": "light",
+    "gland_claim": "thyroid/parathyroid",
+    "archetype": "Huascar",
+    "in_body": true
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.875-879 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T024",
+   "category": "chakra",
+   "scheme": "Incan nine pukios (Villoldo via Dale)",
+   "name": "Sixth Pukio",
+   "attributes": {
+    "order": 6,
+    "color": "indigo",
+    "element": "pure light",
+    "gland_claim": "pituitary",
+    "archetype": "Quetzalcoatl",
+    "in_body": true
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.875-879 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T025",
+   "category": "chakra",
+   "scheme": "Incan nine pukios (Villoldo via Dale)",
+   "name": "Seventh Pukio",
+   "attributes": {
+    "order": 7,
+    "color": "violet",
+    "element": "pure energy",
+    "gland_claim": "pineal",
+    "archetype": "Pachakuti",
+    "in_body": true
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.875-879 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T026",
+   "category": "chakra",
+   "scheme": "Incan nine pukios (Villoldo via Dale)",
+   "name": "Eighth Pukio",
+   "attributes": {
+    "order": 8,
+    "color": "gold",
+    "element": "soul",
+    "gland_claim": null,
+    "archetype": null,
+    "in_body": false
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.875-879 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T027",
+   "category": "chakra",
+   "scheme": "Incan nine pukios (Villoldo via Dale)",
+   "name": "Ninth Pukio",
+   "attributes": {
+    "order": 9,
+    "color": "translucent white light",
+    "element": "spirit",
+    "gland_claim": null,
+    "archetype": null,
+    "in_body": false
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.875-879 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T028",
+   "category": "chakra",
+   "scheme": "Edgar Cayce seven (Dale synthesis; note 6th/7th gland order reversed vs pocket scheme)",
+   "name": "First",
+   "attributes": {
+    "order": 1,
+    "location": "root/base of spine",
+    "gland_claim": "ovaries/testes; pelvic plexus L4",
+    "color": "red",
+    "element": "earth",
+    "musical_note": "Do",
+    "planet": "Saturn",
+    "church_of_revelation": "Ephesus"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.970-973 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T029",
+   "category": "chakra",
+   "scheme": "Edgar Cayce seven (Dale synthesis; note 6th/7th gland order reversed vs pocket scheme)",
+   "name": "Second",
+   "attributes": {
+    "order": 2,
+    "location": "navel; hypogastric/pelvic plexus L4",
+    "gland_claim": "Leydig cells (author summary)",
+    "color": "orange",
+    "element": "water",
+    "musical_note": "Re",
+    "planet": "Neptune",
+    "church_of_revelation": "Smyrna"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.970-973 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T030",
+   "category": "chakra",
+   "scheme": "Edgar Cayce seven (Dale synthesis; note 6th/7th gland order reversed vs pocket scheme)",
+   "name": "Third",
+   "attributes": {
+    "order": 3,
+    "location": "solar plexus; epigastric plexus T9",
+    "gland_claim": "adrenals",
+    "color": "yellow",
+    "element": "fire",
+    "musical_note": "Mi",
+    "planet": "Mars",
+    "church_of_revelation": "Pergamos"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.970-973 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T031",
+   "category": "chakra",
+   "scheme": "Edgar Cayce seven (Dale synthesis; note 6th/7th gland order reversed vs pocket scheme)",
+   "name": "Fourth",
+   "attributes": {
+    "order": 4,
+    "location": "heart; cardiac plexus T4",
+    "gland_claim": "thymus",
+    "color": "green",
+    "element": "air",
+    "musical_note": "Fa",
+    "planet": "Venus",
+    "church_of_revelation": "Thyatira (spelled Thyratira in text)"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.970-973 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T032",
+   "category": "chakra",
+   "scheme": "Edgar Cayce seven (Dale synthesis; note 6th/7th gland order reversed vs pocket scheme)",
+   "name": "Fifth",
+   "attributes": {
+    "order": 5,
+    "location": "throat; pharyngeal/cervical plexus C3",
+    "gland_claim": "thyroid",
+    "color": "gray or blue",
+    "element": "ether",
+    "musical_note": "So",
+    "planet": "Uranus",
+    "church_of_revelation": "Sardis"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.970-973 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T033",
+   "category": "chakra",
+   "scheme": "Edgar Cayce seven (Dale synthesis; note 6th/7th gland order reversed vs pocket scheme)",
+   "name": "Sixth",
+   "attributes": {
+    "order": 6,
+    "location": "pineal",
+    "gland_claim": "pineal",
+    "color": "indigo or purple",
+    "element": "cloud (vibration of water)",
+    "musical_note": "La",
+    "planet": "Mercury",
+    "church_of_revelation": "Philadelphia"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.970-973 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T034",
+   "category": "chakra",
+   "scheme": "Edgar Cayce seven (Dale synthesis; note 6th/7th gland order reversed vs pocket scheme)",
+   "name": "Seventh",
+   "attributes": {
+    "order": 7,
+    "location": "forehead",
+    "gland_claim": "pituitary",
+    "color": "violet",
+    "element": null,
+    "musical_note": "Ti",
+    "planet": "Jupiter",
+    "church_of_revelation": "Laodicea"
+   },
+   "source_file": "COMPLETE BOOK - Llewellyn's Complete Book of Chakra - Cyndi Dale.md",
+   "location": "pp.970-973 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T035",
+   "category": "chakra_scheme",
+   "scheme": "Judith Wheels of Life seven",
+   "name": "petal sequence and colors",
+   "attributes": {
+    "petals_base_to_crown": [
+     4,
+     6,
+     10,
+     12,
+     16,
+     2,
+     1000
+    ],
+    "colors_noted": {
+     "Muladhara": "deep vibrant red",
+     "Svadhisthana": "orange (visualization)",
+     "Vishuddha": "bright cerulean blue",
+     "Ajna": "deep indigo blue"
+    },
+    "note": "six centers plus Sahasrara per cited Serpent Power; some systems reverse 6th/7th glands (pineal 7th, pituitary 6th)"
+   },
+   "source_file": "HOLISTIC - Anodea Judith - Wheels of Life_ A Users Guide to the Chakra System (2002, Llewellyn Publications) - libgen.li.md",
+   "location": "pp.52,60,92-93,107,159,324,405 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "T036",
+   "category": "kosha",
+   "scheme": "Judith five koshas",
+   "name": "kosha list",
+   "attributes": {
+    "order_outer_to_inner_or_listed": [
+     "annamayakosha (physical)",
+     "pranamayakosha (energy)",
+     "manamayakosha (mind)",
+     "vijnanamayakosha (wisdom)",
+     "anandamayakosha (bliss)"
+    ]
+   },
+   "source_file": "HOLISTIC - Anodea Judith - Wheels of Life_ A Users Guide to the Chakra System (2002, Llewellyn Publications) - libgen.li.md",
+   "location": "p.93 (PDF p.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "T037",
+   "category": "chakra_scheme",
+   "scheme": "Kraig Modern Tantra count variants",
+   "name": "3 / 5 / 6 / 6+1 / 7 / 8+ / 547",
+   "attributes": {
+    "original_three": [
+     "genital",
+     "heart",
+     "crown"
+    ],
+    "preferred": "6+1 (six in/near body + crown above head)",
+    "other_counts_reported": [
+     3,
+     5,
+     6,
+     7,
+     "8 or more",
+     547
+    ],
+    "minor_chakra_locations": [
+     "back of head",
+     "palms",
+     "soles of feet"
+    ]
+   },
+   "source_file": "Modern Tantra Donald Michael Kraig  2015.md",
+   "location": "ch.11, pp.375-378 (PDF pp.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T038",
+   "category": "chakra",
+   "scheme": "Kraig 6+1",
+   "name": "Muladhara",
+   "attributes": {
+    "order": 1,
+    "element": "earth",
+    "location": "base of spine/perineum",
+    "planetary_ruler": "Mars",
+    "stones": [
+     "black tourmaline",
+     "hematite",
+     "obsidian",
+     "smoky quartz",
+     "tiger's-eye"
+    ],
+    "memory_cue": "I am"
+   },
+   "source_file": "Modern Tantra Donald Michael Kraig  2015.md",
+   "location": "ch.11, pp.378-379 approx (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "T039",
+   "category": "chakra",
+   "scheme": "Kraig 6+1",
+   "name": "Svadisthana",
+   "attributes": {
+    "order": 2,
+    "element": "water",
+    "location": "genitals/lower back/lower abdomen",
+    "planetary_ruler": "Sun",
+    "stones": [
+     "bloodstone",
+     "carnelian",
+     "red garnet",
+     "ruby"
+    ],
+    "memory_cue": "I feel"
+   },
+   "source_file": "Modern Tantra Donald Michael Kraig  2015.md",
+   "location": "ch.11, pp.379-380 approx (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "T040",
+   "category": "chakra",
+   "scheme": "Kraig 6+1",
+   "name": "Manipura",
+   "attributes": {
+    "order": 3,
+    "element": "fire",
+    "location": "abdomen/solar plexus",
+    "planetary_ruler": "Venus",
+    "stones": [
+     "aragonite",
+     "citrine",
+     "golden calcite",
+     "rutilated quartz"
+    ],
+    "memory_cue": "I do"
+   },
+   "source_file": "Modern Tantra Donald Michael Kraig  2015.md",
+   "location": "ch.11, pp.380-381 approx (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "T041",
+   "category": "chakra",
+   "scheme": "Kraig 6+1",
+   "name": "Anahata",
+   "attributes": {
+    "order": 4,
+    "element": "air",
+    "location": "heart",
+    "planetary_ruler": "Mercury",
+    "stones": [
+     "pink calcite",
+     "rose quartz"
+    ],
+    "memory_cue": "I love"
+   },
+   "source_file": "Modern Tantra Donald Michael Kraig  2015.md",
+   "location": "ch.11, pp.381-382 approx (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "T042",
+   "category": "chakra",
+   "scheme": "Kraig 6+1",
+   "name": "Vishuddha",
+   "attributes": {
+    "order": 5,
+    "element": "ether",
+    "location": "throat/neck",
+    "planetary_ruler": "Moon",
+    "stones": [
+     "angelite",
+     "aquamarine",
+     "blue lace agate",
+     "chrysocolla",
+     "larimar",
+     "turquoise"
+    ],
+    "memory_cue": "I communicate"
+   },
+   "source_file": "Modern Tantra Donald Michael Kraig  2015.md",
+   "location": "ch.11, pp.382-383 approx (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "T043",
+   "category": "chakra",
+   "scheme": "Kraig 6+1",
+   "name": "Ajna",
+   "attributes": {
+    "order": 6,
+    "element": "light",
+    "location": "between eyebrows (brow line center)",
+    "planetary_ruler": "Saturn",
+    "stones": [
+     "amethyst",
+     "azurite",
+     "charoite",
+     "kyanite",
+     "lapis",
+     "sodalite",
+     "moss agate"
+    ],
+    "memory_cue": "I see"
+   },
+   "source_file": "Modern Tantra Donald Michael Kraig  2015.md",
+   "location": "ch.11, pp.383-384 approx (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "T044",
+   "category": "chakra",
+   "scheme": "Kraig 6+1",
+   "name": "Sahasrara",
+   "attributes": {
+    "order": 7,
+    "element": "energy",
+    "location": "top of head / above head",
+    "planetary_ruler": "not captured in sampled pages",
+    "stones": [
+     "diamond or moldavite",
+     "amber"
+    ],
+    "memory_cue": "thousandfold (name gloss)"
+   },
+   "source_file": "Modern Tantra Donald Michael Kraig  2015.md",
+   "location": "ch.11, pp.384-385 approx (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "safety_label": "fasting suggested for crown in source; label only, medical caution"
+  },
+  {
+   "id": "T045",
+   "category": "kosha",
+   "scheme": "Kraig five koshas (inner to outer as presented)",
+   "name": "kosha order",
+   "attributes": {
+    "order_inner_to_outer": [
+     "anandamaya (bliss)",
+     "vijnanamaya (intellect)",
+     "manomaya (mind)",
+     "pranamaya (energy/breath)",
+     "annamaya (physical/food)"
+    ],
+    "pranamaya_associations_claimed": [
+     "respiratory",
+     "circulatory",
+     "endocrine"
+    ]
+   },
+   "source_file": "Modern Tantra Donald Michael Kraig  2015.md",
+   "location": "ch.11, pp.365-374 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T046",
+   "category": "tantra_yantra",
+   "scheme": "Kraig Sri Vidya / Dasha Mahavidya yantra set",
+   "name": "deity-yantra pairs listed in illustrations",
+   "attributes": {
+    "pairs": [
+     [
+      "Kali",
+      "Kali Yantra"
+     ],
+     [
+      "Tara",
+      "Tara Yantra"
+     ],
+     [
+      "Tripura Sundari",
+      "Sri Yantra"
+     ],
+     [
+      "Bhuvaneshvari",
+      "Bhuvaneshvari Yantra"
+     ],
+     [
+      "Chhinnamasta",
+      "Chhinnamasta Yantra"
+     ],
+     [
+      "Bhairavi",
+      "Bhairavi Yantra"
+     ],
+     [
+      "Dhumavati",
+      "Dhumavati Yantra"
+     ],
+     [
+      "Bagalamukhi",
+      "Bagalamukhi Yantra"
+     ],
+     [
+      "Matangi",
+      "Matangi Yantra"
+     ],
+     [
+      "Kamala",
+      "Kamala Yantra"
+     ]
+    ],
+    "sri_yantra_color_layers_noted": [
+     "yellow periphery",
+     "blue sixteen-petal lotus",
+     "red eight-petal lotus"
+    ]
+   },
+   "source_file": "Modern Tantra Donald Michael Kraig  2015.md",
+   "location": "illustrations list, pp.15-16 (PDF pp.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "T047",
+   "category": "yoga_limbs",
+   "scheme": "Patanjali eight limbs via Vivekananda",
+   "name": "ashtanga eight steps",
+   "attributes": {
+    "limbs": [
+     "Yama",
+     "Niyama",
+     "Asana",
+     "Pranayama",
+     "Pratyahara",
+     "Dharana",
+     "Dhyana",
+     "Samadhi"
+    ],
+    "yama": [
+     "non-killing",
+     "truthfulness",
+     "non-stealing",
+     "continence",
+     "non-receiving of gifts"
+    ],
+    "niyama": [
+     "cleanliness",
+     "contentment",
+     "mortification",
+     "study",
+     "self-surrender to God"
+    ]
+   },
+   "source_file": "[Vedanta Philosophy] Swami Vivekananda - Raja Yoga (1920).md",
+   "location": "ch.II p.39; Yoga Aphorisms II.29-30 p.201 (PDF pp.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "T048",
+   "category": "nadi_prana",
+   "scheme": "Vivekananda spinal currents",
+   "name": "Ida/Pingala/Sushumna/Kundalini",
+   "attributes": {
+    "ida": "left current",
+    "pingala": "right current",
+    "sushumna": "central hollow canal",
+    "kundalini": "coiled power at lower end (Muladhara); rises centre to centre",
+    "spaces": [
+     "Mahakasha (great space)",
+     "Chittakasha (mental space)",
+     "Chidakasha (knowledge space)"
+    ]
+   },
+   "source_file": "[Vedanta Philosophy] Swami Vivekananda - Raja Yoga (1920).md",
+   "location": "ch.IV, pp.69-76 (PDF pp.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T049",
+   "category": "nadi_prana",
+   "scheme": "Sivananda five pranas",
+   "name": "pancha prana",
+   "attributes": {
+    "pranas": [
+     "Prana (heart seat)",
+     "Apana",
+     "Samana",
+     "Udana",
+     "Vyana"
+    ],
+    "chief": [
+     "Prana",
+     "Apana"
+    ]
+   },
+   "source_file": "Sri_Swami_Sivananda_-_The_Science_Of_Pranayama_cd2_id1325886092_size785.md",
+   "location": "p.11 (PDF p.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "T050",
+   "category": "nadi_prana",
+   "scheme": "Sivananda nadi census",
+   "name": "72,000 / 72 / 10 nadis",
+   "attributes": {
+    "total_claimed": 72000,
+    "commonly_known": 72,
+    "ten_chief": [
+     "Ida",
+     "Pingala",
+     "Sushumna",
+     "Gandhari",
+     "Hastijihva",
+     "Pusa",
+     "Yusasvini",
+     "Alambusa",
+     "Kuhuh",
+     "Sankhini"
+    ],
+    "origin": "Kanda (egg-shaped, above genitals below navel)",
+    "devatas": {
+     "Ida": "Moon",
+     "Pingala": "Sun",
+     "Sushumna": "Agni"
+    },
+    "nostril_cycle_claim": "breath alternates nostrils approx hourly"
+   },
+   "source_file": "Sri_Swami_Sivananda_-_The_Science_Of_Pranayama_cd2_id1325886092_size785.md",
+   "location": "pp.14-15 (PDF pp.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T051",
+   "category": "chakra_scheme",
+   "scheme": "Sivananda shat-chakra plexus mapping (tentative in source)",
+   "name": "six chakras + Sahasrara",
+   "attributes": {
+    "plexus_mapping_claim": {
+     "Muladhara": "sacral plexus",
+     "Svadhishthana": "prostatic plexus",
+     "Manipura": "solar plexus",
+     "Anahata": "cardiac plexus",
+     "Visuddha": "laryngeal plexus",
+     "Ajna": "cavernous plexus",
+     "Sahasrara": "top of head (thousand-petalled lotus)"
+    },
+    "kundalini_coils": 3.5
+   },
+   "source_file": "Sri_Swami_Sivananda_-_The_Science_Of_Pranayama_cd2_id1325886092_size785.md",
+   "location": "pp.15-16 (PDF pp.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "safety_label": "anatomical correspondence presented tentatively in source; do not present as empirical anatomy"
+  },
+  {
+   "id": "T052",
+   "category": "pranayama",
+   "scheme": "Sivananda nadi-shuddhi ratio",
+   "name": "puraka:kumbhaka:rechaka = 16:64:32 matras",
+   "attributes": {
+    "ratio": [
+     1,
+     4,
+     2
+    ],
+    "matras": {
+     "inhale_ida": 16,
+     "retain": 64,
+     "exhale": 32
+    },
+    "letter_meditation": {
+     "inhale": "A",
+     "retain": "U",
+     "exhale": "M"
+    },
+    "schedule_claims": [
+     "80 retentions/day at 4 junctions (sunrise/midday/sunset/midnight)",
+     "nadis purified within 3 months (source claim)"
+    ]
+   },
+   "source_file": "Sri_Swami_Sivananda_-_The_Science_Of_Pranayama_cd2_id1325886092_size785.md",
+   "location": "pp.16-17 (PDF pp.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL",
+    "SPECULATIVE"
+   ],
+   "safety_label": "SAFETY LABEL: prolonged breath retention (kumbhaka) - advanced practice, label only in app"
+  },
+  {
+   "id": "T053",
+   "category": "pranayama",
+   "scheme": "Sivananda breath-length by tattva",
+   "name": "exhalation length in finger-breadths",
+   "attributes": {
+    "lengths": {
+     "Prithvi/earth": 12,
+     "Apas/water": 16,
+     "Tejas/fire": 4,
+     "Vayu/air": 8,
+     "Akasa/ether": 0
+    },
+    "matra": "approx 1 second (source)",
+    "target_count_claim": "80 per sitting x 4 sittings = 320/day"
+   },
+   "source_file": "Sri_Swami_Sivananda_-_The_Science_Of_Pranayama_cd2_id1325886092_size785.md",
+   "location": "p.38 (PDF p.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL",
+    "SPECULATIVE"
+   ],
+   "safety_label": "SAFETY LABEL: high-volume retention counts are historical claims, not app instructions"
+  },
+  {
+   "id": "T054",
+   "category": "chakra_scheme",
+   "scheme": "Advanced Yoga Practices seven (informational; not practice focus)",
+   "name": "seven locations",
+   "attributes": {
+    "chakras": [
+     [
+      "Muladhara",
+      "perineum"
+     ],
+     [
+      "Svadisthana",
+      "internal reproductive organs"
+     ],
+     [
+      "Manipura",
+      "navel/solar plexus"
+     ],
+     [
+      "Anahata",
+      "heart"
+     ],
+     [
+      "Vishuddhi",
+      "throat"
+     ],
+     [
+      "Ajna",
+      "third eye/brow (implied by spinal breathing circuit)"
+     ],
+     [
+      "Sahasrara",
+      "crown (implied)"
+     ]
+    ],
+    "stance": "chakras influenced indirectly via meditation/pranayama; direct focus discouraged as distraction"
+   },
+   "source_file": "Advanced_Yoga_Practices_eBook.md",
+   "location": "Lesson 47 addition, pp.80-81 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "T055",
+   "category": "pranayama",
+   "scheme": "AYP spinal breathing",
+   "name": "root-to-third-eye attention circuit",
+   "attributes": {
+    "circuit": "attention cycles between root/perineum and third eye with breath",
+    "frequency": "twice daily (source system)",
+    "root_practices_named": [
+     "mulabandha/asvini",
+     "siddhasana"
+    ],
+    "pacing_claim": "little practice twice daily superior to infrequent excessive practice; binge practice hazardous (source warning)"
+   },
+   "source_file": "Advanced_Yoga_Practices_eBook.md",
+   "location": "Lessons 41,47,148,156; pp.80-82,275 (PDF pp.)",
+   "epistemic_tags": [
+    "RITUAL",
+    "SPECULATIVE"
+   ],
+   "safety_label": "SAFETY LABEL: source itself warns against excessive/binge pranayama"
+  },
+  {
+   "id": "T056",
+   "category": "meditation",
+   "scheme": "Culadasa (TMI) ten stages",
+   "name": "stage taxonomy",
+   "attributes": {
+    "stages": [
+     "1 Establishing a Practice",
+     "2 Interrupted Attention / Overcoming Mind-Wandering",
+     "3 Extended Attention / Overcoming Forgetting",
+     "4 Continuous Attention / Overcoming Gross Distraction and Strong Dullness",
+     "5 Overcoming Subtle Dullness and Increasing Mindfulness",
+     "6 Subduing Subtle Distractions",
+     "7 Exclusive Attention and Unifying the Mind",
+     "8 Mental Pliancy and Pacifying the Senses",
+     "9 Mental and Physical Pliancy and Calming the Intensity of Meditative Joy",
+     "10 Tranquility and Equanimity (title truncated in sampled TOC)"
+    ],
+    "tools_named": [
+     "Six-Point Preparation",
+     "Four-Step Transition",
+     "counting ten breaths (stage 1-2 gate)",
+     "whole-body jhana (absorption)"
+    ]
+   },
+   "source_file": "A Meditator's Practice Guide to - Culadasa.md",
+   "location": "TOC p.2; Stage One pp.8,30; absorption p.136 (PDF pp.)",
+   "epistemic_tags": [
+    "RITUAL",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T057",
+   "category": "meditation",
+   "scheme": "Llewellyn Complete Book of Meditation taxonomy",
+   "name": "technique list",
+   "attributes": {
+    "chakra_chapters": [
+     "root",
+     "sacral",
+     "solar plexus",
+     "heart",
+     "throat",
+     "brow",
+     "crown"
+    ],
+    "techniques": [
+     "Mindfulness of Breathing",
+     "Walking Meditation",
+     "Standing Meditation",
+     "Body Scan",
+     "Zazen",
+     "Inner Smile",
+     "Mystic Rose",
+     "Expansion of Positive Feelings",
+     "Forest Bathing",
+     "Breathing into Your Sex Organs",
+     "Mountain Meditation",
+     "I Am Meditation",
+     "Sufi Whirling",
+     "Vase Breathing",
+     "Kumbhaka",
+     "Inner Cave of the Heart",
+     "Loving-Kindness",
+     "Tonglen",
+     "Prayer of the Heart",
+     "Dhikr",
+     "Aum Meditation",
+     "Center of Sound",
+     "Kirtan Kriya",
+     "Meditation on the Inner Sound",
+     "Hitbodedut",
+     "Koan",
+     "Who Am I",
+     "Sri Yantra",
+     "Deity Yoga",
+     "Darkness Meditation",
+     "Empty Body and Subtle Body Visualizations",
+     "Kriya Yoga",
+     "Dzogchen",
+     "Mahamudra",
+     "Latihan"
+    ]
+   },
+   "source_file": "COMPLETE BOOK Llewellyns Complete Book of Meditation a Comprehensive Guide to Effective Techniques for Calming Your Mind and Spirit.md",
+   "location": "contents pp.6-9 (PDF pp.)",
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "safety_label": "SAFETY LABEL: kumbhaka/vase breathing/darkness retreat items are labels only; source disclaimer advises medical/professional guidance"
+  },
+  {
+   "id": "T058",
+   "category": "pranayama",
+   "scheme": "Mind Your Breathing 37 exercises",
+   "name": "exercise taxonomy",
+   "attributes": {
+    "count": 37,
+    "exercises": [
+     "Dheerga Swasam (deep)",
+     "Pranava (Om chanting)",
+     "Anuloma Viloma (alternate nostril)",
+     "Viloma (stepped alternate nostril)",
+     "Chandra Nadi (left nostril)",
+     "Surya Nadi (right nostril)",
+     "Thirumoolar Pranayama",
+     "Kukriya (panting)",
+     "Kapalabhati",
+     "Bhastrika (bellows)",
+     "Agnisara Kriya",
+     "Sudharsana Chakra Kriya",
+     "Thee Moochu (breath of fire)",
+     "Ujjayi",
+     "Bhramari (humming bee)",
+     "Savithri (rectangular)",
+     "Sama Vritti (balanced)",
+     "Vishama Vritti (1:2)",
+     "Nan Madi Moochu (four part)",
+     "Padi Moochu (multistep)",
+     "Pongu Moochu (fountain)",
+     "Ahavoli Moochu (illuminating heart)",
+     "Pidari Marga Moochu (back route)",
+     "Puyal Moochu (storm)",
+     "Mandhira Moochu (mantra)",
+     "Sheetali",
+     "Sheetkari",
+     "Sithan Pokku Moochu",
+     "Vizhi Nokku Moochu (gaze-controlled)",
+     "Sadhura Moochu (square)",
+     "Sundara Chakra Pranayama",
+     "Karuvur Sithar Pranayama",
+     "Karai Moochu (crying)",
+     "Kottavi Moochu (yawning)",
+     "Thantha Moochu (tooth)",
+     "Kireeda Moochu (crown chakra churn)",
+     "166 Mathirai Moochu (166 count)"
+    ],
+    "breath_rate_claim": "approx 15/min = 21,600/day"
+   },
+   "source_file": "Mind Your Breathing - The Yogi’s Handbook with 37 Pranayama Exercises.md",
+   "location": "contents pp.5-7; intro p.21 (PDF pp.)",
+   "epistemic_tags": [
+    "RITUAL",
+    "SPECULATIVE"
+   ],
+   "safety_label": "SAFETY LABEL: kapalabhati/bhastrika/fire-breath/retention variants - label only in app"
+  },
+  {
+   "id": "T059",
+   "category": "yoga_limbs",
+   "scheme": "Ashby Egyptian Yoga discipline taxonomy",
+   "name": "yoga forms",
+   "attributes": {
+    "forms": [
+     "Yoga of Wisdom (Kamitan-Rekh / Jnana)",
+     "Yoga of Devotional Love (Kamitan-Ushet / Bhakti)",
+     "Yoga of Meditation",
+     "Physical Postures Yoga",
+     "Yoga of Selfless Action (Kamitan-Maat / Karma)",
+     "Tantric Yoga",
+     "Serpent Power Yoga (Kamitan-Uraeus / Kundalini)"
+    ],
+    "seven_centers_claim": "seven rays = seven powers = seven energy centers (chakras)",
+    "religion_steps": [
+     "receiving the myth",
+     "practicing the rituals",
+     "(third step in source diagram)"
+    ]
+   },
+   "source_file": "76381810-Egyptian-Yoga-Vol-1-the-Philosophy-of-E-Muata-Ashby.md",
+   "location": "pp.5,54,56,100 (PDF pp.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "T060",
+   "category": "nadi_prana",
+   "scheme": "Serpent Rising kundalini circuit claims",
+   "name": "72,000 nadis / three granthis / orientation",
+   "attributes": {
+    "nadis_claimed": 72000,
+    "granthis": 3,
+    "orientation_claim": "middle chakras radiate horizontally; Sahasrara and Muladhara project vertically",
+    "path": "Muladhara -> Sushumna -> Sahasrara; partial risings (e.g. to Anahata) distinguished from full awakening",
+    "correspondence_claim": "Malkuth <-> Muladhara/earth (author synthesis)"
+   },
+   "source_file": "Serpent+Rising+The+Kundalini+Compendium.md",
+   "location": "pp.26,47,56-57,60,79-81 (PDF pp.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE",
+    "RITUAL"
+   ],
+   "safety_label": "SAFETY LABEL: spontaneous/traumatic/drug-triggered awakening discussed in source; app must not induce"
+  },
+  {
+   "id": "T061",
+   "category": "chakra_scheme",
+   "scheme": "Hine count variants and literalism critique",
+   "name": "6 / 7 / 9 / 11; 960 vs 1000 petals",
+   "attributes": {
+    "counts_in_tantric_texts_reported": [
+     6,
+     7,
+     9,
+     11
+    ],
+    "petal_conflict": {
+     "tantric_texts": "1000 (metaphor for great magnitude, per Woodroffe)",
+     "Leadbeater": "960 (claimed literal count)"
+    },
+    "ganesha_association": "guardian of Muladhara (earth); at least 32 popular forms reported"
+   },
+   "source_file": "Phil_Hine_-_Aspects_of_Tantra_cd2_id1670495288_size312.md",
+   "location": "pp.4,9 (PDF pp.)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "T062",
+   "category": "conflict",
+   "scheme": "preserved rival schemes",
+   "name": "chakra count",
+   "attributes": {
+    "description": "3 (Kraig original) vs 4 (Tibetan vital) vs 5/6 (Kraig/Hine/Sivananda shat) vs 6+1 (Kraig) vs 7 (Dale/Judith/AYP/Cayce) vs 9 (Incan pukios/Hine) vs 11 (Hine) vs 547 (Kraig citing Soul Searchers)"
+   },
+   "source_file": "multiple (see scheme records above)",
+   "location": "cross-source",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "T063",
+   "category": "conflict",
+   "scheme": "preserved rival schemes",
+   "name": "root color",
+   "attributes": {
+    "description": "red (Dale pocket/Judith/Incan/Cayce) vs yellow element-color (Dale traditional tattva)"
+   },
+   "source_file": "multiple (see scheme records above)",
+   "location": "cross-source",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "T064",
+   "category": "conflict",
+   "scheme": "preserved rival schemes",
+   "name": "sacral color",
+   "attributes": {
+    "description": "orange (modern) vs transparent/white/light-blue element color, vermillion petals (Dale traditional)"
+   },
+   "source_file": "multiple (see scheme records above)",
+   "location": "cross-source",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "T065",
+   "category": "conflict",
+   "scheme": "preserved rival schemes",
+   "name": "solar color",
+   "attributes": {
+    "description": "yellow (modern) vs fire-red element color, blue petals (Dale traditional Manipura)"
+   },
+   "source_file": "multiple (see scheme records above)",
+   "location": "cross-source",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "T066",
+   "category": "conflict",
+   "scheme": "preserved rival schemes",
+   "name": "heart color",
+   "attributes": {
+    "description": "green (modern) vs colorless/gray/tepid-green element, vermillion petals, smoke-gray lotus (Dale traditional)"
+   },
+   "source_file": "multiple (see scheme records above)",
+   "location": "cross-source",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "T067",
+   "category": "conflict",
+   "scheme": "preserved rival schemes",
+   "name": "throat color",
+   "attributes": {
+    "description": "blue (modern/Judith cerulean) vs smoky purple element/petals (Dale traditional) vs gray-or-blue (Cayce)"
+   },
+   "source_file": "multiple (see scheme records above)",
+   "location": "cross-source",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "T068",
+   "category": "conflict",
+   "scheme": "preserved rival schemes",
+   "name": "brow color/gland",
+   "attributes": {
+    "description": "purple+pituitary (Dale pocket) vs indigo (Judith/Incan) vs indigo/purple+pineal (Cayce 6th) vs transparent/white lotus (Dale traditional)"
+   },
+   "source_file": "multiple (see scheme records above)",
+   "location": "cross-source",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "T069",
+   "category": "conflict",
+   "scheme": "preserved rival schemes",
+   "name": "crown color/gland",
+   "attributes": {
+    "description": "white+pineal (Dale pocket) vs violet+pituitary (Cayce 7th) vs violet+pineal (Incan 7th) vs gold 8th / translucent-white 9th (Incan)"
+   },
+   "source_file": "multiple (see scheme records above)",
+   "location": "cross-source",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "T070",
+   "category": "conflict",
+   "scheme": "preserved rival schemes",
+   "name": "root gland",
+   "attributes": {
+    "description": "adrenals (Dale pocket) vs ovaries/testes (Cayce/Incan) ; sacral: ovaries/testes (Dale) vs adrenals (Incan 2nd) vs Leydig cells (Cayce)"
+   },
+   "source_file": "multiple (see scheme records above)",
+   "location": "cross-source",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "T071",
+   "category": "conflict",
+   "scheme": "preserved rival schemes",
+   "name": "planet rulers",
+   "attributes": {
+    "description": "Kraig: Mars/Sun/Venus/Mercury/Moon/Saturn vs Cayce: Saturn/Neptune/Mars/Venus/Uranus/Mercury/Jupiter - no overlap except none in same position"
+   },
+   "source_file": "multiple (see scheme records above)",
+   "location": "cross-source",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "T072",
+   "category": "conflict",
+   "scheme": "preserved rival schemes",
+   "name": "sahasrara petals",
+   "attributes": {
+    "description": "1000 symbolic (Judith/Dale/Sivananda) vs 960 literal claim (Leadbeater via Hine)"
+   },
+   "source_file": "multiple (see scheme records above)",
+   "location": "cross-source",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "T073",
+   "category": "conflict",
+   "scheme": "preserved rival schemes",
+   "name": "location granularity",
+   "attributes": {
+    "description": "hips/abdomen (Dale pocket) vs perineum/genitals (Kraig/AYP) vs navel (Cayce 2nd, Tibetan Nirmana) for lower centres"
+   },
+   "source_file": "multiple (see scheme records above)",
+   "location": "cross-source",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  }
+ ],
+ "counts": {
+  "records": 73,
+  "sources_read": 12
+ }
+}

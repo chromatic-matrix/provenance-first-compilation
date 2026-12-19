@@ -1,0 +1,721 @@
+{
+ "cluster": "J_SOUND",
+ "mined": "2026-12-18",
+ "note": "Page refs are PDF/markdown page markers in Drive editions. Structured facts only; no prose copied. Rival schemes preserved, never merged.",
+ "index_search": {
+  "items": 117706,
+  "filename_hits_pdf_md": {
+   "cymatic": 0,
+   "solfeggio": 0,
+   "binaural": 0,
+   "kepler": 0,
+   "overtone": 0,
+   "acoustic": 0,
+   "harmonic": 5,
+   "music": 9,
+   "sound": 18,
+   "mantra": 16,
+   "frequency": 8,
+   "vibrat": 4,
+   "resonance": 2,
+   "chakra": 32
+  }
+ },
+ "sources": [
+  {
+   "title": "Sound Healing for Beginners (Goldman)",
+   "status": "mined",
+   "pages": "~289"
+  },
+  {
+   "title": "John Opsopaus - Greek Esoteric Music Theory / Elements",
+   "status": "mined"
+  },
+  {
+   "title": "Ted Andrews - Music Therapy for Non-Musicians",
+   "status": "mined"
+  },
+  {
+   "title": "Ted Andrews - The Healer's Manual (vibrational therapies)",
+   "status": "mined"
+  },
+  {
+   "title": "Chakra Mantra Magick (Kadmon)",
+   "status": "mined"
+  },
+  {
+   "title": "Lily Cushman - A Little Bit of Mantras",
+   "status": "mined",
+   "pages": 62
+  },
+  {
+   "title": "Pt Shriram Sharma Acharya - Eternity of Sound and Science of Mantras",
+   "status": "mined (OCR-noisy)"
+  },
+  {
+   "title": "Donald Tyson - Incantation and Enchantments",
+   "status": "mined (vowel chapters)"
+  },
+  {
+   "title": "Damon Brand - The Magic of Music and Angels",
+   "status": "mined",
+   "pages": 29
+  },
+  {
+   "title": "Crystal Resonance (Selman)",
+   "status": "mined (color schema only; no Hz)"
+  },
+  {
+   "title": "Nelson - Viking Magick Chants",
+   "status": "skimmed; deity-purpose chant list, no counts/tempi"
+  },
+  {
+   "title": "02_HERMETIC_AUDIO_SOUND_AND_LITURGY_FOUNDRY.md (Tony-authored spec)",
+   "status": "mined"
+  },
+  {
+   "title": "Sacred Sound Music Prompt (Tony-authored)",
+   "status": "mined"
+  },
+  {
+   "title": "David Frawley - Mantra Yoga and Primal Sound",
+   "status": "BLOCKED scanned PDF, 200pp, no text layer, no OCR tool available"
+  },
+  {
+   "title": "Raymond Buckland - Magick of Chant-o-Matics",
+   "status": "BLOCKED scanned PDF, 116pp, no text layer"
+  },
+  {
+   "title": "Harmonic Alchemy / Signal Protocol",
+   "status": "checked, excluded: self-healing/signal content, not music theory"
+  },
+  {
+   "title": "HarmonicsCharts.pdf",
+   "status": "EXCLUDED privacy: personal harmonic chart, deleted from scratch, not used"
+  },
+  {
+   "title": "Scales.md (Scales of Ma'at)",
+   "status": "excluded false positive, not musical scales"
+  }
+ ],
+ "empirical_acoustics": {
+  "tag": "empirical",
+  "source": "Goldman pp.40-47,101",
+  "human_hearing_hz": [
+   20,
+   20000
+  ],
+  "piano_range_hz": [
+   27.5,
+   4186
+  ],
+  "voice_fundamental_hz": {
+   "male": [
+    120,
+    150
+   ],
+   "female": [
+    210,
+    240
+   ]
+  },
+  "harmonic_series": "overtones at integer multiples of fundamental (100,200,300,400... Hz example); timbre = harmonic mixture",
+  "sympathetic_resonance": "identical-frequency tuning forks resonate; mismatched (100 vs 120 Hz) do not",
+  "binaural_beat": "perceived beat = |f1-f2|; examples 100+108 Hz -> 8 Hz, 100+104 -> 4 Hz (p.101); entrainment efficacy = speculative, beat percept = empirical",
+  "brainwave_bands_hz": {
+   "delta": [
+    0.5,
+    3
+   ],
+   "theta": [
+    4,
+    7
+   ],
+   "alpha": [
+    8,
+    13
+   ],
+   "beta": [
+    14,
+    20
+   ]
+  },
+  "brainwave_tag": "empirical bands; state correspondences symbolic/speculative",
+  "cymatics": "Hans Jenny: vibrated steel plate + water/pastes/liquids/plastics -> frequency-dependent standing-wave forms (Goldman, cymatics section). No mode table in Drive books."
+ },
+ "pythagorean_ratios": {
+  "tag": "mathematical/historical",
+  "source": "Opsopaus pp.22-23 (pdf pp.27-28)",
+  "fixed_notes": "12-9-8-6",
+  "octave": "2:1 (12:6)",
+  "fifth": "3:2 (12:8, 9:6)",
+  "fourth": "4:3 (12:9, 8:6)",
+  "whole_tone": "9:8",
+  "pythagorean_semitone_remainder": "256:243",
+  "archytas_tetrachord_rival": [
+   "9:8",
+   "8:7",
+   "28:27"
+  ],
+  "note": "Archytas division preserved as rival to Pythagorean diatonic"
+ },
+ "planet_tone_schemes_RIVAL_PRESERVED": [
+  {
+   "scheme": "Opsopaus / Aristides Quintilianus Greater Perfect System, lower octave",
+   "tag": "historical/symbolic",
+   "source": "Opsopaus pdf pp.7-8",
+   "note_vowel_planet": [
+    [
+     "A",
+     "E (epsilon)",
+     "Moon"
+    ],
+    [
+     "B",
+     "A (alpha)",
+     "Mercury"
+    ],
+    [
+     "C",
+     "E-with-circumflex (eta)",
+     "Venus"
+    ],
+    [
+     "D",
+     "O (omicron)",
+     "Sun"
+    ],
+    [
+     "E",
+     "A (alpha)",
+     "Mars"
+    ],
+    [
+     "F",
+     "E (eta)",
+     "Jupiter"
+    ],
+    [
+     "G",
+     "O (omicron)",
+     "Saturn"
+    ],
+    [
+     "a",
+     "E (epsilon)",
+     "Moon (octave)"
+    ]
+   ],
+   "upper_octave_rival": "same order ascending (Barker) vs mirror Moon-to-Saturn descending (Aristides ambiguity) - both recorded in source, unresolved",
+   "absolute_pitch": "explicitly uncertain; A=Proslambanomenos is editorial convention"
+  },
+  {
+   "scheme": "Tyson / Ptolemaic vowel order",
+   "tag": "historical/symbolic",
+   "source": "Tyson pp.31-38",
+   "vowel_planet": [
+    [
+     "Alpha",
+     "Moon"
+    ],
+    [
+     "Epsilon",
+     "Mercury"
+    ],
+    [
+     "Eta",
+     "Venus"
+    ],
+    [
+     "Iota",
+     "Sun"
+    ],
+    [
+     "Omicron",
+     "Mars"
+    ],
+    [
+     "Upsilon",
+     "Jupiter"
+    ],
+    [
+     "Omega",
+     "Saturn"
+    ]
+   ],
+   "pronunciation": {
+    "Alpha": "ah",
+    "Epsilon": "eh",
+    "Eta": "ay",
+    "Iota": "ee",
+    "Omicron": "aw",
+    "Upsilon": "ou",
+    "Omega": "oh"
+   },
+   "planet_colors": {
+    "Moon": "silver/light grey",
+    "Mercury": "orange",
+    "Venus": "green",
+    "Sun": "gold/yellow",
+    "Mars": "red",
+    "Jupiter": "blue",
+    "Saturn": "black/dark grey"
+   },
+   "practice_schema": "7x7 rotated vowel square; 1 breath per row, 1 beat per vowel, 7 repetitions of square, ~6 rest breaths between (ritual tag); flashing (complementary) colors for letters vs ground"
+  },
+  {
+   "scheme": "Opsopaus Seven Harmoniai (mode-day-planet)",
+   "tag": "historical/symbolic",
+   "source": "Opsopaus pdf p.28",
+   "rows": [
+    [
+     "Hypodoristi",
+     "a",
+     "VI",
+     "Moon",
+     "Monday"
+    ],
+    [
+     "Doristi",
+     "E",
+     "III",
+     "Mars",
+     "Tuesday"
+    ],
+    [
+     "Mixolydisti",
+     "B",
+     "VII",
+     "Mercury",
+     "Wednesday"
+    ],
+    [
+     "Phrygisti",
+     "D",
+     "II",
+     "Sun",
+     "Sunday"
+    ],
+    [
+     "Lydisti",
+     "C",
+     "I",
+     "Venus",
+     "Friday"
+    ],
+    [
+     "Hypolydisti",
+     "F",
+     "IV",
+     "Jupiter",
+     "Thursday"
+    ],
+    [
+     "Hypophrygisti",
+     "G",
+     "V",
+     "Saturn",
+     "Saturday"
+    ]
+   ],
+   "structure": "lower Fourth + upper Fifth (STT+TSTT) vs hypo- forms reversed (TSTT+STT); successive days' foundation notes follow circle of fifths A-E-B-F-C-G-D-A; Dynamic Middle = note A in C-major frame"
+  },
+  {
+   "scheme": "Opsopaus Eight Modes (medieval, rival naming)",
+   "tag": "historical/symbolic",
+   "source": "Opsopaus pdf p.31",
+   "rows": [
+    [
+     "I Dorian",
+     "Water",
+     "Phlegmatic",
+     "Sun",
+     "D"
+    ],
+    [
+     "II Hypodorian",
+     "Water",
+     "Phlegmatic (less)",
+     "Moon",
+     "A"
+    ],
+    [
+     "III Phrygian",
+     "Fire",
+     "Choleric",
+     "Mars",
+     "E"
+    ],
+    [
+     "IV Hypophrygian",
+     "Fire",
+     "Choleric (less)",
+     "Mercury",
+     "B"
+    ],
+    [
+     "V Lydian",
+     "Air",
+     "Sanguine",
+     "Jupiter",
+     "F"
+    ],
+    [
+     "VI Hypolydian",
+     "Air",
+     "Sanguine (less)",
+     "Venus",
+     "C"
+    ],
+    [
+     "VII Mixolydian",
+     "Earth",
+     "Melancholic",
+     "Saturn",
+     "G"
+    ],
+    [
+     "VIII Hypermixolydian",
+     "Earth",
+     "Melancholic (less)",
+     "Stars",
+     "a"
+    ]
+   ],
+   "warning": "medieval Dorian = ancient Phrygisti; names must be scheme-qualified in app"
+  }
+ ],
+ "keplerian_sonification": {
+  "tag": "mathematical (derived) + historical",
+  "source": "Hermetic Audio Foundry sec.6 formula f=1/T, f_audible=f*2^n; periods standard sidereal, computed this pass, n chosen to land 110-220 Hz",
+  "computed": [
+   {
+    "body": "Moon",
+    "period_days": 27.322,
+    "octave_shifts": 28,
+    "hz": 113.71
+   },
+   {
+    "body": "Mercury",
+    "period_days": 87.969,
+    "octave_shifts": 30,
+    "hz": 141.27
+   },
+   {
+    "body": "Venus",
+    "period_days": 224.701,
+    "octave_shifts": 31,
+    "hz": 110.61
+   },
+   {
+    "body": "Earth",
+    "period_days": 365.256,
+    "octave_shifts": 32,
+    "hz": 136.1
+   },
+   {
+    "body": "Mars",
+    "period_days": 686.98,
+    "octave_shifts": 33,
+    "hz": 144.72
+   },
+   {
+    "body": "Jupiter",
+    "period_days": 4332.59,
+    "octave_shifts": 36,
+    "hz": 183.58
+   },
+   {
+    "body": "Saturn",
+    "period_days": 10759.22,
+    "octave_shifts": 37,
+    "hz": 147.85
+   },
+   {
+    "body": "Uranus",
+    "period_days": 30688.5,
+    "octave_shifts": 39,
+    "hz": 207.34
+   },
+   {
+    "body": "Neptune",
+    "period_days": 60182,
+    "octave_shifts": 40,
+    "hz": 211.46
+   }
+  ],
+  "caveat": "octave-shifted orbital frequency is a sonification convention, not literal planetary sound; Harmonices Mundi angular-speed ratios are a separate historical scheme"
+ },
+ "chakra_systems_RIVAL_PRESERVED": [
+  {
+   "scheme": "Bija + color (Kadmon; Cushman agrees)",
+   "tag": "symbolic/ritual",
+   "source": "Kadmon pp.9-15; Cushman bija section",
+   "rows": [
+    [
+     "Root/Muladhara",
+     "LAM",
+     "red",
+     "earth"
+    ],
+    [
+     "Sacral/Svadhisthana",
+     "VAM",
+     "orange",
+     "water"
+    ],
+    [
+     "Solar plexus/Manipura",
+     "RAM",
+     "yellow",
+     "fire (implied)"
+    ],
+    [
+     "Heart/Anahata",
+     "YAM",
+     "green (pink rival)",
+     "air (implied)"
+    ],
+    [
+     "Throat/Vishuddha",
+     "HAM",
+     "blue",
+     null
+    ],
+    [
+     "Brow/Ajna",
+     "OM",
+     "indigo",
+     null
+    ],
+    [
+     "Crown/Sahasrara",
+     "OM",
+     "violet",
+     null
+    ]
+   ],
+   "conflict": "OM assigned to BOTH brow and crown in both books - preserved, not resolved"
+  },
+  {
+   "scheme": "Andrews generic middle-C keys",
+   "tag": "symbolic/speculative",
+   "source": "Music Therapy pp.70-251 passim",
+   "rows": [
+    [
+     "Base",
+     "C (incl C#/minor)"
+    ],
+    [
+     "Spleen",
+     "D / Eb"
+    ],
+    [
+     "Solar plexus",
+     "E / Eb"
+    ],
+    [
+     "Heart",
+     "F (incl F#/minor)"
+    ],
+    [
+     "Throat",
+     "F# / G"
+    ],
+    [
+     "Brow",
+     "A / Ab"
+    ],
+    [
+     "Crown",
+     "B / Bb"
+    ]
+   ],
+   "personal_scale": "transpose by zodiac-sign key (Appendix B); Appendix B table OCR-garbled in Drive edition - sign->key rows NOT recoverable, do not reconstruct",
+   "vowel_mantra_table_p212": [
+    [
+     "Base",
+     "long u (oo)",
+     "lam"
+    ],
+    [
+     "Spleen",
+     "long o (oh)",
+     "vam"
+    ],
+    [
+     "Heart",
+     "long a (ay)",
+     "yam"
+    ]
+   ]
+  },
+  {
+   "scheme": "Andrews Healer's Manual vowel-color",
+   "tag": "symbolic",
+   "source": "Healer's Manual pp.68-74",
+   "rows": [
+    [
+     "Base",
+     "long U",
+     "red"
+    ],
+    [
+     "Spleen",
+     "long O",
+     "orange"
+    ],
+    [
+     "Solar plexus",
+     "awh",
+     "yellow"
+    ],
+    [
+     "Heart",
+     "long A",
+     "green/pink"
+    ],
+    [
+     "Throat",
+     "short e/i/a/u",
+     "blue"
+    ],
+    [
+     "Brow",
+     "long E",
+     "indigo"
+    ],
+    [
+     "Crown",
+     "long E",
+     "violet"
+    ]
+   ],
+   "conflict": "brow and crown share long E, mirroring OM duplication above"
+  },
+  {
+   "scheme": "Crystal Resonance colors",
+   "tag": "symbolic",
+   "source": "Selman pp.23-26",
+   "rows": [
+    [
+     "Base",
+     "red"
+    ],
+    [
+     "Sacral",
+     "orange"
+    ],
+    [
+     "Solar plexus",
+     "yellow"
+    ],
+    [
+     "Heart",
+     "green (pink in some traditions)"
+    ],
+    [
+     "Throat",
+     "blue"
+    ],
+    [
+     "Third eye",
+     "indigo/purple"
+    ],
+    [
+     "Crown",
+     "violet/gold/white"
+    ]
+   ]
+  }
+ ],
+ "mantra_timing": {
+  "tag": "ritual/historical",
+  "source": "Cushman mantra practice + bija sections; Acharya contents/structure",
+  "japa_counts": {
+   "standard": 108,
+   "long_mantra_odd": [
+    3,
+    11,
+    13
+   ],
+   "mala_beads": 108,
+   "guru_bead": 1,
+   "bracelet_mala": 27,
+   "bracelet_rounds_to_108": 4
+  },
+  "bija_practice": "7 repetitions x 3 rounds per chakra, base to crown (Cushman)",
+  "gayatri_syllables": 24,
+  "methods": [
+   "mala/japa counted",
+   "chanting/kirtan sung",
+   "silent",
+   "written/drawn (yantra tracing)"
+  ],
+  "textile_timing_implication": "108-count = batching timer unit; 7x3 bija ladder = 7 dye-zone consecration sequence; breath-paced vowel rows (Tyson) = wet-hands pacing cue"
+ },
+ "tony_authored_schemas": {
+  "tag": "speculative/design",
+  "sacred_sound_layers": [
+   "acoustic/engineering",
+   "psychoacoustic",
+   "spatial",
+   "archaeoacoustic/sacred-space",
+   "vibroacoustic/haptic",
+   "intonation/modal",
+   "ritual",
+   "cymatic (standing-wave patterning)",
+   "chakra/solfeggio overlay",
+   "revelation/crest",
+   "decay/seal"
+  ],
+  "user_frequency_set_preserved_not_endorsed": {
+   "grounding_hz": 57,
+   "theta_carrier_hz": 79,
+   "harmonic_triplet_hz": [
+    111,
+    222,
+    333
+   ],
+   "crown_field_hz": [
+    142,
+    198
+   ],
+   "halo_pulse_hz": 146,
+   "overlays_hz": [
+    285,
+    528,
+    963
+   ],
+   "phi_rate_hz": 0.618,
+   "tremolo": 1.618,
+   "pulse": 7.07,
+   "gamma_difference_hz": 32,
+   "sweep_seconds": 161.8
+  },
+  "hermetic_audio_modes": [
+   "Kepler orbital f=1/T octave-shifted",
+   "Kepler historical angular ratios",
+   "synodic/planetary-hour sonification",
+   "symbolic planetary pitch (author-qualified)",
+   "ephemeris data sonification with legend",
+   "ritual tone designer (freq/duration/ADSR)"
+  ],
+  "safety": "hearing-level controls, no disease-cure claims, no subliminal efficacy claims, opt-in recording (Foundry sec.15)"
+ },
+ "gaps": [
+  "No cymatics book, no solfeggio table, no binaural/432Hz book, no raga/overtone/acoustics title in Drive by filename - solfeggio exists ONLY as Tony-prompt overlay mention, canonical list not mined and must not be presented as Drive-sourced",
+  "Frawley Mantra Yoga (200pp) and Buckland Chant-o-Matics (116pp) scanned, no text layer - OCR queue",
+  "Andrews Appendix B zodiac->key table OCR-garbled",
+  "No planet-tone Hz table in any mined book - only note/vowel/mode assignments + Kepler formula",
+  "Brand/Viking/Chakra-Mantra books give ritual schemas, zero frequencies/tempi"
+ ],
+ "textile_tool_implications": [
+  "Cymatic Fold Visualizer: standing-wave nodal patterns (mode order -> symmetry order) as fold/resist templates; label simulation, empirical physics, not dye-outcome prediction",
+  "Tone->color palette generator with scheme picker: Andrews keys vs bija colors vs Tyson planet colors vs Opsopaus modes - rival schemes side by side, each provenance-tagged",
+  "Planetary day/mode dye planner: Harmoniai weekday table -> mode + foundation note + planet color for electional dye sessions",
+  "Mantra batching timer: 108-count mala counter, 7x3 bija ladder, 7-breath vowel square - hands-free audio cues for batching/consecration, wet-hands mode",
+  "Kepler tone player: computed octave-shifted orbital tones with formula/period/n displayed; separate from symbolic pitch schemes",
+  "Interval-ratio pattern ratios: 2:1,3:2,4:3,9:8,256:243 as fold-spacing / stripe-width ratio presets (mathematical tag)"
+ ]
+}

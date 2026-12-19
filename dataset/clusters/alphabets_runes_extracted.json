@@ -1,0 +1,1772 @@
+{
+ "cluster": "K_ALPHABETS_RUNES_SCRIPTS",
+ "date": "2026-12-18",
+ "method": "Structured facts only; no copyrighted prose. Markdown conversions in Drive; glyphs in cipher alphabets are font/image-only in md, so mappings recorded, glyph shapes NOT extracted.",
+ "sources_mined": [
+  {
+   "id": "kynes",
+   "title": "Magical Symbols and Alphabets (Kynes)",
+   "form": "md 427,711B",
+   "pages_cited": "7 contents; 85-86 ogham table frag; 121-123 runes; 194-210 scripts"
+  },
+  {
+   "id": "pennick_celtic",
+   "title": "Celtic Tree Alphabets (Pennick)",
+   "form": "md 295,013B",
+   "pages_cited": "11 contents; 41,46,81-82 ogham/McManus/cryptic forms"
+  },
+  {
+   "id": "forest",
+   "title": "Celtic Tree Magic: Ogham Lore (Forest, 2014)",
+   "form": "md 505,662B",
+   "pages_cited": "7 contents; 47-236 tree chapters/dye notes"
+  },
+  {
+   "id": "greer",
+   "title": "Coelbren (Greer)",
+   "form": "md 273,197B",
+   "pages_cited": "8 contents; 31-35 authenticity; 92-95 colors/gematria"
+  },
+  {
+   "id": "nuisis",
+   "title": "Magical Scripts and Cipher Alphabets (Nu Isis Working Group)",
+   "form": "md 11,555B, 6pp",
+   "pages_cited": "1-5 all cipher mappings"
+  },
+  {
+   "id": "kelley",
+   "title": "The Angelic Alphabet (Kelley/Dee, Sloane 3189)",
+   "form": "md 4,907B",
+   "pages_cited": "1-2 letter table/pronunciation"
+  },
+  {
+   "id": "thorsson_futhark",
+   "title": "Futhark (Thorsson)",
+   "form": "md 290,525B",
+   "pages_cited": "36-38 aettir/codes/bind context"
+  },
+  {
+   "id": "practical",
+   "title": "A Practical Guide to the Runes (Lisa Peschel attrib. in series)",
+   "form": "md 191,050B",
+   "pages_cited": "158-161 bindrunes (book pp.146-149)"
+  },
+  {
+   "id": "tyson",
+   "title": "Rune Magic (Tyson)",
+   "form": "md 331,664B",
+   "pages_cited": "35 aettir; 134,197 bind runes (index-level)"
+  },
+  {
+   "id": "wyrdworking",
+   "title": "Wyrdworking (Albertsson)",
+   "form": "md 561,068B",
+   "pages_cited": "9-10 contents = 33-rune Futhorc list; bindrune passim"
+  },
+  {
+   "id": "pennick_runic_astro",
+   "title": "Runic Astrology (Pennick)",
+   "form": "md 485,894B",
+   "pages_cited": "52-58,88-96,113-114,133-135 half-months/hours"
+  },
+  {
+   "id": "welz",
+   "title": "Armanen Runes course (Welz)",
+   "form": "md 320,526B",
+   "pages_cited": "1-2,17 spectrum/numeric/posture system"
+  },
+  {
+   "id": "galdrastafir",
+   "title": "Galdrastafir (Embleton)",
+   "form": "md 46,232B",
+   "pages_cited": "4-10 design elements/manuscripts; 13-118 stave headings"
+  },
+  {
+   "id": "agrippa",
+   "title": "Three Books of Occult Philosophy (Agrippa)",
+   "form": "md 1,475,940B",
+   "pages_cited": "248 Hebrew classes; 320,326 Greek marks; 579 III.29 Theban; 581 III.30 celestial/Malachim/river"
+  },
+  {
+   "id": "stav",
+   "title": "Stav Runes Notebook (Pidd, try-before-buy)",
+   "form": "md 105,129B",
+   "pages_cited": "contents only; low yield"
+  },
+  {
+   "id": "tony_engines",
+   "title": "rune_futhark_armanen_engine.py / ogham_tree_few_engine.py / galdrastafir_bindrune_engine.py",
+   "form": "py 21,203 / 27,813 / 14,306B",
+   "pages_cited": "catalogs+methods structure only"
+  }
+ ],
+ "index_counts": {
+  "rune": 122,
+  "rune_pdf": 27,
+  "ogham": 6,
+  "alphabet": 24,
+  "enochian": 225,
+  "enochian_pdf": 47,
+  "theban_filename": 1,
+  "malachim_filename": 0,
+  "passing_the_river_filename": 0,
+  "futhark": 7,
+  "bindrune_filename": 2
+ },
+ "systems": {
+  "elder_futhark": {
+   "count": 24,
+   "epistemic": "historical (row/order/names); symbolic-modern (element, aett ruler names)",
+   "provenance": "Kynes pp.121-122; Thorsson pp.36-38; Tyson p.35; Tony engine (element)",
+   "notes": [
+    "No native numeral values: numbers written as words (Kynes p.122). Positional code aett:position is the historical cipher value (Thorsson pp.36-38).",
+    "Acrophony exception: Algiz = Z, name does not begin with its sound (Kynes p.122).",
+    "Kylver vs Vadstena order variants exist (Kynes p.122).",
+    "Staves+twigs, no curves/horizontals in early forms: wood-carving constraint (Kynes p.122) = ideal resist/stencil geometry."
+   ],
+   "letters": [
+    {
+     "pos": 1,
+     "name": "Fehu",
+     "translit": "F",
+     "gloss": "cattle/wealth",
+     "unicode": "ᚠ",
+     "aett": 1,
+     "aett_ruler_modern": "Freya",
+     "code_aett_pos": "1:1",
+     "element_tony_engine": "Fire & Earth"
+    },
+    {
+     "pos": 2,
+     "name": "Uruz",
+     "translit": "U",
+     "gloss": "aurochs",
+     "unicode": "ᚢ",
+     "aett": 1,
+     "aett_ruler_modern": "Freya",
+     "code_aett_pos": "1:2",
+     "element_tony_engine": "Earth"
+    },
+    {
+     "pos": 3,
+     "name": "Thurisaz",
+     "translit": "Th",
+     "gloss": "thorn/giant",
+     "unicode": "ᚦ",
+     "aett": 1,
+     "aett_ruler_modern": "Freya",
+     "code_aett_pos": "1:3",
+     "element_tony_engine": "Fire"
+    },
+    {
+     "pos": 4,
+     "name": "Ansuz",
+     "translit": "A",
+     "gloss": "god/Odin",
+     "unicode": "ᚨ",
+     "aett": 1,
+     "aett_ruler_modern": "Freya",
+     "code_aett_pos": "1:4",
+     "element_tony_engine": "Air"
+    },
+    {
+     "pos": 5,
+     "name": "Raidho",
+     "translit": "R",
+     "gloss": "wagon/ride",
+     "unicode": "ᚱ",
+     "aett": 1,
+     "aett_ruler_modern": "Freya",
+     "code_aett_pos": "1:5",
+     "element_tony_engine": "Air"
+    },
+    {
+     "pos": 6,
+     "name": "Kenaz",
+     "translit": "K",
+     "gloss": "torch",
+     "unicode": "ᚲ",
+     "aett": 1,
+     "aett_ruler_modern": "Freya",
+     "code_aett_pos": "1:6",
+     "element_tony_engine": "Fire"
+    },
+    {
+     "pos": 7,
+     "name": "Gebo",
+     "translit": "G",
+     "gloss": "gift",
+     "unicode": "ᚷ",
+     "aett": 1,
+     "aett_ruler_modern": "Freya",
+     "code_aett_pos": "1:7",
+     "element_tony_engine": "Air"
+    },
+    {
+     "pos": 8,
+     "name": "Wunjo",
+     "translit": "W",
+     "gloss": "joy",
+     "unicode": "ᚹ",
+     "aett": 1,
+     "aett_ruler_modern": "Freya",
+     "code_aett_pos": "1:8",
+     "element_tony_engine": "Air"
+    },
+    {
+     "pos": 9,
+     "name": "Hagalaz",
+     "translit": "H",
+     "gloss": "hail",
+     "unicode": "ᚺ",
+     "aett": 2,
+     "aett_ruler_modern": "Heimdall/Hagal",
+     "code_aett_pos": "2:1",
+     "element_tony_engine": "Ice & Fire"
+    },
+    {
+     "pos": 10,
+     "name": "Nauthiz",
+     "translit": "N",
+     "gloss": "need",
+     "unicode": "ᚾ",
+     "aett": 2,
+     "aett_ruler_modern": "Heimdall/Hagal",
+     "code_aett_pos": "2:2",
+     "element_tony_engine": "Fire"
+    },
+    {
+     "pos": 11,
+     "name": "Isa",
+     "translit": "I",
+     "gloss": "ice",
+     "unicode": "ᛁ",
+     "aett": 2,
+     "aett_ruler_modern": "Heimdall/Hagal",
+     "code_aett_pos": "2:3",
+     "element_tony_engine": "Ice"
+    },
+    {
+     "pos": 12,
+     "name": "Jera",
+     "translit": "J",
+     "gloss": "year/harvest",
+     "unicode": "ᛃ",
+     "aett": 2,
+     "aett_ruler_modern": "Heimdall/Hagal",
+     "code_aett_pos": "2:4",
+     "element_tony_engine": "Earth"
+    },
+    {
+     "pos": 13,
+     "name": "Eihwaz",
+     "translit": "EI",
+     "gloss": "yew",
+     "unicode": "ᛇ",
+     "aett": 2,
+     "aett_ruler_modern": "Heimdall/Hagal",
+     "code_aett_pos": "2:5",
+     "element_tony_engine": "All Elements"
+    },
+    {
+     "pos": 14,
+     "name": "Perthro",
+     "translit": "P",
+     "gloss": "dice-cup (?)",
+     "unicode": "ᛈ",
+     "aett": 2,
+     "aett_ruler_modern": "Heimdall/Hagal",
+     "code_aett_pos": "2:6",
+     "element_tony_engine": "Water"
+    },
+    {
+     "pos": 15,
+     "name": "Algiz",
+     "translit": "Z",
+     "gloss": "elk (?)",
+     "unicode": "ᛉ",
+     "aett": 2,
+     "aett_ruler_modern": "Heimdall/Hagal",
+     "code_aett_pos": "2:7",
+     "element_tony_engine": "Air"
+    },
+    {
+     "pos": 16,
+     "name": "Sowilo",
+     "translit": "S",
+     "gloss": "sun",
+     "unicode": "ᛊ",
+     "aett": 2,
+     "aett_ruler_modern": "Heimdall/Hagal",
+     "code_aett_pos": "2:8",
+     "element_tony_engine": "Fire"
+    },
+    {
+     "pos": 17,
+     "name": "Tiwaz",
+     "translit": "T",
+     "gloss": "Tyr",
+     "unicode": "ᛏ",
+     "aett": 3,
+     "aett_ruler_modern": "Tyr",
+     "code_aett_pos": "3:1",
+     "element_tony_engine": "Air & Fire"
+    },
+    {
+     "pos": 18,
+     "name": "Berkano",
+     "translit": "B",
+     "gloss": "birch",
+     "unicode": "ᛒ",
+     "aett": 3,
+     "aett_ruler_modern": "Tyr",
+     "code_aett_pos": "3:2",
+     "element_tony_engine": "Earth"
+    },
+    {
+     "pos": 19,
+     "name": "Ehwaz",
+     "translit": "E",
+     "gloss": "horse",
+     "unicode": "ᛖ",
+     "aett": 3,
+     "aett_ruler_modern": "Tyr",
+     "code_aett_pos": "3:3",
+     "element_tony_engine": "Earth"
+    },
+    {
+     "pos": 20,
+     "name": "Mannaz",
+     "translit": "M",
+     "gloss": "man",
+     "unicode": "ᛗ",
+     "aett": 3,
+     "aett_ruler_modern": "Tyr",
+     "code_aett_pos": "3:4",
+     "element_tony_engine": "Air"
+    },
+    {
+     "pos": 21,
+     "name": "Laguz",
+     "translit": "L",
+     "gloss": "water/lake",
+     "unicode": "ᛚ",
+     "aett": 3,
+     "aett_ruler_modern": "Tyr",
+     "code_aett_pos": "3:5",
+     "element_tony_engine": "Water"
+    },
+    {
+     "pos": 22,
+     "name": "Ingwaz",
+     "translit": "NG",
+     "gloss": "Ing",
+     "unicode": "ᛜ",
+     "aett": 3,
+     "aett_ruler_modern": "Tyr",
+     "code_aett_pos": "3:6",
+     "element_tony_engine": "Earth & Water"
+    },
+    {
+     "pos": 23,
+     "name": "Dagaz",
+     "translit": "D",
+     "gloss": "day",
+     "unicode": "ᛞ",
+     "aett": 3,
+     "aett_ruler_modern": "Tyr",
+     "code_aett_pos": "3:7",
+     "element_tony_engine": "Fire & Air"
+    },
+    {
+     "pos": 24,
+     "name": "Othala",
+     "translit": "O",
+     "gloss": "heritage/estate",
+     "unicode": "ᛟ",
+     "aett": 3,
+     "aett_ruler_modern": "Tyr",
+     "code_aett_pos": "3:8",
+     "element_tony_engine": "Earth"
+    }
+   ]
+  },
+  "runic_half_months_pennick": {
+   "epistemic": "symbolic/modern reconstruction",
+   "provenance": "Pennick Runic Astrology pp.133-135",
+   "conflict": "Pennick ends Odal->Dag, swapping standard Dagaz(23)/Othala(24); also 24 runic hours/day pp.113-114",
+   "periods": [
+    {
+     "rune_oe_name": "Feoh",
+     "starts": "29 Jun"
+    },
+    {
+     "rune_oe_name": "Ur",
+     "starts": "14 Jul"
+    },
+    {
+     "rune_oe_name": "Thorn",
+     "starts": "29 Jul"
+    },
+    {
+     "rune_oe_name": "As",
+     "starts": "13 Aug"
+    },
+    {
+     "rune_oe_name": "Rad",
+     "starts": "29 Aug"
+    },
+    {
+     "rune_oe_name": "Ken",
+     "starts": "13 Sep"
+    },
+    {
+     "rune_oe_name": "Gyfu",
+     "starts": "28 Sep"
+    },
+    {
+     "rune_oe_name": "Wyn",
+     "starts": "13 Oct"
+    },
+    {
+     "rune_oe_name": "Hagal",
+     "starts": "28 Oct"
+    },
+    {
+     "rune_oe_name": "Nyd",
+     "starts": "13 Nov"
+    },
+    {
+     "rune_oe_name": "Is",
+     "starts": "28 Nov"
+    },
+    {
+     "rune_oe_name": "Jera",
+     "starts": "13 Dec"
+    },
+    {
+     "rune_oe_name": "Eoh",
+     "starts": "28 Dec"
+    },
+    {
+     "rune_oe_name": "Peorth",
+     "starts": "13 Jan"
+    },
+    {
+     "rune_oe_name": "Elhaz",
+     "starts": "28 Jan"
+    },
+    {
+     "rune_oe_name": "Sigel",
+     "starts": "12 Feb"
+    },
+    {
+     "rune_oe_name": "Tyr",
+     "starts": "27 Feb"
+    },
+    {
+     "rune_oe_name": "Beorc",
+     "starts": "14 Mar"
+    },
+    {
+     "rune_oe_name": "Eh",
+     "starts": "30 Mar"
+    },
+    {
+     "rune_oe_name": "Man",
+     "starts": "14 Apr"
+    },
+    {
+     "rune_oe_name": "Lagu",
+     "starts": "29 Apr"
+    },
+    {
+     "rune_oe_name": "Ing",
+     "starts": "14 May"
+    },
+    {
+     "rune_oe_name": "Odal",
+     "starts": "29 May"
+    },
+    {
+     "rune_oe_name": "Dag",
+     "starts": "14 Jun"
+    }
+   ]
+  },
+  "younger_futhark": {
+   "count": 16,
+   "epistemic": "historical",
+   "provenance": "Kynes p.123 (24->16, multi-sound runes, Long-Branch Danish vs Short-Twig Swedish-Norwegian/Rok, later mixed); Thorsson p.37 coded aett order altered",
+   "letters": [
+    {
+     "pos": 1,
+     "name": "Fe",
+     "translit": "F"
+    },
+    {
+     "pos": 2,
+     "name": "Ur",
+     "translit": "U"
+    },
+    {
+     "pos": 3,
+     "name": "Thurs",
+     "translit": "Th"
+    },
+    {
+     "pos": 4,
+     "name": "As",
+     "translit": "A/O"
+    },
+    {
+     "pos": 5,
+     "name": "Reid",
+     "translit": "R"
+    },
+    {
+     "pos": 6,
+     "name": "Kaun",
+     "translit": "K"
+    },
+    {
+     "pos": 7,
+     "name": "Hagall",
+     "translit": "H"
+    },
+    {
+     "pos": 8,
+     "name": "Naud",
+     "translit": "N"
+    },
+    {
+     "pos": 9,
+     "name": "Is",
+     "translit": "I"
+    },
+    {
+     "pos": 10,
+     "name": "Ar",
+     "translit": "A"
+    },
+    {
+     "pos": 11,
+     "name": "Sol",
+     "translit": "S"
+    },
+    {
+     "pos": 12,
+     "name": "Tyr",
+     "translit": "T"
+    },
+    {
+     "pos": 13,
+     "name": "Bjarkan",
+     "translit": "B"
+    },
+    {
+     "pos": 14,
+     "name": "Madr",
+     "translit": "M"
+    },
+    {
+     "pos": 15,
+     "name": "Logr",
+     "translit": "L"
+    },
+    {
+     "pos": 16,
+     "name": "Yr",
+     "translit": "Y/R"
+    }
+   ]
+  },
+  "anglo_saxon_futhorc_wyrdworking": {
+   "count": 33,
+   "epistemic": "historical row; modern Saxon practice in source",
+   "provenance": "Wyrdworking contents pp.9-10 (thematic grouping, not row order); Kynes ch.16",
+   "note": "Contents grouping: Leaf&Root 6 / Animal 4 / Earthly 7 / Hall 6 / Beyond Hall 6 / Runcraeft 4 = 33. Row order here standardised; verify vs Wyrdworking Appendix A p.325 before canon.",
+   "letters": [
+    {
+     "pos": 1,
+     "name": "Feoh"
+    },
+    {
+     "pos": 2,
+     "name": "Ur"
+    },
+    {
+     "pos": 3,
+     "name": "Thorn"
+    },
+    {
+     "pos": 4,
+     "name": "Os"
+    },
+    {
+     "pos": 5,
+     "name": "Rad"
+    },
+    {
+     "pos": 6,
+     "name": "Cen"
+    },
+    {
+     "pos": 7,
+     "name": "Gyfu"
+    },
+    {
+     "pos": 8,
+     "name": "Wynn"
+    },
+    {
+     "pos": 9,
+     "name": "Hagol"
+    },
+    {
+     "pos": 10,
+     "name": "Nied"
+    },
+    {
+     "pos": 11,
+     "name": "Is"
+    },
+    {
+     "pos": 12,
+     "name": "Gear"
+    },
+    {
+     "pos": 13,
+     "name": "Eoh"
+    },
+    {
+     "pos": 14,
+     "name": "Peorth"
+    },
+    {
+     "pos": 15,
+     "name": "Eolh"
+    },
+    {
+     "pos": 16,
+     "name": "Sigel"
+    },
+    {
+     "pos": 17,
+     "name": "Tir"
+    },
+    {
+     "pos": 18,
+     "name": "Beorc"
+    },
+    {
+     "pos": 19,
+     "name": "Eh"
+    },
+    {
+     "pos": 20,
+     "name": "Mann"
+    },
+    {
+     "pos": 21,
+     "name": "Lagu"
+    },
+    {
+     "pos": 22,
+     "name": "Ing"
+    },
+    {
+     "pos": 23,
+     "name": "Ethel"
+    },
+    {
+     "pos": 24,
+     "name": "Dæg"
+    },
+    {
+     "pos": 25,
+     "name": "Ac"
+    },
+    {
+     "pos": 26,
+     "name": "Æsc"
+    },
+    {
+     "pos": 27,
+     "name": "Yr"
+    },
+    {
+     "pos": 28,
+     "name": "Ior"
+    },
+    {
+     "pos": 29,
+     "name": "Ear"
+    },
+    {
+     "pos": 30,
+     "name": "Cweorth"
+    },
+    {
+     "pos": 31,
+     "name": "Calc"
+    },
+    {
+     "pos": 32,
+     "name": "Stan"
+    },
+    {
+     "pos": 33,
+     "name": "Gar"
+    }
+   ]
+  },
+  "armanen_list": {
+   "count": 18,
+   "epistemic": "speculative/modern (Listian, 1902+; NOT historical Viking row)",
+   "provenance": "Welz pp.1-2,17; Tony engine catalog; Thorsson retains Armanen while rejecting volkisch framing (Futhark p.42 area)",
+   "notes": [
+    "Welz system layers: hexagon+3 diameters glyph grid, mantra, 18-step zodiac, number per rune, 18 pitches/octave, spectrum color red(Fa)->red-violet(Gibor), periodic 2-8-8-18-18, incense, hand/body posture, breath (p.17). Only spectrum endpoints stated; intermediate hues = app interpolation, label derived.",
+    "Cultural-safety: present with List/Armanen provenance + historical correction, never as ancient."
+   ],
+   "letters": [
+    {
+     "pos": 1,
+     "name": "Fa",
+     "numeric": 1,
+     "color_spectrum_step": 1
+    },
+    {
+     "pos": 2,
+     "name": "Ur",
+     "numeric": 2,
+     "color_spectrum_step": 2
+    },
+    {
+     "pos": 3,
+     "name": "Thurs",
+     "numeric": 3,
+     "color_spectrum_step": 3
+    },
+    {
+     "pos": 4,
+     "name": "Os",
+     "numeric": 4,
+     "color_spectrum_step": 4
+    },
+    {
+     "pos": 5,
+     "name": "Rit",
+     "numeric": 5,
+     "color_spectrum_step": 5
+    },
+    {
+     "pos": 6,
+     "name": "Ka",
+     "numeric": 6,
+     "color_spectrum_step": 6
+    },
+    {
+     "pos": 7,
+     "name": "Hagal",
+     "numeric": 7,
+     "color_spectrum_step": 7
+    },
+    {
+     "pos": 8,
+     "name": "Nauth",
+     "numeric": 8,
+     "color_spectrum_step": 8
+    },
+    {
+     "pos": 9,
+     "name": "Is",
+     "numeric": 9,
+     "color_spectrum_step": 9
+    },
+    {
+     "pos": 10,
+     "name": "Ar",
+     "numeric": 10,
+     "color_spectrum_step": 10
+    },
+    {
+     "pos": 11,
+     "name": "Sig",
+     "numeric": 11,
+     "color_spectrum_step": 11
+    },
+    {
+     "pos": 12,
+     "name": "Tyr",
+     "numeric": 12,
+     "color_spectrum_step": 12
+    },
+    {
+     "pos": 13,
+     "name": "Bar",
+     "numeric": 13,
+     "color_spectrum_step": 13
+    },
+    {
+     "pos": 14,
+     "name": "Laf",
+     "numeric": 14,
+     "color_spectrum_step": 14
+    },
+    {
+     "pos": 15,
+     "name": "Man",
+     "numeric": 15,
+     "color_spectrum_step": 15
+    },
+    {
+     "pos": 16,
+     "name": "Yr",
+     "numeric": 16,
+     "color_spectrum_step": 16
+    },
+    {
+     "pos": 17,
+     "name": "Eh",
+     "numeric": 17,
+     "color_spectrum_step": 17
+    },
+    {
+     "pos": 18,
+     "name": "Gibor",
+     "numeric": 18,
+     "color_spectrum_step": 18
+    }
+   ]
+  },
+  "ogham": {
+   "count": 20,
+   "forfeda_count": 5,
+   "epistemic": "historical (letter order/strokes); symbolic-scholastic (tree names partly disputed); empirical-folk (dye notes, verify before use)",
+   "provenance": "Pennick pp.41,46,81-82 (McManus standardised names); Forest tree chapters; Kynes ch.11-12",
+   "conflicts": [
+    "Tony engine order B-L-N-F-S is WRONG vs historical B-L-F-S-N (Pennick p.46 aicme B,L,F,S,N; McManus list p.81). Fix engine.",
+    "Several letter-names are not tree names; tree attributions partly medieval scholastic (cluster E caveat, Pennick). Disputed: Huath, Tinne, Cert, Muin, Straif, Ailm, Onn, Ur, Edad/Idad.",
+    "Forfeda tree ascriptions rival: see Emancholl row; Tony Koad/Oir/Uilleann/Phagos/Mor vs McManus Ebad/Or/Uilen/Pin/Emancholl.",
+    "Cryptic forms: Ogham Coll (C-curves for vowels, counts 1-5), Ogham Congaine letter-transfer (Pennick p.82, Book of Ballymote) - ready-made resist variants."
+   ],
+   "letters": [
+    {
+     "pos": 1,
+     "name_mcmamus": "Beithe",
+     "translit": "B",
+     "tree_modern": "Birch",
+     "aicme": 1,
+     "stroke_side": "right",
+     "stroke_count": 1,
+     "dye_link": "tanning bark note Forest p.52 (chapter-adjacent)"
+    },
+    {
+     "pos": 2,
+     "name_mcmamus": "Luis",
+     "translit": "L",
+     "tree_modern": "Rowan",
+     "aicme": 1,
+     "stroke_side": "right",
+     "stroke_count": 2,
+     "dye_link": "bark+berries black dye, Forest p.62"
+    },
+    {
+     "pos": 3,
+     "name_mcmamus": "Fern",
+     "translit": "F",
+     "tree_modern": "Alder",
+     "aicme": 1,
+     "stroke_side": "right",
+     "stroke_count": 3,
+     "dye_link": "flowers green dye, red dye, Forest p.72"
+    },
+    {
+     "pos": 4,
+     "name_mcmamus": "Sail",
+     "translit": "S",
+     "tree_modern": "Willow",
+     "aicme": 1,
+     "stroke_side": "right",
+     "stroke_count": 4,
+     "dye_link": null
+    },
+    {
+     "pos": 5,
+     "name_mcmamus": "Nin",
+     "translit": "N",
+     "tree_modern": "Ash",
+     "aicme": 1,
+     "stroke_side": "right",
+     "stroke_count": 5,
+     "dye_link": null
+    },
+    {
+     "pos": 6,
+     "name_mcmamus": "hUath",
+     "translit": "H",
+     "tree_modern": "Hawthorn",
+     "aicme": 2,
+     "stroke_side": "left",
+     "stroke_count": 1,
+     "dye_link": "bark black dye; berries dye, Forest p.100"
+    },
+    {
+     "pos": 7,
+     "name_mcmamus": "Dair",
+     "translit": "D",
+     "tree_modern": "Oak",
+     "aicme": 2,
+     "stroke_side": "left",
+     "stroke_count": 2,
+     "dye_link": "bark dye; bark+copper purple (Highland), Forest p.110"
+    },
+    {
+     "pos": 8,
+     "name_mcmamus": "Tinne",
+     "translit": "T",
+     "tree_modern": "Holly",
+     "aicme": 2,
+     "stroke_side": "left",
+     "stroke_count": 3,
+     "dye_link": null
+    },
+    {
+     "pos": 9,
+     "name_mcmamus": "Coll",
+     "translit": "C",
+     "tree_modern": "Hazel",
+     "aicme": 2,
+     "stroke_side": "left",
+     "stroke_count": 4,
+     "dye_link": null
+    },
+    {
+     "pos": 10,
+     "name_mcmamus": "Cert",
+     "translit": "Q",
+     "tree_modern": "Apple",
+     "aicme": 2,
+     "stroke_side": "left",
+     "stroke_count": 5,
+     "dye_link": null
+    },
+    {
+     "pos": 11,
+     "name_mcmamus": "Muin",
+     "translit": "M",
+     "tree_modern": "Vine/Blackberry",
+     "aicme": 3,
+     "stroke_side": "diagonal",
+     "stroke_count": 1,
+     "dye_link": null
+    },
+    {
+     "pos": 12,
+     "name_mcmamus": "Gort",
+     "translit": "G",
+     "tree_modern": "Ivy",
+     "aicme": 3,
+     "stroke_side": "diagonal",
+     "stroke_count": 2,
+     "dye_link": null
+    },
+    {
+     "pos": 13,
+     "name_mcmamus": "nGetal",
+     "translit": "NG",
+     "tree_modern": "Reed/Broom",
+     "aicme": 3,
+     "stroke_side": "diagonal",
+     "stroke_count": 3,
+     "dye_link": "Forest uses Broom Cytisus scoparius p.157 vs Tony Reed Phragmites"
+    },
+    {
+     "pos": 14,
+     "name_mcmamus": "Straif",
+     "translit": "SS/Z",
+     "tree_modern": "Blackthorn",
+     "aicme": 3,
+     "stroke_side": "diagonal",
+     "stroke_count": 4,
+     "dye_link": null
+    },
+    {
+     "pos": 15,
+     "name_mcmamus": "Ruis",
+     "translit": "R",
+     "tree_modern": "Elder",
+     "aicme": 3,
+     "stroke_side": "diagonal",
+     "stroke_count": 5,
+     "dye_link": "black from bark, green from leaves, Forest p.182"
+    },
+    {
+     "pos": 16,
+     "name_mcmamus": "Ailm",
+     "translit": "A",
+     "tree_modern": "Pine/Fir",
+     "aicme": 4,
+     "stroke_side": "notch",
+     "stroke_count": 1,
+     "dye_link": "Forest Scots Pine Pinus sylvestris p.186 vs Tony Silver Fir Abies alba"
+    },
+    {
+     "pos": 17,
+     "name_mcmamus": "Onn",
+     "translit": "O",
+     "tree_modern": "Gorse",
+     "aicme": 4,
+     "stroke_side": "notch",
+     "stroke_count": 2,
+     "dye_link": "flowers yellow dye, Forest p.200"
+    },
+    {
+     "pos": 18,
+     "name_mcmamus": "Ur",
+     "translit": "U",
+     "tree_modern": "Heather",
+     "aicme": 4,
+     "stroke_side": "notch",
+     "stroke_count": 3,
+     "dye_link": "dye mention Forest p.208, color unspecified in snippet"
+    },
+    {
+     "pos": 19,
+     "name_mcmamus": "Edad",
+     "translit": "E",
+     "tree_modern": "Aspen",
+     "aicme": 4,
+     "stroke_side": "notch",
+     "stroke_count": 4,
+     "dye_link": null
+    },
+    {
+     "pos": 20,
+     "name_mcmamus": "Idad",
+     "translit": "I",
+     "tree_modern": "Yew",
+     "aicme": 4,
+     "stroke_side": "notch",
+     "stroke_count": 5,
+     "dye_link": "TOXIC tree - motif only, no dye/food use"
+    }
+   ],
+   "forfeda": [
+    {
+     "name": "Ebad",
+     "translit": "EA",
+     "ascription": "Aspen/Poplar (?)"
+    },
+    {
+     "name": "Or",
+     "translit": "OI",
+     "ascription": "Spindle"
+    },
+    {
+     "name": "Uilen",
+     "translit": "UI",
+     "ascription": "Honeysuckle"
+    },
+    {
+     "name": "Pin/Iphin",
+     "translit": "IA/IO",
+     "ascription": "Pine/Gooseberry (?)"
+    },
+    {
+     "name": "Emancholl",
+     "translit": "AE",
+     "ascription": "Wych Elm (Forest p.236) vs Sea (Tony engine Mor) vs Witch Hazel/Pine/Xi/Mor rival ascriptions Pennick p.81"
+    }
+   ],
+   "textile_key": "AE/Emancholl wych-elm strips used to tie cloth strands = early tie-dye resist (Forest p.236) - direct flagship provenance motif."
+  },
+  "coelbren": {
+   "count": 24,
+   "epistemic": "historical-modern invention (Iolo Morganwg, 18th-19c Welsh revival; Greer pp.31-35) + symbolic (Greer colors 'found best in practice' p.92, gematria reconstructed pp.94-95)",
+   "provenance": "Greer pp.31-35,92-95; Pennick ch.6 Welsh Bardic Scripts",
+   "notes": [
+    "16-letter Coelbren of Beli + 10 secret cuttings in Barddas tradition (Greer pp.31,35); 24-letter form used by Greer.",
+    "Letters designed to be cut/scratched on wood/stone (Greer p.31) - stencil/resist native.",
+    "Gematria reconstructed by Greer from Barddas clues (AEIO=1-4, Di=10 anchor); values >600 unknown (p.95). FLAG: Greer's Sulw example p.95 arithmetically inconsistent (uses W=6, table W=5) - do not canonise examples without recompute."
+   ],
+   "letters": [
+    {
+     "pos": 1,
+     "letter": "A",
+     "value": 1,
+     "color_greer": "sky blue"
+    },
+    {
+     "pos": 2,
+     "letter": "E",
+     "value": 2,
+     "color_greer": "dull white"
+    },
+    {
+     "pos": 3,
+     "letter": "I",
+     "value": 3,
+     "color_greer": "light red"
+    },
+    {
+     "pos": 4,
+     "letter": "O",
+     "value": 4,
+     "color_greer": "ultramarine"
+    },
+    {
+     "pos": 5,
+     "letter": "W",
+     "value": 5,
+     "color_greer": "forest green"
+    },
+    {
+     "pos": 6,
+     "letter": "Y",
+     "value": 6,
+     "color_greer": "light gray"
+    },
+    {
+     "pos": 7,
+     "letter": "U",
+     "value": 7,
+     "color_greer": "black"
+    },
+    {
+     "pos": 8,
+     "letter": "Bi",
+     "value": 8,
+     "color_greer": "cerise"
+    },
+    {
+     "pos": 9,
+     "letter": "Ci",
+     "value": 9,
+     "color_greer": "violet"
+    },
+    {
+     "pos": 10,
+     "letter": "Di",
+     "value": 10,
+     "color_greer": "purple"
+    },
+    {
+     "pos": 11,
+     "letter": "Ffi",
+     "value": 20,
+     "color_greer": "indigo"
+    },
+    {
+     "pos": 12,
+     "letter": "Gi",
+     "value": 30,
+     "color_greer": "royal blue"
+    },
+    {
+     "pos": 13,
+     "letter": "Hi",
+     "value": 40,
+     "color_greer": "turquoise"
+    },
+    {
+     "pos": 14,
+     "letter": "Li",
+     "value": 50,
+     "color_greer": "grass green"
+    },
+    {
+     "pos": 15,
+     "letter": "Mi",
+     "value": 60,
+     "color_greer": "chartreuse"
+    },
+    {
+     "pos": 16,
+     "letter": "Ni",
+     "value": 70,
+     "color_greer": "golden yellow"
+    },
+    {
+     "pos": 17,
+     "letter": "Pi",
+     "value": 80,
+     "color_greer": "amber"
+    },
+    {
+     "pos": 18,
+     "letter": "Ri",
+     "value": 90,
+     "color_greer": "orange"
+    },
+    {
+     "pos": 19,
+     "letter": "Si",
+     "value": 100,
+     "color_greer": "vermilion"
+    },
+    {
+     "pos": 20,
+     "letter": "Ti",
+     "value": 200,
+     "color_greer": "scarlet"
+    },
+    {
+     "pos": 21,
+     "letter": "Ddi",
+     "value": 300,
+     "color_greer": "light bluish purple"
+    },
+    {
+     "pos": 22,
+     "letter": "Lli",
+     "value": 400,
+     "color_greer": "moss green"
+    },
+    {
+     "pos": 23,
+     "letter": "Fi",
+     "value": 500,
+     "color_greer": "rust red"
+    },
+    {
+     "pos": 24,
+     "letter": "Chi",
+     "value": 600,
+     "color_greer": "dark brown"
+    }
+   ]
+  },
+  "enochian": {
+   "count_letters": 21,
+   "count_forms": 22,
+   "direction": "right-to-left",
+   "epistemic": "historical (1583 Dee/Kelley MSS) / ritual",
+   "provenance": "Kelley p.1 (Sloane 3189, differs from Dee Sloane 3188); Nu Isis p.4; Kynes pp.208-210",
+   "pronunciation_rules": [
+    "C = S or K; G also J; Gon (I/Y) infrequently J; Van = U or V; W = double-U; PH=F; CH = Greek chi or TCH; AU=AF; Q possibly guttural qaf (Kelley p.2)",
+    "Accented in Loagaeth/Calls (Kelley p.2)",
+    "Nu Isis mapping merges C/K, I/J/Y, U/V/W (p.4) vs Kelley distinct Gon-point Y and Van U/V - preserve both"
+   ],
+   "letters": [
+    {
+     "name": "Pa",
+     "english": "B"
+    },
+    {
+     "name": "Veh",
+     "english": "C"
+    },
+    {
+     "name": "Ged",
+     "english": "G"
+    },
+    {
+     "name": "Gal",
+     "english": "D"
+    },
+    {
+     "name": "Or",
+     "english": "F"
+    },
+    {
+     "name": "Un",
+     "english": "A"
+    },
+    {
+     "name": "Graph",
+     "english": "E"
+    },
+    {
+     "name": "Tal",
+     "english": "M"
+    },
+    {
+     "name": "Gon",
+     "english": "I"
+    },
+    {
+     "name": "Gon (with point)",
+     "english": "Y"
+    },
+    {
+     "name": "Na",
+     "english": "H"
+    },
+    {
+     "name": "Ur",
+     "english": "L"
+    },
+    {
+     "name": "Mals",
+     "english": "P"
+    },
+    {
+     "name": "Ger",
+     "english": "Q"
+    },
+    {
+     "name": "Drux",
+     "english": "N"
+    },
+    {
+     "name": "Pal",
+     "english": "X"
+    },
+    {
+     "name": "Med",
+     "english": "O"
+    },
+    {
+     "name": "Don",
+     "english": "R"
+    },
+    {
+     "name": "Ceph",
+     "english": "Z"
+    },
+    {
+     "name": "Van",
+     "english": "U/V"
+    },
+    {
+     "name": "Fam",
+     "english": "S"
+    },
+    {
+     "name": "Gisg",
+     "english": "T"
+    }
+   ]
+  },
+  "hebrew": {
+   "count": 22,
+   "epistemic": "historical (values/classes); symbolic (attributions)",
+   "provenance": "Agrippa p.248; Kynes p.173; cluster H paths table",
+   "conflicts": [
+    "Mother elements: Agrippa p.248 = fire/water/earth (air = glue, not element) vs GD/Hermetic Aleph Air/Mem Water/Shin Fire (cluster H). Preserve side by side.",
+    "Final forms (Kaph 500, Mem 600, Nun 700, Pe 800, Tzaddi 900) in some gematria schools vs simple values in others; cipher alphabets omit finals (Nu Isis p.1) except Malachim Samekh variant + Aiq Bkr includes finals."
+   ],
+   "letters": [
+    {
+     "pos": 1,
+     "name": "Aleph",
+     "value": 1,
+     "class": "Mother"
+    },
+    {
+     "pos": 2,
+     "name": "Beth",
+     "value": 2,
+     "class": "Double"
+    },
+    {
+     "pos": 3,
+     "name": "Gimel",
+     "value": 3,
+     "class": "Double"
+    },
+    {
+     "pos": 4,
+     "name": "Daleth",
+     "value": 4,
+     "class": "Double"
+    },
+    {
+     "pos": 5,
+     "name": "He",
+     "value": 5,
+     "class": "Single"
+    },
+    {
+     "pos": 6,
+     "name": "Vav",
+     "value": 6,
+     "class": "Single"
+    },
+    {
+     "pos": 7,
+     "name": "Zayin",
+     "value": 7,
+     "class": "Single"
+    },
+    {
+     "pos": 8,
+     "name": "Cheth",
+     "value": 8,
+     "class": "Single"
+    },
+    {
+     "pos": 9,
+     "name": "Teth",
+     "value": 9,
+     "class": "Single"
+    },
+    {
+     "pos": 10,
+     "name": "Yod",
+     "value": 10,
+     "class": "Single"
+    },
+    {
+     "pos": 11,
+     "name": "Kaph",
+     "value": 20,
+     "class": "Double"
+    },
+    {
+     "pos": 12,
+     "name": "Lamed",
+     "value": 30,
+     "class": "Single"
+    },
+    {
+     "pos": 13,
+     "name": "Mem",
+     "value": 40,
+     "class": "Mother"
+    },
+    {
+     "pos": 14,
+     "name": "Nun",
+     "value": 50,
+     "class": "Single"
+    },
+    {
+     "pos": 15,
+     "name": "Samekh",
+     "value": 60,
+     "class": "Single"
+    },
+    {
+     "pos": 16,
+     "name": "Ayin",
+     "value": 70,
+     "class": "Single"
+    },
+    {
+     "pos": 17,
+     "name": "Pe",
+     "value": 80,
+     "class": "Double"
+    },
+    {
+     "pos": 18,
+     "name": "Tzaddi",
+     "value": 90,
+     "class": "Single"
+    },
+    {
+     "pos": 19,
+     "name": "Qoph",
+     "value": 100,
+     "class": "Single"
+    },
+    {
+     "pos": 20,
+     "name": "Resh",
+     "value": 200,
+     "class": "Double"
+    },
+    {
+     "pos": 21,
+     "name": "Shin",
+     "value": 300,
+     "class": "Mother"
+    },
+    {
+     "pos": 22,
+     "name": "Tau",
+     "value": 400,
+     "class": "Double"
+    }
+   ]
+  },
+  "greek_isopsephy": {
+   "count": 27,
+   "epistemic": "historical",
+   "provenance": "Agrippa pp.320,326 (3 classes units/tens/hundreds; 3 added figures for 6/90/900; also ordinal-place numbering)",
+   "letters": [
+    {
+     "name": "Alpha",
+     "value": 1
+    },
+    {
+     "name": "Beta",
+     "value": 2
+    },
+    {
+     "name": "Gamma",
+     "value": 3
+    },
+    {
+     "name": "Delta",
+     "value": 4
+    },
+    {
+     "name": "Epsilon",
+     "value": 5
+    },
+    {
+     "name": "Digamma/Stigma",
+     "value": 6
+    },
+    {
+     "name": "Zeta",
+     "value": 7
+    },
+    {
+     "name": "Eta",
+     "value": 8
+    },
+    {
+     "name": "Theta",
+     "value": 9
+    },
+    {
+     "name": "Iota",
+     "value": 10
+    },
+    {
+     "name": "Kappa",
+     "value": 20
+    },
+    {
+     "name": "Lambda",
+     "value": 30
+    },
+    {
+     "name": "Mu",
+     "value": 40
+    },
+    {
+     "name": "Nu",
+     "value": 50
+    },
+    {
+     "name": "Xi",
+     "value": 60
+    },
+    {
+     "name": "Omicron",
+     "value": 70
+    },
+    {
+     "name": "Pi",
+     "value": 80
+    },
+    {
+     "name": "Qoppa",
+     "value": 90
+    },
+    {
+     "name": "Rho",
+     "value": 100
+    },
+    {
+     "name": "Sigma",
+     "value": 200
+    },
+    {
+     "name": "Tau",
+     "value": 300
+    },
+    {
+     "name": "Upsilon",
+     "value": 400
+    },
+    {
+     "name": "Phi",
+     "value": 500
+    },
+    {
+     "name": "Chi",
+     "value": 600
+    },
+    {
+     "name": "Psi",
+     "value": 700
+    },
+    {
+     "name": "Omega",
+     "value": 800
+    },
+    {
+     "name": "Sampi",
+     "value": 900
+    }
+   ]
+  },
+  "cipher_alphabets": {
+   "epistemic": "historical (Agrippa/Trithemius transmission) / ritual",
+   "provenance": "Nu Isis pp.1-5; Agrippa III.29 p.579, III.30 p.581; Kynes pp.196-210",
+   "scripts": [
+    {
+     "name": "Theban / Witches' / Honorius",
+     "maps_to": "Latin",
+     "direction": "LTR",
+     "notes": "Omega-like final char = period/separator, not letter (Nu Isis p.1). I/J merged, U/V/W merged. Agrippa III.29 via Peter de Abano/Honorius of Thebes; Kynes p.196 disputes Honorius IV link, notes no rune link.",
+     "variants": [
+      "Theban A",
+      "Theban B"
+     ]
+    },
+    {
+     "name": "Celestial Writing",
+     "maps_to": "Hebrew 22",
+     "notes": "Agrippa III.30: formed by star arrangements (p.581). Kynes p.202: also titled Chaldean 1 (1799). No final forms.",
+     "variants": [
+      "Celestial A",
+      "Celestial B"
+     ]
+    },
+    {
+     "name": "Malachim / Angelic / Regal",
+     "maps_to": "Hebrew 22",
+     "notes": "Kynes pp.201-202: name from Malachim angel order (6th of 10) or Malachim book; Solomon gift claim. Nu Isis p.1: variant Samekh ~ 'Samekh final'.",
+     "variants": [
+      "Malachim A",
+      "Malachim B"
+     ]
+    },
+    {
+     "name": "Passing the River / Crossing the River",
+     "maps_to": "Hebrew 22",
+     "notes": "Agrippa III.30 'passage of the rivers' p.581. Kynes pp.203-204: Alphabetum Hebraicum ante Esdram (pre-Ezra Hebrew) claim.",
+     "variants": [
+      "Passing A",
+      "Passing B"
+     ]
+    },
+    {
+     "name": "Aiq Bkr",
+     "maps_to": "Hebrew 22 + 5 finals, grouped 9/9/9 by value class",
+     "notes": "Nu Isis p.2; Agrippa gives sigil-combination from angelic names - direct sigil-on-cloth method."
+    },
+    {
+     "name": "Royal Arch",
+     "maps_to": "English 26",
+     "notes": "Nu Isis p.3, from Duncan's Masonic Monitor; upper/lower forms; loosely Aiq Bkr-derived grid cipher."
+    },
+    {
+     "name": "Alphabet of Nug-Soth",
+     "maps_to": "English, C/K and U/V merged",
+     "notes": "Nu Isis p.3; Hay-Wilson-Langford-Turner Necronomicon variant of Royal Arch."
+    },
+    {
+     "name": "Illuminati ciphers",
+     "maps_to": "English; numeric A=12..M=1, N=13..Z=24",
+     "notes": "Nu Isis p.3 via Daraul/Shah; I/J merged in glyph forms, U/V distinguished; digit set included."
+    },
+    {
+     "name": "Alphabet of the Magi",
+     "maps_to": "English equivalents in Kynes fig.140",
+     "notes": "Kynes pp.207-208: Pantheus/Pantographia Chaldean 2; NOT Count Cagliostro's Mystic Alphabet of the Magi. Uniquely non-Hebrew-derived with Enochian (p.207)."
+    },
+    {
+     "name": "Alphabet of Daggers",
+     "maps_to": "English 26",
+     "notes": "Nu Isis p.4; Crowley Vision and the Voice."
+    },
+    {
+     "name": "Alphabet of Arrows",
+     "maps_to": "Enochian-like, V distinguished from U/W",
+     "notes": "Nu Isis p.4; Crowley Vision and the Voice."
+    },
+    {
+     "name": "Bardon Cipher Alphabet",
+     "maps_to": "unknown - PDF only in Drive, no md conversion",
+     "notes": "GAP: Franz Bardon - Cipher Alphabet.pdf in index, not downloaded/read this cycle."
+    }
+   ],
+   "glyph_gap": "All cipher glyph shapes are font/image-only in md conversions (Nu Isis font files listed p.5: Theban/Celestial/Malachim/Passing/Enochian .ttf). App needs vector glyph tracing from PDF figures (Kynes figs.136-141) - do not invent shapes."
+  }
+ },
+ "bindrune_rules": {
+  "epistemic": "historical (bindrunes/galdrastafir in MSS) + ritual-modern (construction advice)",
+  "provenance": "Practical pp.158-161; Thorsson bind passim; Tyson pp.134,197; Wyrdworking passim; Galdrastafir pp.4-10; Tony bindrune engine",
+  "rules": [
+   "Runescript = runes in a line; bindrune = runes combined sharing a common stave/structure (Practical p.158).",
+   "Use 5 runes or fewer; avoid clutter; must be aesthetically pleasing / legible as design (Practical pp.158-159).",
+   "Central rune = subject indicator (e.g. partnership/need/Isa-hold/protection examples, Practical p.160); build outward, iterate until it 'clicks'.",
+   "Historical codes: aett:position branch runes (kvistrunar, strokes L=row R=position, word-break by stroke direction) and tent runes (tjaldrunar, clockwise) (Thorsson pp.37-38) - pure stitch/resist counting systems.",
+   "Coloring: runes colored red/blood/pigment in saga + modern practice (Thorsson p.38 Egilssaga; Wyrdworking p.77 red pigment/thread). Textile: red overdye/embroidery accent, labelled ritual.",
+   "Galdrastafir: Icelandic MSS late-medieval+ (Galdrakver 1670 etc., Embleton p.6); common design elements, symmetric points with modified terminals, Isa as binding element (pp.5,8-10); evolution from bindrunes hypothesised (p.8)."
+  ],
+  "tony_stave_catalog": [
+   {
+    "name": "Aegishjalmur",
+    "branches": 8,
+    "source_claimed": "Galdrabok/Huld"
+   },
+   {
+    "name": "Vegvisir",
+    "branches": 8,
+    "source_claimed": "Huld N-Ks 27 8vo"
+   },
+   {
+    "name": "Ginfaxi",
+    "branches": 2,
+    "source_claimed": "folk grimoires"
+   },
+   {
+    "name": "Draumstafir",
+    "branches": 4,
+    "source_claimed": "Galdrakver"
+   },
+   {
+    "name": "Kaupaloki",
+    "branches": 4,
+    "source_claimed": "Huld"
+   },
+   {
+    "name": "Angurgapi",
+    "branches": 2,
+    "source_claimed": "Galdrabok"
+   },
+   {
+    "name": "Ottastafur",
+    "branches": 4,
+    "source_claimed": "Galdrabok"
+   },
+   {
+    "name": "Hulinhjalmur",
+    "branches": 8,
+    "source_claimed": "Huld"
+   }
+  ],
+  "galdrastafir_book_headings_sample": [
+   "Fjarvarnarstafur p.13",
+   "Fransskriftarstafur 1-3 pp.14-15",
+   "Herzlustafir p.17",
+   "Lifsstafur p.19",
+   "Stafir Gegn Galdri p.25",
+   "Stafur Mot Stefnivargi 1-7 pp.28-33",
+   "Lukkustafir p.52",
+   "Draumstafir pp.73-75",
+   "Fiskistafur pp.78-79",
+   "Thjofastafur pp.84-85",
+   "Ottastafur p.110",
+   "Lasastafur p.118"
+  ],
+  "warning": "Tony stave SVG geometry (spoke/crossbar counts) is synthetic approximation, not manuscript tracing; label as such. Vegvisir/Aegishjalmur popular forms are early-modern MSS, not Viking Age."
+ },
+ "textile_implications": [
+  "Letterform Resist Library: runes (stave+twig, no curves), ogham (stem+1-5 strokes, 4 sides), Coelbren (cut letters) are all straight-line systems = sinew-tie, stencil, discharge-pen and 3D-template native. Cipher scripts (Theban/Enochian/curved) = print/POD + embroidery, not tie-resist.",
+  "Bindrune Composer: shared-stave merger, <=5 runes, central-rune rule, legibility/clutter score, red-accent toggle; branch/tent-rune encoders as counted stitch borders (aett:pos).",
+  "Ogham Border Weaver v2: correct B-L-F-S-N order, stroke-count = tie-count, aicme = fold quadrant; dye-plant palette per letter from Forest dye notes with safety flags (yew toxic motif-only). Emancholl elm-strip tie-dye as heritage technique card.",
+  "Coelbren Color Cloth: Greer 24 letter-colors + gematria values as ready palette/name-to-cloth system, labelled modern-revival invention.",
+  "Armanen Spectrum: 18-step red->red-violet hue wheel (endpoints sourced, interpolation labelled) + posture/galdr cards, with List provenance warning.",
+  "Multi-Cipher Inscription Ring: Theban/Celestial/Malachim/Passing/Enochian/Aiq Bkr mappings ready; glyph vectors BLOCKED until PDF figure tracing. Hebrew/Greek/Coelbren values feed name-number -> fold-count/palette.",
+  "Runic Half-Month Calendar cloth: Pennick 24 periods from 29 Jun, Dag/Odal swap toggle vs standard row."
+ ],
+ "gaps_blockers": [
+  "Cipher/Enochian/Coelbren glyph shapes: font/image-only in md; need PDF figure tracing (Kynes figs.136-141, Nu Isis .ttf names p.5).",
+  "phase51_enochian_alphabet.json, phase52_cipher_theban_reference_links.json, phase52_magical_script_cells.json, phase51_enochian_numeration_notes.json, phase50_hebrew_visual_numeration.json all downloaded 0 bytes (repeat of known Drive JSON issue) - Tony's prior cipher work inaccessible this cycle.",
+  "Bardon Cipher Alphabet PDF-only, unread; Ogham Inscriptions (Ferguson) epub unread; Stav notebook low-yield preview; History of Nordic Runes 9-part PDFs unread.",
+  "alphabets.py/futhark.py in Drive are Pygments library files (Greek name tuple / programming-language lexer), NOT Tony engines - false positives, excluded.",
+  "Younger Futhark per-rune meanings, Futhorc Appendix A verification, Kynes ch.15-16 per-rune tables: headings/structure only this cycle.",
+  "Forest dye notes are folk claims, not tested dye recipes: verify species/part/mordant + safety before app recipes (esp. elder, blackthorn, yew)."
+ ]
+}

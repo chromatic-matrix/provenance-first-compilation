@@ -1,0 +1,2075 @@
+{
+ "wave": "P",
+ "date": "2026-12-19",
+ "scope": "Lenormand/cartomancy + numerology systems + palmistry structure",
+ "rules": "Structured facts only; short factual labels/keywords; no copyrighted prose; rival schemes preserved; private files (personal numerology file etc.) not opened.",
+ "sources": {
+  "dunn": {
+   "title": "Patrick Dunn, Cartomancy with the Lenormand and the Tarot (2013) — .md",
+   "drive_id": "1lmXnApxJwGOd6Mg_eio7_7epz--OtxCM",
+   "chars": 434377,
+   "md_pages": 297,
+   "page_range": [
+    3,
+    300
+   ]
+  },
+  "rana": {
+   "title": "Rana George, The Essential Lenormand — Spanish machine-translated .md (filename typo 'Lemonard'; every line duplicated, MT errors)",
+   "drive_id": "13FB3YD6WecbqM0Sa2gHQZtsivQ2Q8tiG",
+   "chars": 1187315,
+   "md_pages": 554,
+   "page_range": [
+    3,
+    560
+   ]
+  },
+  "chaldean": {
+   "title": "Heather Alicia Lagan, Chaldean Numerology for Beginners (2011) — .md",
+   "drive_id": "1W83vs2BOhSAIQztZDKrnLTsMA_5y35Yu",
+   "chars": 518891,
+   "md_pages": 270,
+   "page_range": [
+    4,
+    274
+   ]
+  },
+  "witch": {
+   "title": "Rebecca Scolnick, The Witch's Book of Numbers (2022) — .md",
+   "drive_id": "1rGdCAaQQWtdPKYWpdcIts2zU9SpJmy8k",
+   "chars": 429472,
+   "md_pages": 249,
+   "page_range": [
+    2,
+    258
+   ]
+  },
+  "chinese": {
+   "title": "Richard Webster, Chinese Numerology — OCR .md",
+   "drive_id": "12Jb5vuAt_UrmtnFXUDrurmqy-iN22YAs",
+   "chars": 636909,
+   "md_pages": 265,
+   "page_range": [
+    1,
+    276
+   ]
+  },
+  "triangle": {
+   "title": "Faith Javane & Dusty Bunker, Numerology and the Divine Triangle — OCR .md",
+   "drive_id": "1BGy5Crl7XkzQafnH-0wasImUjJB2Kp2i",
+   "chars": 656172,
+   "md_pages": 288,
+   "page_range": [
+    1,
+    292
+   ]
+  },
+  "career": {
+   "title": "Margaret Arnold, How to Use Numerology for Career Success — OCR .md",
+   "drive_id": "1PY2zTgIlqcRd4UjPovi_YgE56JE6Su6w",
+   "chars": 121075,
+   "md_pages": 129,
+   "page_range": [
+    1,
+    132
+   ]
+  },
+  "palm": {
+   "title": "Alexandra Chauran, Palmistry Every Day (2013) — OCR .md",
+   "drive_id": "1n7ERTEpYfVYIEbq7MCUx_rZAF33HvOmt",
+   "chars": 310123,
+   "md_pages": 255,
+   "page_range": [
+    1,
+    268
+   ]
+  }
+ },
+ "lenormand": {
+  "dunn_cards": [
+   {
+    "number": 1,
+    "name": "Rider",
+    "keywords": [
+     "Travel",
+     "Visitors/Visits",
+     "Go",
+     "Quick"
+    ],
+    "playing_card": "9 of Hearts",
+    "source": "dunn",
+    "page": 33,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 2,
+    "name": "Clover",
+    "keywords": [
+     "Luck",
+     "Unexpected but pleasant",
+     "Serendipitous"
+    ],
+    "playing_card": "6 of Diamonds",
+    "source": "dunn",
+    "page": 33,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 3,
+    "name": "Ship",
+    "keywords": [
+     "Long distance travel",
+     "Far away",
+     "Foreign"
+    ],
+    "playing_card": "10 of Spades",
+    "source": "dunn",
+    "page": 34,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 4,
+    "name": "House",
+    "keywords": [
+     "Home",
+     "Family"
+    ],
+    "playing_card": "King of Hearts",
+    "source": "dunn",
+    "page": 34,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 5,
+    "name": "Tree",
+    "keywords": [
+     "Health",
+     "Spiritual",
+     "Body"
+    ],
+    "playing_card": "7 of Hearts",
+    "source": "dunn",
+    "page": 35,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 6,
+    "name": "Clouds",
+    "keywords": [
+     "Confusion",
+     "Unclear"
+    ],
+    "playing_card": "King of Clubs",
+    "source": "dunn",
+    "page": 35,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 7,
+    "name": "Snake",
+    "keywords": [
+     "Betrayal",
+     "Vice",
+     "Devious",
+     "Deception"
+    ],
+    "playing_card": "Queen of Clubs",
+    "source": "dunn",
+    "page": 36,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 8,
+    "name": "Coffin",
+    "keywords": [
+     "End",
+     "Change"
+    ],
+    "playing_card": "9 of Diamonds",
+    "source": "dunn",
+    "page": 36,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 9,
+    "name": "Flowers",
+    "keywords": [
+     "Beautiful",
+     "Pleasant",
+     "Gift"
+    ],
+    "playing_card": "Queen of Spades",
+    "source": "dunn",
+    "page": 37,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 10,
+    "name": "Scythe",
+    "keywords": [
+     "Cut",
+     "End",
+     "Choose"
+    ],
+    "playing_card": "Jack of Diamonds",
+    "source": "dunn",
+    "page": 37,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 11,
+    "name": "Whip",
+    "keywords": [
+     "Strenuous",
+     "Pain",
+     "(According to Sylvie Steinbach, sex)"
+    ],
+    "playing_card": "Jack of Clubs",
+    "source": "dunn",
+    "page": 38,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ],
+    "note": "Manual insert: description lacks sentence period, regex missed it"
+   },
+   {
+    "number": 12,
+    "name": "Birds",
+    "keywords": [
+     "Talk",
+     "Speak",
+     "Conversation",
+     "Rumor"
+    ],
+    "playing_card": "7 of Diamonds",
+    "source": "dunn",
+    "page": 38,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 13,
+    "name": "Child",
+    "keywords": [
+     "Young",
+     "Small",
+     "Innocent",
+     "New"
+    ],
+    "playing_card": "Jack of Spades",
+    "source": "dunn",
+    "page": 39,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 14,
+    "name": "Fox",
+    "keywords": [
+     "Clever",
+     "Deceive",
+     "(According to Sylvie Steinbach, work and employment",
+     ")"
+    ],
+    "playing_card": "9 of Clubs",
+    "source": "dunn",
+    "page": 39,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 15,
+    "name": "Bear",
+    "keywords": [
+     "Power",
+     "Strength",
+     "Boss",
+     "(According to Sylvie Steinbach, cash flow",
+     ")"
+    ],
+    "playing_card": "10 of Clubs",
+    "source": "dunn",
+    "page": 40,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 16,
+    "name": "Stars",
+    "keywords": [
+     "Success",
+     "Vision",
+     "Occult",
+     "Mind"
+    ],
+    "playing_card": "6 of Hearts",
+    "source": "dunn",
+    "page": 40,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 17,
+    "name": "Stork",
+    "keywords": [
+     "Change",
+     "Improvement"
+    ],
+    "playing_card": "Queen of Hearts",
+    "source": "dunn",
+    "page": 41,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 18,
+    "name": "Dog",
+    "keywords": [
+     "Friend",
+     "Familiar",
+     "Loyal"
+    ],
+    "playing_card": "10 of Hearts",
+    "source": "dunn",
+    "page": 41,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 19,
+    "name": "Tower",
+    "keywords": [
+     "Official",
+     "Institution",
+     "Govern",
+     "Tall"
+    ],
+    "playing_card": "6 of Spades",
+    "source": "dunn",
+    "page": 42,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 20,
+    "name": "Garden",
+    "keywords": [
+     "Public",
+     "Gathering",
+     "People"
+    ],
+    "playing_card": "8 of Spades",
+    "source": "dunn",
+    "page": 42,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 21,
+    "name": "Mountain",
+    "keywords": [
+     "Obstacle",
+     "Wall",
+     "Delay"
+    ],
+    "playing_card": "8 of Clubs",
+    "source": "dunn",
+    "page": 43,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 22,
+    "name": "Crossroads",
+    "keywords": [
+     "Options",
+     "Multiple",
+     "Progress"
+    ],
+    "playing_card": "Queen of Diamonds",
+    "source": "dunn",
+    "page": 43,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 23,
+    "name": "Mice",
+    "keywords": [
+     "Loss",
+     "Annoy",
+     "Waste"
+    ],
+    "playing_card": "7 of Clubs",
+    "source": "dunn",
+    "page": 44,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 24,
+    "name": "Heart",
+    "keywords": [
+     "Love",
+     "Emotion",
+     "Happy"
+    ],
+    "playing_card": "Jack of Hearts",
+    "source": "dunn",
+    "page": 44,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 25,
+    "name": "Ring",
+    "keywords": [
+     "Agreement",
+     "Marriage",
+     "Contract",
+     "Circle"
+    ],
+    "playing_card": "Ace of Spades",
+    "source": "dunn",
+    "page": 45,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 26,
+    "name": "Book",
+    "keywords": [
+     "Learning",
+     "Writing",
+     "Secret",
+     "Occult",
+     "Memory"
+    ],
+    "playing_card": "10 of Diamonds",
+    "source": "dunn",
+    "page": 45,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 27,
+    "name": "Letter",
+    "keywords": [
+     "Written communication",
+     "Document",
+     "Certificate"
+    ],
+    "playing_card": "7 of Spades",
+    "source": "dunn",
+    "page": 46,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 28,
+    "name": "Gentleman",
+    "keywords": [
+     "The querent if male; otherwise, a man"
+    ],
+    "playing_card": "Ace of Hearts",
+    "source": "dunn",
+    "page": 46,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 29,
+    "name": "Lady",
+    "keywords": [
+     "The querent if female; otherwise, a woman"
+    ],
+    "playing_card": "Ace of Spades",
+    "source": "dunn",
+    "page": 47,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 30,
+    "name": "Lily",
+    "keywords": [
+     "Complete",
+     "Peace",
+     "Old",
+     "Wise",
+     "(In the German tradition, sex",
+     ")"
+    ],
+    "playing_card": "King of Spades",
+    "source": "dunn",
+    "page": 47,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 31,
+    "name": "Sun",
+    "keywords": [
+     "Ego",
+     "Outward self",
+     "Heat",
+     "Bright",
+     "Success"
+    ],
+    "playing_card": "Ace of Diamonds",
+    "source": "dunn",
+    "page": 48,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 32,
+    "name": "Moon",
+    "keywords": [
+     "Inner self",
+     "Emotions",
+     "Fame",
+     "Intuition",
+     "Dreams"
+    ],
+    "playing_card": "8 of Hearts",
+    "source": "dunn",
+    "page": 48,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 33,
+    "name": "Key",
+    "keywords": [
+     "Aha! Fate",
+     "Pay attention! Yes"
+    ],
+    "playing_card": "8 of Diamonds",
+    "source": "dunn",
+    "page": 49,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 34,
+    "name": "Fish",
+    "keywords": [
+     "Independent",
+     "Wealth",
+     "Freedom",
+     "Adventure"
+    ],
+    "playing_card": "King of Diamonds",
+    "source": "dunn",
+    "page": 49,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 35,
+    "name": "Anchor",
+    "keywords": [
+     "Stable",
+     "Lifestyle",
+     "Persevere",
+     "Lasting"
+    ],
+    "playing_card": "9 of Spades",
+    "source": "dunn",
+    "page": 50,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "number": 36,
+    "name": "Cross",
+    "keywords": [
+     "Burden",
+     "Worry",
+     "Pain",
+     "Religion"
+    ],
+    "playing_card": "6 of Clubs",
+    "source": "dunn",
+    "page": 50,
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   }
+  ],
+  "rana_cards": [
+   {
+    "number": 1,
+    "name_es": "Jinete",
+    "playing_card": "9 of Hearts",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 55,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 2,
+    "name_es": "Trébol",
+    "playing_card": "6 of Diamonds",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 63,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 3,
+    "name_es": "Enviar [Ship mistranslated]",
+    "playing_card": "10 of Spades",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 72,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 4,
+    "name_es": "Casa",
+    "playing_card": "King of Hearts",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 84,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 5,
+    "name_es": "Árbol",
+    "playing_card": "7 of Hearts",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 94,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 6,
+    "name_es": "nubes",
+    "playing_card": "King of Clubs",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 104,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 7,
+    "name_es": "Serpiente",
+    "playing_card": "Queen of Clubs",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 113,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 8,
+    "name_es": "Ataúd",
+    "playing_card": "9 of Diamonds",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 124,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 9,
+    "name_es": "Ramo de flores",
+    "playing_card": "Queen of Spades",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 133,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 10,
+    "name_es": "Guadaña",
+    "playing_card": "Jack of Diamonds",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 140,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 11,
+    "name_es": "Látigo",
+    "playing_card": "Jack of Clubs",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 148,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 12,
+    "name_es": "Aves",
+    "playing_card": "7 of Diamonds",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 157,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 13,
+    "name_es": "Niño",
+    "playing_card": "Jack of Spades",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 165,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 14,
+    "name_es": "zorro",
+    "playing_card": "9 of Clubs",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 174,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 15,
+    "name_es": "Oso",
+    "playing_card": "10 of Clubs",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 183,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 16,
+    "name_es": "Estrellas",
+    "playing_card": "6 of Hearts (heading OCR-garbled; inferred from sequence, verify)",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 190,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 17,
+    "name_es": "Cigüeña",
+    "playing_card": "Queen of Hearts",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 203,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 18,
+    "name_es": "Perro",
+    "playing_card": "10 of Hearts",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 213,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 19,
+    "name_es": "Torre",
+    "playing_card": "6 of Spades",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 221,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 20,
+    "name_es": "Jardín",
+    "playing_card": "8 of Spades",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 233,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 21,
+    "name_es": "Montaña",
+    "playing_card": "8 of Clubs",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 241,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 22,
+    "name_es": "Encrucijada",
+    "playing_card": "Queen of Diamonds",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 248,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 23,
+    "name_es": "Ratones",
+    "playing_card": "7 of Clubs",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 258,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 24,
+    "name_es": "Corazón",
+    "playing_card": "Jack of Hearts",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 269,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 25,
+    "name_es": "anillo",
+    "playing_card": "Ace of Clubs",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 276,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 26,
+    "name_es": "Libro",
+    "playing_card": "10 of Diamonds",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 284,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 27,
+    "name_es": "Carta",
+    "playing_card": "7 of Spades",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 292,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 28,
+    "name_es": "Hombre",
+    "playing_card": "Ace of Hearts",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 301,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 29,
+    "name_es": "Mujer",
+    "playing_card": "Ace of Spades",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 307,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 30,
+    "name_es": "lirios",
+    "playing_card": "King of Spades",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 313,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 31,
+    "name_es": "Dom [Sun mistranslated]",
+    "playing_card": "Ace of Diamonds",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 322,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 32,
+    "name_es": "Luna",
+    "playing_card": "8 of Hearts",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 330,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 33,
+    "name_es": "Llave",
+    "playing_card": "8 of Diamonds",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 338,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 34,
+    "name_es": "Pez",
+    "playing_card": "King of Diamonds",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 347,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 35,
+    "name_es": "Ancla",
+    "playing_card": "9 of Spades",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 355,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "number": 36,
+    "name_es": "Cruzar [Cross mistranslated]",
+    "playing_card": "6 of Clubs",
+    "keywords": [],
+    "keywords_note": "No keyword list; per-card contextual-meaning lists (Future/nuance/person/health-spirit/money/time/advice/orientation/traditional GT) in duplicated Spanish MT — prose/list hybrid, not cleanly parseable without re-translation",
+    "source": "rana",
+    "page": 363,
+    "tags": [
+     "SYMBOLIC"
+    ]
+   }
+  ],
+  "playing_card_conflicts": [
+   {
+    "number": 25,
+    "card": "Ring",
+    "dunn": "Ace of Spades (p45; duplicates Dunn's own Lady=Ace of Spades p47 — internal inconsistency, likely Dunn/OCR error)",
+    "rana": "Ace of Clubs (p276)"
+   }
+  ],
+  "rana_nuance_categories": {
+   "source": "rana",
+   "pages": "52-54",
+   "tags": [
+    "SYMBOLIC"
+   ],
+   "action": [
+    1,
+    3,
+    10,
+    11,
+    12,
+    17,
+    22,
+    33,
+    34
+   ],
+   "portrait": [
+    7,
+    13,
+    14,
+    15,
+    18,
+    19,
+    21,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "mood": [
+    2,
+    4,
+    6,
+    8,
+    9,
+    16,
+    20,
+    23,
+    24,
+    31,
+    32,
+    33,
+    36
+   ],
+   "time": [
+    1,
+    5,
+    10,
+    23,
+    30,
+    32,
+    35
+   ],
+   "note": "Lists as printed (Spanish names mapped to numbers); Key(33) appears in both action and mood — overlap preserved."
+  },
+  "dunn_symbolic_domains": {
+   "source": "dunn",
+   "page": 203,
+   "tags": [
+    "SYMBOLIC"
+   ],
+   "external_world": [
+    6,
+    7,
+    8,
+    16,
+    20,
+    21,
+    31,
+    32
+   ],
+   "animals": [
+    12,
+    14,
+    15,
+    17,
+    18,
+    23
+   ],
+   "objects_tools": [
+    10,
+    11,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    36
+   ],
+   "people": [
+    1,
+    13,
+    28,
+    29
+   ],
+   "plants": [
+    2,
+    5,
+    9,
+    30
+   ],
+   "edifices_machines": [
+    3,
+    4,
+    19
+   ]
+  },
+  "spreads": [
+   {
+    "name": "Answer Line (3 / 5 / 7-card line)",
+    "source": "rana",
+    "pages": "375-396",
+    "schema": "Short horizontal line read left=past, centre=present/focus, right=future; pairs/triples combined as sentence",
+    "tags": [
+     "RITUAL",
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "name": "Box Spread 3x3 (9)",
+    "source": "rana",
+    "pages": "397-403",
+    "schema": "ABC/DEF/GHI. Reads: rows (past/present/future layers A+D+G etc.), X diagonals A+E+I & C+E+G (indirect), Cross B+E+H & D+E+F (direct), Diamond B+D+F+H around centre (summary)",
+    "tags": [
+     "RITUAL",
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "name": "Decision Spread",
+    "source": "rana",
+    "pages": "408-413",
+    "schema": "Two option columns (A vs B), count positive vs negative cards per option before combining",
+    "tags": [
+     "RITUAL"
+    ]
+   },
+   {
+    "name": "Astrological Houses (12x3=36)",
+    "source": "rana",
+    "pages": "414-423",
+    "schema": "12 houses (Aries..Pisces order, wheel from 9-o'clock or line), 3 cards per house",
+    "tags": [
+     "RITUAL",
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "name": "Pyramid Spread",
+    "source": "rana",
+    "pages": "424-426",
+    "schema": "Adaptable multi-subject pyramid; layout figure-dependent (OCR)",
+    "tags": [
+     "RITUAL"
+    ]
+   },
+   {
+    "name": "Cross Spread (5)",
+    "source": "rana",
+    "pages": "427-429",
+    "schema": "A cause, B focus, C result, D driver, E underlying current; read in combinations",
+    "tags": [
+     "RITUAL",
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "name": "Grand Tableau 8x4+4",
+    "source": "rana",
+    "pages": "438-499",
+    "schema": "All 36; significator/focus cards; X axis left=past right=future, Y axis above=mind/concern below=controlled/accepted; box 3x3 around significator; corners 1,8,25,32; houses = positions 1-36 named by native card; knighting (chess-knight L: 2+1) pairs; timing = count empty spaces significator->event card (+/-1 unit); edge cases: significator top row / far right -> reshuffle up to 3x",
+    "tags": [
+     "RITUAL",
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "name": "Grand Tableau / Book of Life 8x4+4 (rival 4x9)",
+    "source": "dunn",
+    "pages": "147-157",
+    "schema": "4 rows of 8 + centred row of 4 (Ferrer variant cited: 4 rows of 9). Steps: charge signifier(s); card1=theme; significator position (left/right/top/bottom); orthogonal neighbours=current condition; above=plans/coming-into-being, below=overcoming/repressing, right/front=future, left/behind=past; diagonals UR future-plans, DR unconscious future, UL past ideas, DL obstacles overcome; houses (position n read through card n); corners 1,8,25,32,33,36 as general trends",
+    "tags": [
+     "RITUAL",
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "name": "No Layout (Steinbach, via Dunn)",
+    "source": "dunn",
+    "pages": "158",
+    "schema": "Charge multiple signifiers (querent/issue); lay only past/future around each — abbreviated tableau",
+    "tags": [
+     "RITUAL"
+    ]
+   },
+   {
+    "name": "Petit Tableau (2 rows x 5)",
+    "source": "dunn",
+    "pages": "158-162",
+    "schema": "Charge 2 locations (querent + question) as houses; 5 cards/row, middle on charged house; front=future, behind=past; vertical pairs read as interaction; deal order 4-2-1-3-5 / 9-7-6-8-10",
+    "tags": [
+     "RITUAL",
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "name": "Three-card line",
+    "source": "dunn",
+    "pages": "52,131-133",
+    "schema": "Centre=theme, flanks modify; also noun/verb spread: one card per significant noun/verb in written question",
+    "tags": [
+     "RITUAL"
+    ]
+   }
+  ],
+  "combination_rules": [
+   {
+    "source": "rana",
+    "pages": "15,377-396",
+    "rule": "Pair/triple read as sentence: first card topic/noun, following cards modify/qualify; order matters (A+B != B+A); one keyword per card first, then blend; context of question selects meaning layer",
+    "tags": [
+     "SYMBOLIC",
+     "RITUAL"
+    ]
+   },
+   {
+    "source": "dunn",
+    "pages": "51,149-150,164-165",
+    "rule": "Chunk lines into 2-3 card combinations; first card=topic, next=comment/qualifier, next=object; meaning = intersection of semantic sets (shared domain of the two cards)",
+    "tags": [
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "source": "dunn",
+    "pages": "144-146",
+    "rule": "Signifier table: money 15 Bear (cash flow) vs 34 Fish (wealth/investment), family/real estate 4, love 24, partnership 25, friend/lover 28/29/18, work 14 Fox (American) vs 35 Anchor (traditional European) — rival preserved, health 5, trip 3",
+    "tags": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   }
+  ]
+ },
+ "numerology": {
+  "letter_tables": [
+   {
+    "system": "Pythagorean",
+    "sources": [
+     "witch p33",
+     "triangle pp26-27",
+     "chinese p81 (Inclusion chart)"
+    ],
+    "table": {
+     "1": [
+      "A",
+      "J",
+      "S"
+     ],
+     "2": [
+      "B",
+      "K",
+      "T"
+     ],
+     "3": [
+      "C",
+      "L",
+      "U"
+     ],
+     "4": [
+      "D",
+      "M",
+      "V"
+     ],
+     "5": [
+      "E",
+      "N",
+      "W"
+     ],
+     "6": [
+      "F",
+      "O",
+      "X"
+     ],
+     "7": [
+      "G",
+      "P",
+      "Y"
+     ],
+     "8": [
+      "H",
+      "Q",
+      "Z"
+     ],
+     "9": [
+      "I",
+      "R"
+     ]
+    },
+    "note": "A=1..I=9, J=1..R=9, S=1..Z=8; no letter =9 in third cycle except I,R. Triangle adds raw values A1..Z26 written e.g. 12/3, and Y-as-vowel special case 27/9 (p50).",
+    "tags": [
+     "COMPUTATIONAL",
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "system": "Chaldean (Lagan)",
+    "sources": [
+     "chaldean p20 chart; verified against worked example p22 JOHN ADAM SMITH = 1,7,5,5 / 1,4,1,4 / 3,4,1,4,5"
+    ],
+    "table": {
+     "1": [
+      "A",
+      "I",
+      "J",
+      "Q",
+      "Y"
+     ],
+     "2": [
+      "B",
+      "K",
+      "R"
+     ],
+     "3": [
+      "C",
+      "G",
+      "L",
+      "S"
+     ],
+     "4": [
+      "D",
+      "M",
+      "T"
+     ],
+     "5": [
+      "E",
+      "H",
+      "N",
+      "X"
+     ],
+     "6": [
+      "U",
+      "V",
+      "W"
+     ],
+     "7": [
+      "O",
+      "Z"
+     ],
+     "8": [
+      "F",
+      "P"
+     ]
+    },
+    "note": "Values 1-8 only, no 9 assigned to any letter; chart OCR row order scrambled, table reconstructed from chart + worked example. Name used = commonly-used name, not necessarily birth name (p20) — rival to Triangle/Witch-strict birth-name rule.",
+    "tags": [
+     "COMPUTATIONAL",
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "system": "Career (Arnold)",
+    "sources": [
+     "career pp9-20"
+    ],
+    "table": null,
+    "note": "No letter table at all: date/time vibrations only. Prose/schema source for compound-number arithmetic.",
+    "tags": [
+     "COMPUTATIONAL"
+    ]
+   }
+  ],
+  "systems": [
+   {
+    "source": "chaldean",
+    "master_numbers": [
+     11,
+     22,
+     33
+    ],
+    "master_note": "'etc., run all the way up'; do not reduce; 11+22=33 (addition exception); masters function at reduced base off-peak (pp22-23)",
+    "reduction": "Sum per name-part -> sub-number -> digit-sum to single, stopping at master; keep sub-numbers as nuance layer",
+    "formulas": {
+     "lifepath": "month + day ONLY (no birth year) e.g. Sep 5 -> 14/5 (p32)",
+     "daily_name": "first+last sub-numbers combined then reduced (p24)",
+     "total_name": "all name parts, grand sub-total then reduced (p26)",
+     "whole_name": "each name part separately: first=social, middle=inner, last=domestic (p27)",
+     "letter_transits": "each letter value = years spent in that letter energy, cycling through name parts (pp20-21,35)"
+    },
+    "tags": [
+     "COMPUTATIONAL",
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "source": "witch",
+    "master_numbers": [
+     11,
+     22,
+     33,
+     44
+    ],
+    "reduction": "Digit-sum full date; stop at master; name numbers reduced per name-part then combined (master part kept, e.g. 1+11+5=17->8)",
+    "formulas": {
+     "life_path": "full birth date digit-sum (p28)",
+     "public_persona": "birth month+day (p29) [= Chaldean 'Lifepath' formula, different name/role]",
+     "yearly_cycle": "birth month+day+current year, 9-year cycles (p30)",
+     "expression": "all letters, Pythagorean (pp33-35)",
+     "souls_urge": "vowels only (pp35-36)",
+     "personality_filter": "consonants only; check: soul+personality=expression (pp36-37)",
+     "turning_point_age": "pre-reduction double-digit life-path total (p31)",
+     "pinnacles": "1st ends age 37-life_path, then 9-year pinnacles; rulers: 1st=public persona, 2nd=day+year, 3rd=sum 1st+2nd rulers, 4th=month+year (pp39-42, after Javane)"
+    },
+    "name_rule": "Chosen/connected name encouraged over strict birth name (p33)",
+    "tags": [
+     "COMPUTATIONAL",
+     "SYMBOLIC",
+     "RITUAL"
+    ]
+   },
+   {
+    "source": "triangle",
+    "master_numbers": [
+     11,
+     22,
+     33,
+     44
+    ],
+    "reduction": "Keep double-digit/base pairs (37/1); masters retained with base acknowledged (29/11 fluctuates 11<->2); totals >78 reduced stepwise (86->14/5)",
+    "formulas": {
+     "life_lesson": "full birthdate (= life path elsewhere) (pp29-30)",
+     "soul": "vowels of birth name (p35)",
+     "outer_personality": "consonants (pp38-39)",
+     "path_of_destiny": "UNREDUCED soul + UNREDUCED outer personality (p44)",
+     "personal_year": "birth month+day + year of last birthday; keep double-digit (45/9) (p51)",
+     "period_numbers": "3 four-month blocks from birth month; add age / life-lesson / soul respectively (p52)",
+     "personal_month": "calendar month + double-digit personal year (50/5) (p53)",
+     "double_digit_delineations": "numbers 1-78 mapped to tarot: 1-22 Major Arcana, 23-36 Wands, 37-50 Cups, 51-64 Swords, 65-78 Pentacles (TOC p10)"
+    },
+    "name_rule": "Birth name (p26)",
+    "tags": [
+     "COMPUTATIONAL",
+     "SYMBOLIC"
+    ]
+   },
+   {
+    "source": "chinese",
+    "master_numbers": [
+     11,
+     22
+    ],
+    "master_note": "Life path only 1-9,11,22; personal year 11/22 ARE reduced to 2/4 but flagged stronger (p72)",
+    "reduction": "Column-sum method (month+day+year as whole numbers, then digit-sum) to preserve masters; straight digit-line can lose master (pp17-18) — rival reduction procedure",
+    "formulas": {
+     "life_path": "column sum full birth date (p17)",
+     "lo_shu_western_grid": "Birth-date digits placed: top row 3,6,9 / mid 2,5,8 / bottom 1,4,7 (p39)",
+     "lo_shu_traditional_grid": "4,9,2 / 3,5,7 / 8,1,6, all lines sum 15 (pp13,39) — rival orientation preserved",
+     "planes": "rows top=Mental, mid=Emotional, bottom=Practical; cols 123=Thought, 456=Will, 789=Action (p41)",
+     "arrows_strength": {
+      "determination": [
+       1,
+       5,
+       9
+      ],
+      "compassion/mysticism": [
+       3,
+       5,
+       7
+      ],
+      "intellect": [
+       3,
+       6,
+       9
+      ],
+      "emotional_balance": [
+       2,
+       5,
+       8
+      ],
+      "practicality": [
+       1,
+       4,
+       7
+      ],
+      "planner": [
+       1,
+       2,
+       3
+      ],
+      "willpower": [
+       4,
+       5,
+       6
+      ],
+      "activity": [
+       7,
+       8,
+       9
+      ]
+     },
+     "arrows_weakness_absent": {
+      "indecision": [
+       1,
+       2,
+       3
+      ],
+      "skepticism": [
+       3,
+       5,
+       7
+      ],
+      "poor_memory": [
+       3,
+       6,
+       9
+      ],
+      "emotional_sensitivity": [
+       2,
+       5,
+       8
+      ],
+      "impracticality": [
+       1,
+       4,
+       7
+      ],
+      "frustrations": [
+       4,
+       5,
+       6
+      ],
+      "hesitation": [
+       7,
+       8,
+       9
+      ]
+     },
+     "arrows_note": "Book states 15 arrows (p59); 8 strength + 7 weakness named; absent-1,5,9 unnamed in extracted text",
+     "personal_year": "column sum month+day+current year, 9-yr epicycle (pp71-72)",
+     "pyramids_pinnacles": "Reduce month/day/year separately (masters kept), stack-add (p76)",
+     "inclusion": "Pythagorean letter counts of name into grid (p81)",
+     "expression_soul_urge": "Western add-on: all letters / vowels, Y in Evelyn = vowel (pp94-95)"
+    },
+    "tags": [
+     "COMPUTATIONAL",
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   {
+    "source": "career",
+    "master_numbers": [
+     11,
+     22,
+     33
+    ],
+    "master_note": "'and other numbers in this form' (repdigits); stand alone, not broken down; compounds written (11,2) etc. (pp12-13)",
+    "reduction": "Digit-sum except masters; unique compound arithmetic: add main-nine parts and master parts separately, comma notation (pp14-16); subtraction: no negatives (drop sign), masters reduced to base for subtraction, multiple valid answers admitted (pp17-20)",
+    "formulas": {
+     "work_numbers": [
+      1,
+      4,
+      8,
+      22
+     ],
+     "descriptor_numbers": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      9,
+      11
+     ],
+     "universal_year": "digit-sum of calendar year (p44)",
+     "personal_year": "universal year + reduced birth month + reduced birth day (pp44-45)",
+     "chart": "positions a=month digit, b=personal year, c=base-line third number; week digits from a+b, b+c, etc.; attainments = bottom triangle h,i,j by subtraction (pp42-43,51)"
+    },
+    "tags": [
+     "COMPUTATIONAL",
+     "SYMBOLIC"
+    ]
+   }
+  ],
+  "conflicts": [
+   "Life path inputs: Chaldean month+day only vs Witch/Triangle/Chinese full date. Witch 'public persona' = Chaldean 'lifepath' formula.",
+   "Master sets: 11/22 (Chinese) vs 11/22/33 (Chaldean, Career) vs 11/22/33/44 (Witch, Triangle); Chaldean/Career allow higher repdigits.",
+   "Personal-year master handling: Chinese reduces 11/22->2/4 (flagged), Triangle keeps double-digit 45/9, Career keeps compounds (11,2).",
+   "Reduction procedure: Chinese column-sum vs Witch/Triangle straight digit-sum can yield different master outcomes.",
+   "Name basis: birth name (Triangle; Witch strict) vs commonly-used/chosen name (Chaldean, Witch practice).",
+   "Y as vowel: Triangle sound-based + 27/9 special; Chinese example Y=vowel; Witch examples treat Y consonant-side implicitly (no rule stated in extracted pages).",
+   "Letter values: Pythagorean 1-9 cycles vs Chaldean 1-8 sound-based, no 9; e.g. S=1 Pythag vs 3 Chaldean, F=6 both, J=1 both."
+  ]
+ },
+ "palmistry": {
+  "source": "palm",
+  "tags": [
+   "SYMBOLIC",
+   "HISTORICAL"
+  ],
+  "lines": [
+   {
+    "name": "Heart line",
+    "location": "Highest major line; percussive (ulnar) edge across upper palm to under/within a finger mount",
+    "keywords": [
+     "love life",
+     "dating/marriage as journey"
+    ],
+    "page": 21
+   },
+   {
+    "name": "Head line",
+    "location": "Below heart line, mid-palm, from thumb/index webbing toward mid-palm",
+    "keywords": [
+     "intellect",
+     "thinking style"
+    ],
+    "page": 22
+   },
+   {
+    "name": "Life line",
+    "location": "From thumb/index webbing, swoops around thumb (Venus mount) to mid-palm/wrist",
+    "keywords": [
+     "life journey",
+     "health",
+     "travel",
+     "living situation"
+    ],
+    "page": 22
+   },
+   {
+    "name": "Destiny / Fate line (line of Saturn)",
+    "location": "Vertical mid-palm, base rising toward middle (Saturn) finger",
+    "keywords": [
+     "career",
+     "duties",
+     "fate"
+    ],
+    "page": "22-23"
+   },
+   {
+    "name": "Jupiter line",
+    "location": "Vertical under index finger",
+    "keywords": [
+     "leadership",
+     "authority"
+    ],
+    "page": 23
+   },
+   {
+    "name": "Apollo / Sun line",
+    "location": "Vertical under ring finger",
+    "keywords": [
+     "recognition",
+     "creative influence",
+     "success"
+    ],
+    "page": "23,58"
+   },
+   {
+    "name": "Mercury line",
+    "location": "Vertical under pinkie",
+    "keywords": [
+     "communication",
+     "family role",
+     "helping"
+    ],
+    "page": 23
+   },
+   {
+    "name": "Hepatica / Health line",
+    "location": "Figure 1 label; discussed p142",
+    "keywords": [
+     "health"
+    ],
+    "page": "21,142"
+   },
+   {
+    "name": "Simian crease",
+    "location": "Head+heart fused as one line",
+    "keywords": [
+     "single-minded",
+     "stubborn"
+    ],
+    "page": "22,63"
+   },
+   {
+    "name": "Girdle of Venus",
+    "location": "Horizontal scoop below Apollo/Saturn fingers",
+    "keywords": [
+     "aesthetic judgement"
+    ],
+    "page": 55
+   },
+   {
+    "name": "Intuition line",
+    "location": "Curved, percussive base up through lunar mount",
+    "keywords": [
+     "healing/psychic vocation by terminus"
+    ],
+    "page": 55
+   },
+   {
+    "name": "Magic bracelet / rascettes",
+    "location": "Three deep lines crossing wrist",
+    "keywords": [
+     "travel safety"
+    ],
+    "page": 56
+   },
+   {
+    "name": "Ring of Solomon",
+    "location": "Curve cupping Jupiter mount",
+    "keywords": [
+     "service/psychic calling"
+    ],
+    "page": 57
+   },
+   {
+    "name": "Ring of Saturn",
+    "location": "Curve cupping Saturn mount",
+    "keywords": [
+     "barrier to goal"
+    ],
+    "page": 63
+   },
+   {
+    "name": "Sister line",
+    "location": "Parallel thumb-side of life line",
+    "keywords": [
+     "protection",
+     "double life"
+    ],
+    "page": 57
+   },
+   {
+    "name": "Via lascivia",
+    "location": "Jupiter finger to Mercury finger",
+    "keywords": [
+     "physical passion"
+    ],
+    "page": 58
+   },
+   {
+    "name": "Triangle of earnings",
+    "location": "Head line + Saturn line + connecting line",
+    "keywords": [
+     "holding money"
+    ],
+    "page": 58
+   },
+   {
+    "name": "Medical stigmata",
+    "location": "Five parallel lines on Mercury mount",
+    "keywords": [
+     "healing luck"
+    ],
+    "page": 56
+   },
+   {
+    "name": "Mark of the teacher / teacher's square",
+    "location": "Mercury mount lines / square on-under Jupiter mount",
+    "keywords": [
+     "teaching"
+    ],
+    "page": 56
+   }
+  ],
+  "mounts": [
+   {
+    "name": "Jupiter",
+    "location": "Under index finger",
+    "keywords": [
+     "leadership",
+     "authority",
+     "success drive"
+    ],
+    "page": "25,27"
+   },
+   {
+    "name": "Saturn",
+    "location": "Under middle finger",
+    "keywords": [
+     "duties",
+     "obligations",
+     "career",
+     "finances"
+    ],
+    "page": "26,27"
+   },
+   {
+    "name": "Apollo (Sun)",
+    "location": "Under ring finger",
+    "keywords": [
+     "creativity",
+     "arts",
+     "recognition"
+    ],
+    "page": "26,27"
+   },
+   {
+    "name": "Mercury",
+    "location": "Under pinkie",
+    "keywords": [
+     "communication",
+     "business",
+     "family"
+    ],
+    "page": "26-27"
+   },
+   {
+    "name": "Venus",
+    "location": "Thumb base / thenar",
+    "keywords": [
+     "romantic love",
+     "sexual passion",
+     "sensuality"
+    ],
+    "page": 28
+   },
+   {
+    "name": "Lunar (Moon)",
+    "location": "Percussive edge opposite Venus",
+    "keywords": [
+     "deep psyche",
+     "dreams",
+     "subconscious"
+    ],
+    "page": 29
+   },
+   {
+    "name": "Active Mars",
+    "location": "Web between palm and index finger",
+    "keywords": [
+     "assertiveness",
+     "aggression",
+     "temper"
+    ],
+    "page": 29
+   },
+   {
+    "name": "Passive Mars",
+    "location": "Percussive side above lunar mount, opposite active Mars",
+    "keywords": [
+     "defence",
+     "reaction"
+    ],
+    "page": 29
+   },
+   {
+    "name": "Plain of Mars",
+    "location": "Valley between head and heart lines, between Mars mounts",
+    "keywords": [
+     "conflict arena"
+    ],
+    "page": 30
+   },
+   {
+    "name": "Uranus",
+    "location": "Percussive edge between passive Mars and lunar mount",
+    "keywords": [
+     "inventiveness",
+     "idealism"
+    ],
+    "page": 30
+   },
+   {
+    "name": "Neptune",
+    "location": "Inner edge of lunar mount",
+    "keywords": [
+     "travel",
+     "building dreams into reality"
+    ],
+    "page": 30
+   },
+   {
+    "name": "Pluto",
+    "location": "Inner palm base at wrist, hugging Venus or lunar mount; 'movable'",
+    "keywords": [
+     "transformation",
+     "siblings"
+    ],
+    "page": 30
+   }
+  ],
+  "fingers": [
+   {
+    "name": "Thumb",
+    "keywords": [
+     "will"
+    ],
+    "phalanges_tip_to_base": [
+     "Rhea",
+     "Athena",
+     "Venus"
+    ],
+    "page": 25
+   },
+   {
+    "name": "Index = Jupiter",
+    "keywords": [
+     "leadership",
+     "authority"
+    ],
+    "page": 25
+   },
+   {
+    "name": "Middle = Saturn",
+    "keywords": [
+     "duties",
+     "career",
+     "finances"
+    ],
+    "page": 26
+   },
+   {
+    "name": "Ring = Apollo",
+    "keywords": [
+     "creativity",
+     "arts"
+    ],
+    "page": 26
+   },
+   {
+    "name": "Pinkie = Mercury ('ear finger' older texts)",
+    "keywords": [
+     "communication"
+    ],
+    "page": 26
+   }
+  ],
+  "schema_rules": [
+   "Mount under a finger shares that finger's domain; mark between mounts = read both domains (p27)",
+   "Minor-mark meaning = mark type x location domain (pp32-33); stars/grilles=warning, squares/ovals/circles/triangles/crosses=positive (pp33-34)",
+   "Active/dominant hand = present/changing; passive/non-dominant = enduring traits, past, destiny forming (p37)",
+   "Line depth = energy given to area; deepening/lengthening/splitting tracked over time (pp35,39)",
+   "Hand-shape types earth/air/fire/water present (pp154-155) — figure/prose, not table-extracted"
+  ],
+  "note": "Single palmistry source in wave; no rival scheme to preserve. Figures 1-3 (lines/mounts) OCR-garbled; schema rebuilt from Ch.1 text pp20-30."
+ },
+ "blockers": [
+  "Rana .md is Spanish machine translation with every line duplicated and MT errors (Ship->Enviar, Sun->Dom, Cross->Cruzar); keyword-level extraction not reliable — needs English edition or re-translation pass. Playing-card insets and spread schemas still extractable.",
+  "Rana card 16 playing-card heading OCR-garbled; 6 of Hearts inferred from Piquet sequence/Dunn, flagged in JSON.",
+  "Dunn Ring=Ace of Spades duplicates Lady; conflict vs Rana Ace of Clubs preserved, not resolved.",
+  "Career book: no letter table, no life-path/destiny formulas (time vibrations only) — flagged, not a gap in extraction.",
+  "Chinese/Palmistry/Triangle/Career are OCR .md: figures (Lo Shu diagrams, palm figs, triangle blueprint, career chart positions) partially garbled; schemas taken from text.",
+  ".md.md duplicates in index not downloaded (assumed duplicates of .md); personal numerology file not opened per rules."
+ ]
+}

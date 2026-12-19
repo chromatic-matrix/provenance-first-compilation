@@ -36,7 +36,10 @@ This repository is the audit trail that lets you check.
 | Path | Contents |
 |---|---|
 | [`system/`](system/) | The method: architecture, JSON schemas, templates, starter kit, whitepaper draft |
-| [`dataset/`](dataset/) | 1,733-edge conflict-preserving correspondence ontology (v0.1.0) + schema |
+| [`dataset/`](dataset/) | 1,733-edge conflict-preserving correspondence ontology (v0.1.0, clusters A–H) + schema; `dataset/clusters/` adds clusters I–T extracted JSON + mining reports (alchemy, sound, alphabets/runes, crystals, mythology, geomancy, Lenormand, angels/demons, witchcraft, chakra/yoga — merging into edges v0.2 next) |
+| [`proofs/`](proofs/) | Pre-registered proof protocols (predicted-vs-actual, blind benchmark) — designed, not yet run |
+| [`docs/lineage/`](docs/lineage/) | Ontology spec, book-mining protocol, UI Foundry/118-module summaries, sanitized mining ledger |
+| [`tools/`](tools/) | `validate_edges.py` + CI workflow enforcing the dataset contract |
 | [`docs/`](docs/) | Architecture, whitepaper, starter kit (reading copies) |
 | [`licenses/`](licenses/) | GPL-3.0 full text; CC-BY-SA-4.0 note (see TODO) |
 

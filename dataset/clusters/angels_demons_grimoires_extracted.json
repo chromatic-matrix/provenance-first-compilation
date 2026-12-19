@@ -1,0 +1,2689 @@
+{
+ "cluster": "R_ANGELS_DEMONS_GRIMOIRES",
+ "generated": "2026-12-19",
+ "sources_read": [
+  "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+  "Greater Keys Of Solomon I.md.md",
+  "The Book of Grimoires.md",
+  "Dictionary of Angels - Gustav Davidson.md",
+  "Encyclopedia of Angels - Richard Webster.md",
+  "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+  "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+  "The Magical Treatise of Solomon or Hygromanteia - Ioannis Marathakis (wizardforums.com).md",
+  "GRIMOIRE - DR STEPHEN. CLARK SKINNER (DANIEL.)_ Daniel Clark - Ars Notoria -- the Grimoire of Rapid Learning by Magic, with the Golden Flowers of Apollonius of Tyana_ A Mediaeval Grimoire De (2019).md",
+  "Dr. Gal Sofer - Solomonic Magic - Methodology, Texts, and Histories (2025).md",
+  "Sacred Magic of the Angels (2nd Ed, 2011) - David Goddard.md",
+  "Solomonic_Grimoires_-_Lemegeton_II_The_Lesser_Key_Of_Solomon_Theurgia_Goetia_id952117765_size920.md"
+ ],
+ "record_count": 196,
+ "counts": {
+  "almadel_altitude_colors": 1,
+  "angel_hierarchy_rulers": 1,
+  "angel_hierarchy_scheme": 8,
+  "ars_paulina_hour_schema": 1,
+  "day_angel_scheme": 4,
+  "directional_emperors_theurgia": 1,
+  "goetic_demon_72": 71,
+  "goetic_demon_72_toc_only": 1,
+  "grimoire_inventory": 13,
+  "grimoire_schema": 1,
+  "planetary_correspondence": 7,
+  "planetary_incense_labels": 7,
+  "ritual_schema_labels": 4,
+  "safety_label": 1,
+  "shem_angel_72": 72,
+  "timing_rule": 3
+ },
+ "rules": "Structured facts only; no copyrighted prose; seal/sigil existence noted, artwork not reproduced; toxic materials label-only",
+ "records": [
+  {
+   "kind": "shem_angel_72",
+   "index": 1,
+   "name": "Vehuiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.50 'The Powers of Vehuiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 2,
+   "name": "Yeliel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.52 'The Powers of Yeliel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 3,
+   "name": "Sitael",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.55 'The Powers of Sitael'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 4,
+   "name": "Elemiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.58 'The Powers of Elemiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 5,
+   "name": "Mahasiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.60 'The Powers of Mahasiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 6,
+   "name": "Lelahel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.62 'The Powers of Lelahel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 7,
+   "name": "Achaiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.64 'The Powers of Achaiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 8,
+   "name": "Cahetel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.66 'The Powers of Cahetel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 9,
+   "name": "Heziel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.68 'The Powers of Heziel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 10,
+   "name": "Eladiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.70 'The Powers of Eladiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 11,
+   "name": "Laviah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.72 'The Powers of Laviah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 12,
+   "name": "Hahaiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.75 'The Powers of Hahaiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 13,
+   "name": "Yezelel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.77 'The Powers of Yezelel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 14,
+   "name": "Mebahel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.80 'The Powers of Mebahel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 15,
+   "name": "Hariel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.82 'The Powers of Hariel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 16,
+   "name": "Hakemiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.84 'The Powers of Hakemiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 17,
+   "name": "Lavel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.86 'The Powers of Lavel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 18,
+   "name": "Keliel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.89 'The Powers of Keliel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 19,
+   "name": "Lovel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.91 'The Powers of Lovel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 20,
+   "name": "Pahaliah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.94 'The Powers of Pahaliah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 21,
+   "name": "Nelachel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.96 'The Powers of Nelachel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 22,
+   "name": "Yeyayel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.98 'The Powers of Yeyayel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 23,
+   "name": "Melahel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.100 'The Powers of Melahel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 24,
+   "name": "Chahuiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.102 'The Powers of Chahuiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 25,
+   "name": "Netahiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.104 'The Powers of Netahiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 26,
+   "name": "Haaiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.106 'The Powers of Haaiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 27,
+   "name": "Yeretel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.108 'The Powers of Yeretel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 28,
+   "name": "Shahahiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.110 'The Powers of Shahahiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 29,
+   "name": "Riyiyel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.113 'The Powers of Riyiyel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 30,
+   "name": "Omael",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.115 'The Powers of Omael'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 31,
+   "name": "Lecavel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.117 'The Powers of Lecavel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 32,
+   "name": "Vesheriah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.119 'The Powers of Vesheriah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 33,
+   "name": "Yichuiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.121 'The Powers of Yichuiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 34,
+   "name": "Lehachiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.123 'The Powers of Lehachiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 35,
+   "name": "Kevekiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.125 'The Powers of Kevekiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 36,
+   "name": "Menadel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.127 'The Powers of Menadel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 37,
+   "name": "Aniel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.130 'The Powers of Aniel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 38,
+   "name": "Chaamiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.133 'The Powers of Chaamiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 39,
+   "name": "Rehoel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.135 'The Powers of Rehoel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 40,
+   "name": "Yeyizel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.137 'The Powers of Yeyizel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 41,
+   "name": "Hahahel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.139 'The Powers of Hahahel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 42,
+   "name": "Michel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.141 'The Powers of Michel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 43,
+   "name": "Vevaliah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.143 'The Powers of Vevaliah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 44,
+   "name": "Yelahiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.146 'The Powers of Yelahiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 45,
+   "name": "Sealiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.148 'The Powers of Sealiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 46,
+   "name": "Ariel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.150 'The Powers of Ariel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 47,
+   "name": "Eshaliah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.152 'The Powers of Eshaliah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 48,
+   "name": "Mihel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.155 'The Powers of Mihel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 49,
+   "name": "Vehuel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.157 'The Powers of Vehuel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 50,
+   "name": "Daniel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.160 'The Powers of Daniel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 51,
+   "name": "Hachashiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.163 'The Powers of Hachashiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 52,
+   "name": "Omemiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.165 'The Powers of Omemiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 53,
+   "name": "Nenael",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.167 'The Powers of Nenael'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 54,
+   "name": "Nitel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.169 'The Powers of Nitel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 55,
+   "name": "Mivahiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.171 'The Powers of Mivahiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 56,
+   "name": "Poiel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.173 'The Powers of Poiel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 57,
+   "name": "Nememiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.175 'The Powers of Nememiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 58,
+   "name": "Yeyilel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.177 'The Powers of Yeyilel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 59,
+   "name": "Harachel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.179 'The Powers of Harachel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 60,
+   "name": "Metzerel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.181 'The Powers of Metzerel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 61,
+   "name": "Umabel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.183 'The Powers of Umabel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 62,
+   "name": "Yahahel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.185 'The Powers of Yahahel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 63,
+   "name": "Anuel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.187 'The Powers of Anuel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 64,
+   "name": "Machiel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.189 'The Powers of Machiel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 65,
+   "name": "Damebiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.191 'The Powers of Damebiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 66,
+   "name": "Menakel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.193 'The Powers of Menakel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 67,
+   "name": "Iyahel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.195 'The Powers of Iyahel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 68,
+   "name": "Chavuiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.198 'The Powers of Chavuiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 69,
+   "name": "Raahel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.200 'The Powers of Raahel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 70,
+   "name": "Yabamiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.202 'The Powers of Yabamiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 71,
+   "name": "Hayiel",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.204 'The Powers of Hayiel'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "shem_angel_72",
+   "index": 72,
+   "name": "Mumiah",
+   "system": "Shemhamphorasch 72 angels (Brand spelling)",
+   "seal_or_sigil_present": true,
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.207 'The Powers of Mumiah'",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 1,
+   "name": "Bael",
+   "alias_or_variant": null,
+   "rank_in_peterson": "King",
+   "legions_in_peterson": 66,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.112 'The Powers of Bael'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.23 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 2,
+   "name": "Agares",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": 31,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.114 'The Powers of Agares'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.23 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text; CONFLICT: secondary hand labels him King, main text Duke"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 3,
+   "name": "Vassago",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Prince",
+   "legions_in_peterson": 26,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.117 'The Powers of Vassago'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.24 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 4,
+   "name": "Gamigin",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Marquis",
+   "legions_in_peterson": 30,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.119 'The Powers of Gamigin'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.24 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 5,
+   "name": "Marbas",
+   "alias_or_variant": null,
+   "rank_in_peterson": "President",
+   "legions_in_peterson": 36,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.121 'The Powers of Marbas'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.25 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 6,
+   "name": "Valefar",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": 10,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.123 'The Powers of Valefar'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.25 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 7,
+   "name": "Amon",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Marquis",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.125 'The Powers of Amon'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.20 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 8,
+   "name": "Barbatos",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": 30,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.127 'The Powers of Barbatos'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.26 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 9,
+   "name": "Paimon",
+   "alias_or_variant": null,
+   "rank_in_peterson": "King",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.129 'The Powers of Paimon'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.26 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 10,
+   "name": "Buer",
+   "alias_or_variant": null,
+   "rank_in_peterson": "President",
+   "legions_in_peterson": 50,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.131 'The Powers of Buer'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.27 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 11,
+   "name": "Gusoin",
+   "alias_or_variant": "Gusion",
+   "rank_in_peterson": "Prince",
+   "legions_in_peterson": 25,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.134 'The Powers of Gusoin'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.28 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 12,
+   "name": "Sitri",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Prince",
+   "legions_in_peterson": 60,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.136 'The Powers of Sitri'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.28 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 13,
+   "name": "Beleth",
+   "alias_or_variant": null,
+   "rank_in_peterson": "King",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.138 'The Powers of Beleth'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.28 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 14,
+   "name": "Leraje",
+   "alias_or_variant": null,
+   "rank_in_peterson": null,
+   "legions_in_peterson": 30,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.140 'The Powers of Leraje'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.29 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 15,
+   "name": "Eligos",
+   "alias_or_variant": null,
+   "rank_in_peterson": null,
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.142 'The Powers of Eligos'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.30 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 16,
+   "name": "Zepar",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": 26,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.144 'The Powers of Zepar'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.30 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 17,
+   "name": "Botis",
+   "alias_or_variant": null,
+   "rank_in_peterson": "President",
+   "legions_in_peterson": 60,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.146 'The Powers of Botis'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.30 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 18,
+   "name": "Bathin",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": 30,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.148 'The Powers of Bathin'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.31 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 19,
+   "name": "Sallos",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": 30,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.150 'The Powers of Sallos'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.31 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 20,
+   "name": "Purson",
+   "alias_or_variant": null,
+   "rank_in_peterson": "King",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.152 'The Powers of Purson'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.31 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 21,
+   "name": "Marax",
+   "alias_or_variant": null,
+   "rank_in_peterson": "President",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.154 'The Powers of Marax'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.32 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; legion count rejected: footnote digits fused in OCR"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 22,
+   "name": "Ipos",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Earl",
+   "legions_in_peterson": 36,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.156 'The Powers of Ipos'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.32 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 23,
+   "name": "Aim",
+   "alias_or_variant": null,
+   "rank_in_peterson": "King",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.158 'The Powers of Aim'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.26 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 24,
+   "name": "Naberius",
+   "alias_or_variant": null,
+   "rank_in_peterson": null,
+   "legions_in_peterson": 19,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.160 'The Powers of Naberius'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.33 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 25,
+   "name": "Glasya",
+   "alias_or_variant": "Glasya-Labolas",
+   "rank_in_peterson": null,
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.163 'The Powers of Glasya'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.34 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 26,
+   "name": "Bime",
+   "alias_or_variant": "Bune",
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": 30,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.166 'The Powers of Bime'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.34 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 27,
+   "name": "Ronove",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": 19,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.169 'The Powers of Ronove'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.35 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 28,
+   "name": "Berith",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": 26,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.171 'The Powers of Berith'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.35 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 29,
+   "name": "Astaroth",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": 40,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.173 'The Powers of Astaroth'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.36 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 30,
+   "name": "Forneus",
+   "alias_or_variant": null,
+   "rank_in_peterson": "President",
+   "legions_in_peterson": 29,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.176 'The Powers of Forneus'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.36 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 31,
+   "name": "Foras",
+   "alias_or_variant": null,
+   "rank_in_peterson": "President",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.178 'The Powers of Foras'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.36 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 32,
+   "name": "Asmodai",
+   "alias_or_variant": "Asmodeus",
+   "rank_in_peterson": "King",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.181 'The Powers of Asmodai'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.37 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 33,
+   "name": "Gaap",
+   "alias_or_variant": null,
+   "rank_in_peterson": "President",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.183 'The Powers of Gaap'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.38 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 34,
+   "name": "Furfur",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Earl",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.185 'The Powers of Furfur'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.38 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 35,
+   "name": "Marchosias",
+   "alias_or_variant": null,
+   "rank_in_peterson": null,
+   "legions_in_peterson": 30,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.187 'The Powers of Marchosias'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.39 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 36,
+   "name": "Stolas",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Prince",
+   "legions_in_peterson": 26,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.189 'The Powers of Stolas'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.40 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 37,
+   "name": "Phenix",
+   "alias_or_variant": null,
+   "rank_in_peterson": null,
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.191 'The Powers of Phenix'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.40 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 38,
+   "name": "Halphas",
+   "alias_or_variant": null,
+   "rank_in_peterson": null,
+   "legions_in_peterson": 26,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.193 'The Powers of Halphas'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.40 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 39,
+   "name": "Malphas",
+   "alias_or_variant": null,
+   "rank_in_peterson": null,
+   "legions_in_peterson": 40,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.196 'The Powers of Malphas'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.41 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 40,
+   "name": "Raum",
+   "alias_or_variant": null,
+   "rank_in_peterson": null,
+   "legions_in_peterson": 30,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.198 'The Powers of Raum'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.41 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 41,
+   "name": "Forcalor",
+   "alias_or_variant": "Focalor",
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.201 'The Powers of Forcalor'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.42 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; legion count rejected: footnote digits fused in OCR"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 42,
+   "name": "Vepar",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": 29,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.203 'The Powers of Vepar'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.42 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 43,
+   "name": "Sabnock",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Marquis",
+   "legions_in_peterson": 50,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.205 'The Powers of Sabnock'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.42 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 44,
+   "name": "Shax",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Marquis",
+   "legions_in_peterson": 30,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.207 'The Powers of Shax'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.43 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 45,
+   "name": "Vine",
+   "alias_or_variant": null,
+   "rank_in_peterson": "King and Earl",
+   "legions_in_peterson": 36,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.209 'The Powers of Vine'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.20 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 46,
+   "name": "Bifrons",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.212 'The Powers of Bifrons'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.44 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; legion count rejected: footnote digits fused in OCR"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 47,
+   "name": "Vuall",
+   "alias_or_variant": "Vual",
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.214 'The Powers of Vuall'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.44 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 48,
+   "name": "Haagenti",
+   "alias_or_variant": null,
+   "rank_in_peterson": "President",
+   "legions_in_peterson": 33,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.216 'The Powers of Haagenti'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.45 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 49,
+   "name": "Crocell",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": 48,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.218 'The Powers of Crocell'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.45 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 50,
+   "name": "Furcas",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Knight",
+   "legions_in_peterson": 20,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.220 'The Powers of Furcas'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.46 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 51,
+   "name": "Balam",
+   "alias_or_variant": null,
+   "rank_in_peterson": "King",
+   "legions_in_peterson": 40,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.222 'The Powers of Balam'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.27 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 52,
+   "name": "Alloces",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.224 'The Powers of Alloces'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.47 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; legion count rejected: footnote digits fused in OCR"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 53,
+   "name": "Camio",
+   "alias_or_variant": "Caim",
+   "rank_in_peterson": "President",
+   "legions_in_peterson": 30,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.227 'The Powers of Camio'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.47 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 54,
+   "name": "Murmus",
+   "alias_or_variant": "Murmur",
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.229 'The Powers of Murmus'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.47 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 55,
+   "name": "Orobas",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Prince",
+   "legions_in_peterson": 20,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.231 'The Powers of Orobas'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.48 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 56,
+   "name": "Gremori",
+   "alias_or_variant": "Gremory",
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": 26,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.233 'The Powers of Gremori'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.48 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 57,
+   "name": "Ose",
+   "alias_or_variant": null,
+   "rank_in_peterson": null,
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.235 'The Powers of Ose'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.20 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 58,
+   "name": "Auns",
+   "alias_or_variant": "Amy",
+   "rank_in_peterson": null,
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.237 'The Powers of Auns'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.24 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 60,
+   "name": "Vapula",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": 36,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.242 'The Powers of Vapula'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.50 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 61,
+   "name": "Zagan",
+   "alias_or_variant": null,
+   "rank_in_peterson": "King",
+   "legions_in_peterson": 33,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.244 'The Powers of Zagan'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.50 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 62,
+   "name": "Valac",
+   "alias_or_variant": null,
+   "rank_in_peterson": "President",
+   "legions_in_peterson": 30,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.246 'The Powers of Valac'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.51 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 63,
+   "name": "Andras",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": 30,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.248 'The Powers of Andras'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.51 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 64,
+   "name": "Haures",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.251 'The Powers of Haures'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.51 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 65,
+   "name": "Andrealphus",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Marquis",
+   "legions_in_peterson": 30,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.253 'The Powers of Andrealphus'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.52 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 66,
+   "name": "Cimeries",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Marquis",
+   "legions_in_peterson": 20,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.256 'The Powers of Cimeries'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.52 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 67,
+   "name": "Amducias",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": 29,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.258 'The Powers of Amducias'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": null,
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 68,
+   "name": "Belial",
+   "alias_or_variant": null,
+   "rank_in_peterson": "King",
+   "legions_in_peterson": 80,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.260 'The Powers of Belial'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.53 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text; CONFLICT: Peterson footnote flags 80 vs 50 legions in other copies"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 69,
+   "name": "Decarabia",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Prince",
+   "legions_in_peterson": 30,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.263 'The Powers of Decarabia'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.54 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 70,
+   "name": "Seer",
+   "alias_or_variant": "Seere",
+   "rank_in_peterson": "Prince",
+   "legions_in_peterson": 26,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.265 'The Powers of Seer'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.54 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 71,
+   "name": "Dantalion",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Duke",
+   "legions_in_peterson": null,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.267 'The Powers of Dantalion'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.54 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use"
+  },
+  {
+   "kind": "goetic_demon_72",
+   "index": 72,
+   "name": "Andromalius",
+   "alias_or_variant": null,
+   "rank_in_peterson": "Earl",
+   "legions_in_peterson": 36,
+   "seal_present": true,
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.270 'The Powers of Andromalius'",
+   "corroborating_source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "corroborating_location": "md p.54 Ars Goetia entry",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Rank/legions parsed from Peterson archaic OCR; null = not machine-parsed, verify before app use; rank/legions hand-verified against Peterson entry text"
+  },
+  {
+   "kind": "goetic_demon_72_toc_only",
+   "index": 59,
+   "name": "Orias",
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md p.4 contents list item 59",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Contents confirms 72; Powers-heading regex missed this entry, so demon records above number 71 headings + this TOC record"
+  },
+  {
+   "kind": "angel_hierarchy_scheme",
+   "scheme": "pseudo_dionysius_aquinas",
+   "order_top_to_bottom": [
+    "Seraphim",
+    "Cherubim",
+    "Thrones",
+    "Dominations",
+    "Virtues",
+    "Powers",
+    "Principalities",
+    "Archangels",
+    "Angels"
+   ],
+   "count": 9,
+   "source": "Dictionary of Angels - Gustav Davidson.md",
+   "location": "md p.366 Appendix: Orders of the Celestial Hierarchy",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "angel_hierarchy_scheme",
+   "scheme": "ambrose",
+   "order_top_to_bottom": [
+    "Seraphim",
+    "Cherubim",
+    "Dominations",
+    "Thrones",
+    "Principalities",
+    "Potentates (Powers)",
+    "Virtues",
+    "Archangels",
+    "Angels"
+   ],
+   "count": 9,
+   "source": "Dictionary of Angels - Gustav Davidson.md",
+   "location": "md p.366 Appendix: Orders of the Celestial Hierarchy",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "angel_hierarchy_scheme",
+   "scheme": "jerome_7",
+   "order_top_to_bottom": [
+    "Seraphim",
+    "Cherubim",
+    "Powers",
+    "Dominions",
+    "Thrones",
+    "Archangels",
+    "Angels"
+   ],
+   "count": 7,
+   "source": "Dictionary of Angels - Gustav Davidson.md",
+   "location": "md p.366 Appendix: Orders of the Celestial Hierarchy",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "angel_hierarchy_scheme",
+   "scheme": "gregory_the_great",
+   "order_top_to_bottom": [
+    "Seraphim",
+    "Cherubim",
+    "Thrones",
+    "Dominations",
+    "Principalities",
+    "Powers",
+    "Virtues",
+    "Archangels",
+    "Angels"
+   ],
+   "count": 9,
+   "source": "Dictionary of Angels - Gustav Davidson.md",
+   "location": "md p.366 Appendix: Orders of the Celestial Hierarchy",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "angel_hierarchy_scheme",
+   "scheme": "apostolic_constitutions_11",
+   "order_top_to_bottom": [
+    "Seraphim",
+    "Cherubim",
+    "Aeons",
+    "Hosts",
+    "Powers",
+    "Authorities",
+    "Principalities",
+    "Thrones",
+    "Archangels",
+    "Angels",
+    "Dominions"
+   ],
+   "count": 11,
+   "source": "Dictionary of Angels - Gustav Davidson.md",
+   "location": "md p.366 Appendix: Orders of the Celestial Hierarchy",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "angel_hierarchy_scheme",
+   "scheme": "isidore",
+   "order_top_to_bottom": [
+    "Seraphim",
+    "Cherubim",
+    "Powers",
+    "Principalities",
+    "Virtues",
+    "Dominations",
+    "Thrones",
+    "Archangels",
+    "Angels"
+   ],
+   "count": 9,
+   "source": "Dictionary of Angels - Gustav Davidson.md",
+   "location": "md p.366 Appendix: Orders of the Celestial Hierarchy",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "angel_hierarchy_scheme",
+   "scheme": "maimonides_10",
+   "order_top_to_bottom": [
+    "Chaioth ha-Qadesh",
+    "Auphanim",
+    "Aralim (Erelim)",
+    "Chashmalim",
+    "Seraphim",
+    "Malachim",
+    "Elohim",
+    "Bene Elohim",
+    "Kerubim",
+    "Ishim"
+   ],
+   "count": 10,
+   "source": "Dictionary of Angels - Gustav Davidson.md",
+   "location": "md p.366 Appendix: Orders of the Celestial Hierarchy",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "angel_hierarchy_scheme",
+   "scheme": "dionysius_triads_webster",
+   "triads": [
+    [
+     "Seraphim",
+     "Cherubim",
+     "Thrones"
+    ],
+    [
+     "Dominions",
+     "Virtues",
+     "Powers"
+    ],
+    [
+     "Principalities",
+     "Archangels",
+     "Angels"
+    ]
+   ],
+   "seven_archangels": [
+    "Chamuel",
+    "Gabriel",
+    "Jophiel",
+    "Michael",
+    "Raphael",
+    "Uriel",
+    "Zadkiel"
+   ],
+   "source": "Encyclopedia of Angels - Richard Webster.md",
+   "location": "md pp.101-102 Dionysius entry",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "angel_hierarchy_rulers",
+   "scheme": "nine_hierarchies_rulers_davidson",
+   "rulers": [
+    {
+     "choir": "seraphim",
+     "ruler": "Metatron (Merattron)"
+    },
+    {
+     "choir": "cherubim",
+     "ruler": "Ophaniel"
+    },
+    {
+     "choir": "thrones",
+     "ruler": "Zaphkiel"
+    },
+    {
+     "choir": "dominations",
+     "ruler": "Zadkiel"
+    },
+    {
+     "choir": "powers",
+     "ruler": "Camael"
+    },
+    {
+     "choir": "virtues",
+     "ruler": "Raphael"
+    },
+    {
+     "choir": "principalities",
+     "ruler": "Haniel"
+    },
+    {
+     "choir": "archangels",
+     "ruler": "Michael"
+    }
+   ],
+   "source": "Dictionary of Angels - Gustav Davidson.md",
+   "location": "md p.237 'Nine Angels That Rule the Nine Hierarchies' (9th ruler cut in extraction)",
+   "epistemic_tag": "SYMBOLIC"
+  },
+  {
+   "kind": "planetary_correspondence",
+   "day": "Saturday",
+   "archangel": "Tzaphquiel",
+   "angel": "Cassiel",
+   "planet": "Saturn",
+   "metal": "Lead",
+   "color": "Black",
+   "source": "Greater Keys Of Solomon I.md.md",
+   "location": "md p.12 Table 3; metal/color prose md p.59 ch.XVIII",
+   "epistemic_tag": "SYMBOLIC",
+   "safety_label": "lead: toxic metal, label only"
+  },
+  {
+   "kind": "planetary_correspondence",
+   "day": "Thursday",
+   "archangel": "Tzadiqel",
+   "angel": "Sachiel",
+   "planet": "Jupiter",
+   "metal": "Tin",
+   "color": "Blue (celestial blue p.59)",
+   "source": "Greater Keys Of Solomon I.md.md",
+   "location": "md p.12 Table 3; metal/color prose md p.59 ch.XVIII",
+   "epistemic_tag": "SYMBOLIC",
+   "safety_label": null
+  },
+  {
+   "kind": "planetary_correspondence",
+   "day": "Tuesday",
+   "archangel": "Khamael",
+   "angel": "Zamael",
+   "planet": "Mars",
+   "metal": "Iron",
+   "color": "Red",
+   "source": "Greater Keys Of Solomon I.md.md",
+   "location": "md p.12 Table 3; metal/color prose md p.59 ch.XVIII",
+   "epistemic_tag": "SYMBOLIC",
+   "safety_label": null
+  },
+  {
+   "kind": "planetary_correspondence",
+   "day": "Sunday",
+   "archangel": "Raphael",
+   "angel": "Michael",
+   "planet": "Sun",
+   "metal": "Gold",
+   "color": "Yellow/Citron",
+   "source": "Greater Keys Of Solomon I.md.md",
+   "location": "md p.12 Table 3; metal/color prose md p.59 ch.XVIII",
+   "epistemic_tag": "SYMBOLIC",
+   "safety_label": null
+  },
+  {
+   "kind": "planetary_correspondence",
+   "day": "Friday",
+   "archangel": "Haniel",
+   "angel": "Anael",
+   "planet": "Venus",
+   "metal": "Copper",
+   "color": "Green",
+   "source": "Greater Keys Of Solomon I.md.md",
+   "location": "md p.12 Table 3; metal/color prose md p.59 ch.XVIII",
+   "epistemic_tag": "SYMBOLIC",
+   "safety_label": null
+  },
+  {
+   "kind": "planetary_correspondence",
+   "day": "Wednesday",
+   "archangel": "Michael",
+   "angel": "Raphael",
+   "planet": "Mercury",
+   "metal": "Mercury / mixture of metals",
+   "color": "Purple (table) vs Mixed Colors (p.59) — CONFLICT preserved",
+   "source": "Greater Keys Of Solomon I.md.md",
+   "location": "md p.12 Table 3; metal/color prose md p.59 ch.XVIII",
+   "epistemic_tag": "SYMBOLIC",
+   "safety_label": "mercury/mixture: toxic, label only"
+  },
+  {
+   "kind": "planetary_correspondence",
+   "day": "Monday",
+   "archangel": "Gabriel",
+   "angel": "Gabriel",
+   "planet": "Moon",
+   "metal": "Silver",
+   "color": "White / Argentine",
+   "source": "Greater Keys Of Solomon I.md.md",
+   "location": "md p.12 Table 3; metal/color prose md p.59 ch.XVIII",
+   "epistemic_tag": "SYMBOLIC",
+   "safety_label": null
+  },
+  {
+   "kind": "timing_rule",
+   "rule": "24 hours/day+night, each ruled by a planet in Chaldean descending order Saturn>Jupiter>Mars>Sun>Venus>Mercury>Moon; day ruler rules first hour from sunrise",
+   "source": "Greater Keys Of Solomon I.md.md",
+   "location": "md p.15 ch.II",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "timing_rule",
+   "rule": "Waxing Moon (new to full) for construction/operation; waning for war/discord in source scheme; avoid Moon conjunct Sun (combustion) for beginning operations",
+   "source": "Greater Keys Of Solomon I.md.md",
+   "location": "md p.17 ch.II",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "timing_rule",
+   "rule": "Spirit-communication hours: Saturn/Mars/Moon; theft-recovery via spirits: Mercury; love/kindness/invisibility preparation: Sun/Jupiter/Venus (source labels)",
+   "source": "Greater Keys Of Solomon I.md.md",
+   "location": "md p.16 ch.II",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "day_angel_scheme",
+   "scheme": "barrett_via_davidson",
+   "days": {
+    "Sunday": "Michael",
+    "Monday": "Gabriel",
+    "Tuesday": "Samael",
+    "Wednesday": "Raphael",
+    "Thursday": "Sachiel",
+    "Friday": "Anael",
+    "Saturday": "Cassiel"
+   },
+   "sigil_present": true,
+   "source": "Dictionary of Angels - Gustav Davidson.md",
+   "location": "md p.73 Angels of the Seven Days",
+   "epistemic_tag": "SYMBOLIC"
+  },
+  {
+   "kind": "day_angel_scheme",
+   "scheme": "webster_archangel_plus_angel",
+   "days": {
+    "Sunday": [
+     "Raphael (Archangel)",
+     "Michael (angel)"
+    ],
+    "Monday": [
+     "Gabriel (both)"
+    ],
+    "Tuesday": [
+     "Chamuel (Archangel)",
+     "Samael (angel)"
+    ],
+    "Wednesday": [
+     "Michael (Archangel)",
+     "Raphael (angel)"
+    ],
+    "Thursday": [
+     "Tzaphiel (Archangel)",
+     "Sachiel (angel)"
+    ],
+    "Friday": [
+     "Haniel (Archangel)",
+     "Anael (angel)"
+    ]
+   },
+   "source": "Encyclopedia of Angels - Richard Webster.md",
+   "location": "md p.62 Day, Angels of the (Saturday line not captured)",
+   "epistemic_tag": "SYMBOLIC",
+   "note": "CONFLICT vs Barrett/Greater Key Sunday/Wednesday archangel assignment"
+  },
+  {
+   "kind": "day_angel_scheme",
+   "scheme": "hygromanteia_planet_angel_demon_table4",
+   "pairs": [
+    {
+     "planet": "Saturn",
+     "angel": "Sabapiel",
+     "demon": "Klendator"
+    },
+    {
+     "planet": "Jupiter",
+     "angel": "Rhaphael",
+     "demon": "Meltiphron"
+    },
+    {
+     "planet": "Mars",
+     "angel": "Samouel",
+     "demon": "Kakiston"
+    },
+    {
+     "planet": "Sun",
+     "angel": "Mikhael",
+     "demon": "Asmodai"
+    },
+    {
+     "planet": "Venus",
+     "angel": "Agathouel",
+     "demon": "Goulion"
+    },
+    {
+     "planet": "Mercury",
+     "angel": "Ouriel",
+     "demon": "Loutzipher"
+    },
+    {
+     "planet": "Moon",
+     "angel": "Gabriel",
+     "demon": "Mamonas"
+    }
+   ],
+   "source": "The Magical Treatise of Solomon or Hygromanteia - Ioannis Marathakis (wizardforums.com).md",
+   "location": "md p.71 Table 4",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Editor notes most unlike other grimoires; Raphael-Jupiter also in Picatrix"
+  },
+  {
+   "kind": "day_angel_scheme",
+   "scheme": "goddard_nine_teaching_planetary_angels_partial",
+   "entries": [
+    {
+     "angel": "Michael",
+     "planet": "Sun",
+     "day": "Sunday",
+     "sign": "Leo"
+    },
+    {
+     "angel": "Gabriel",
+     "planet": "Moon",
+     "day": "Monday"
+    },
+    {
+     "angel": "Samael",
+     "planet": "Mars",
+     "color_label": "scarlet flame/green sparks (visualisation)"
+    },
+    {
+     "angel": "Raphael",
+     "planet": "Mercury",
+     "day": "Wednesday",
+     "signs": [
+      "Gemini",
+      "Virgo"
+     ]
+    },
+    {
+     "angel": "Sachiel",
+     "planet": "Jupiter",
+     "day": "Thursday (shared with Asariel/Neptune in source)",
+     "signs": [
+      "Sagittarius",
+      "Pisces"
+     ]
+    },
+    {
+     "angel": "Uriel",
+     "element": "earth (source)",
+     "note": "Throne angel / Da'ath in source"
+    }
+   ],
+   "source": "Sacred Magic of the Angels (2nd Ed, 2011) - David Goddard.md",
+   "location": "md pp.28-40 ch.2 Angels of Light",
+   "epistemic_tag": "SYMBOLIC"
+  },
+  {
+   "kind": "planetary_incense_labels",
+   "planet": "Saturn",
+   "items": [
+    "nigella",
+    "pepper",
+    "aloe wood",
+    "animal-derived items in source (label only)"
+   ],
+   "seal_and_characters_present": true,
+   "source": "The Magical Treatise of Solomon or Hygromanteia - Ioannis Marathakis (wizardforums.com).md",
+   "location": "md pp.157-159 Harleianus 5596 planetary incenses/seals",
+   "epistemic_tag": "HISTORICAL",
+   "safety_label": "Historical labels only; several toxic/controlled/animal-derived — never app instructions"
+  },
+  {
+   "kind": "planetary_incense_labels",
+   "planet": "Jupiter",
+   "items": [
+    "lignum balsam",
+    "cinnamon",
+    "camphor",
+    "vervain seeds",
+    "opium in source — TOXIC/CONTROLLED label only"
+   ],
+   "seal_and_characters_present": true,
+   "source": "The Magical Treatise of Solomon or Hygromanteia - Ioannis Marathakis (wizardforums.com).md",
+   "location": "md pp.157-159 Harleianus 5596 planetary incenses/seals",
+   "epistemic_tag": "HISTORICAL",
+   "safety_label": "Historical labels only; several toxic/controlled/animal-derived — never app instructions"
+  },
+  {
+   "kind": "planetary_incense_labels",
+   "planet": "Sun",
+   "items": [
+    "nutmeg",
+    "cassia",
+    "roses",
+    "styrax"
+   ],
+   "seal_and_characters_present": true,
+   "source": "The Magical Treatise of Solomon or Hygromanteia - Ioannis Marathakis (wizardforums.com).md",
+   "location": "md pp.157-159 Harleianus 5596 planetary incenses/seals",
+   "epistemic_tag": "HISTORICAL",
+   "safety_label": "Historical labels only; several toxic/controlled/animal-derived — never app instructions"
+  },
+  {
+   "kind": "planetary_incense_labels",
+   "planet": "Mars",
+   "items": [
+    "blood/animal items in source — label only, do not use"
+   ],
+   "seal_and_characters_present": true,
+   "source": "The Magical Treatise of Solomon or Hygromanteia - Ioannis Marathakis (wizardforums.com).md",
+   "location": "md pp.157-159 Harleianus 5596 planetary incenses/seals",
+   "epistemic_tag": "HISTORICAL",
+   "safety_label": "Historical labels only; several toxic/controlled/animal-derived — never app instructions"
+  },
+  {
+   "kind": "planetary_incense_labels",
+   "planet": "Venus",
+   "items": [
+    "musk",
+    "aloe wood",
+    "Armenian bole",
+    "Cyprus cumin",
+    "civet",
+    "costus"
+   ],
+   "seal_and_characters_present": true,
+   "source": "The Magical Treatise of Solomon or Hygromanteia - Ioannis Marathakis (wizardforums.com).md",
+   "location": "md pp.157-159 Harleianus 5596 planetary incenses/seals",
+   "epistemic_tag": "HISTORICAL",
+   "safety_label": "Historical labels only; several toxic/controlled/animal-derived — never app instructions"
+  },
+  {
+   "kind": "planetary_incense_labels",
+   "planet": "Mercury",
+   "items": [
+    "white frankincense",
+    "musk",
+    "wasp wax",
+    "labdanum",
+    "sweet flagroot"
+   ],
+   "seal_and_characters_present": true,
+   "source": "The Magical Treatise of Solomon or Hygromanteia - Ioannis Marathakis (wizardforums.com).md",
+   "location": "md pp.157-159 Harleianus 5596 planetary incenses/seals",
+   "epistemic_tag": "HISTORICAL",
+   "safety_label": "Historical labels only; several toxic/controlled/animal-derived — never app instructions"
+  },
+  {
+   "kind": "planetary_incense_labels",
+   "planet": "Moon",
+   "items": [
+    "white beeswax",
+    "saffron",
+    "bay root / caper tops + daffodil root substitute"
+   ],
+   "seal_and_characters_present": true,
+   "source": "The Magical Treatise of Solomon or Hygromanteia - Ioannis Marathakis (wizardforums.com).md",
+   "location": "md pp.157-159 Harleianus 5596 planetary incenses/seals",
+   "epistemic_tag": "HISTORICAL",
+   "safety_label": "Historical labels only; several toxic/controlled/animal-derived — never app instructions"
+  },
+  {
+   "kind": "safety_label",
+   "material": "cinnabar (mercury sulfide) ink for Mars characters; sulfur censing for Saturn; lead dross ink",
+   "source": "The Magical Treatise of Solomon or Hygromanteia - Ioannis Marathakis (wizardforums.com).md",
+   "location": "md pp.244-245, 273 planetary characters",
+   "epistemic_tag": "HISTORICAL",
+   "safety_label": "TOXIC — label only, exclude from textile recipes"
+  },
+  {
+   "kind": "grimoire_schema",
+   "title": "Hygromanteia / Magical Treatise of Solomon",
+   "tradition": "Greek Solomonic (Byzantine/post-Byzantine manuscripts)",
+   "contents_schema": [
+    "planetary-hour talismans",
+    "angel+demon per hour (24x7, multi-manuscript variants)",
+    "angels/demons of days",
+    "angels/demons of planets (7 MSS)",
+    "zodiacal herbs",
+    "planetary inks/parchments/characters",
+    "evocation methods",
+    "four kings of quarters: Asmedai, Loutzipher, Astaroth, Beelzeboul"
+   ],
+   "source": "The Magical Treatise of Solomon or Hygromanteia - Ioannis Marathakis (wizardforums.com).md",
+   "location": "md pp.9-13 contents/tables; p.97 four kings",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "grimoire_inventory",
+   "title": "Ars Goetia",
+   "parent": "Lemegeton / Lesser Key of Solomon (Peterson ed., Sloane 3825 base; Notoria via Turner 1657)",
+   "contents_schema": "72 spirits with rank, legions, seal worn as lamen",
+   "source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "location": "md pp.23-65 Part I",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "grimoire_inventory",
+   "title": "Ars Theurgia Goetia",
+   "parent": "Lemegeton / Lesser Key of Solomon (Peterson ed., Sloane 3825 base; Notoria via Turner 1657)",
+   "contents_schema": "4 directional emperors + 12 chief dukes each with seals; dukes called in 2-hour blocks",
+   "source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "location": "md pp.77ff Part II; standalone Theurgia md pp.5-7",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "grimoire_inventory",
+   "title": "Ars Paulina",
+   "parent": "Lemegeton / Lesser Key of Solomon (Peterson ed., Sloane 3825 base; Notoria via Turner 1657)",
+   "contents_schema": "Pt1: angels of 24 hours (day+night) with dukes/servants/seals; Pt2: angels of zodiac signs/planets by element nature",
+   "source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "location": "md pp.125-160 Part III",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "grimoire_inventory",
+   "title": "Ars Almadel",
+   "parent": "Lemegeton / Lesser Key of Solomon (Peterson ed., Sloane 3825 base; Notoria via Turner 1657)",
+   "contents_schema": "4 altitudes/choras (E/S/W/N x3=12), wax tablet 6in square, 4 candles, gold/silver seal, altitude colors",
+   "source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "location": "md pp.161-168 Part IV",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "grimoire_inventory",
+   "title": "Ars Notoria",
+   "parent": "Lemegeton / Lesser Key of Solomon (Peterson ed., Sloane 3825 base; Notoria via Turner 1657)",
+   "contents_schema": "orations/prayers + notae figures for rapid learning of arts; oldest stratum, 13th-c. Latin MSS",
+   "source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "location": "md pp.14,170ff Part V",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "directional_emperors_theurgia",
+   "emperors": [
+    {
+     "name": "Carnesiel",
+     "direction": "East",
+     "great_dukes": 1000,
+     "lesser_dukes": 100
+    },
+    {
+     "name": "Caspiel",
+     "direction": "South",
+     "great_dukes": 200,
+     "lesser_dukes": 400
+    },
+    {
+     "name": "Amenadiel",
+     "direction": "West (compass table p.5)",
+     "great_dukes": null
+    },
+    {
+     "name": "Demoriel",
+     "direction": "North (compass table p.5)",
+     "great_dukes": null
+    }
+   ],
+   "chief_dukes_named_each": 12,
+   "seals_present": true,
+   "source": "Solomonic_Grimoires_-_Lemegeton_II_The_Lesser_Key_Of_Solomon_Theurgia_Goetia_id952117765_size920.md",
+   "location": "md pp.5-7",
+   "epistemic_tag": "HISTORICAL",
+   "note": "Astronomical ministering-spirit counts in source treated as symbolic magnitude, not data"
+  },
+  {
+   "kind": "almadel_altitude_colors",
+   "altitudes": [
+    {
+     "chora": 1,
+     "direction": "East",
+     "color": "lily white",
+     "office_label": "increase/fruitfulness",
+     "timing": "day+hour of Sun",
+     "angels": [
+      "Alimiel",
+      "Gabriel",
+      "Borachiel",
+      "Lebes",
+      "Hellison"
+     ]
+    },
+    {
+     "chora": 2,
+     "color": "perfect red rose"
+    },
+    {
+     "chora": 3,
+     "color": "green mixed with white-silver"
+    },
+    {
+     "chora": 4,
+     "color": "black mixed with a little green (sad colour)"
+    }
+   ],
+   "source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "location": "md pp.163-164 Part IV",
+   "epistemic_tag": "RITUAL",
+   "note": "Directly textile-usable as colorway schema; directions for chora 2-4 not captured in this pass"
+  },
+  {
+   "kind": "ars_paulina_hour_schema",
+   "example": {
+    "hour": "1st hour of day",
+    "angel": "Samuel/Samael",
+    "chief_dukes_named": 8,
+    "servants_each": 444
+   },
+   "rule": "each hour: named angel + chief/lesser dukes + servants + time-fitted seal",
+   "source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "location": "md p.125 Part III",
+   "epistemic_tag": "RITUAL"
+  },
+  {
+   "kind": "grimoire_inventory",
+   "title": "Key of Solomon (Greater Key, Mathers)",
+   "tradition": "Latin Clavicula Salomonis tradition",
+   "contents_schema": "planetary days/hours, pentacles by planet/metal/color, instruments, incense, circle, experiments",
+   "source": "Greater Keys Of Solomon I.md.md",
+   "location": "md pp.11-17,59-60",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "grimoire_inventory",
+   "title": "Ars Notoria (Skinner/Clark ed.)",
+   "tradition": "medieval Latin, 13th-c. MSS, Turner 1657 English",
+   "contents_schema": "orations, notae figure sets from 4 MSS (Sloane 1712 c.1250; CLM 276 c.1350; BnF Lat 9336 14th c.; Yar. Var.34 1600), Figure of Memory, 7 liberal arts+philosophy/theology",
+   "source": "GRIMOIRE - DR STEPHEN. CLARK SKINNER (DANIEL.)_ Daniel Clark - Ars Notoria -- the Grimoire of Rapid Learning by Magic, with the Golden Flowers of Apollonius of Tyana_ A Mediaeval Grimoire De (2019).md",
+   "location": "md pp.13-16 contents",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "grimoire_inventory",
+   "title": "Book of Grimoires (Lecouteux)",
+   "tradition": "medieval/folk grimoire survey",
+   "contents_schema": "names/signatures, planetary characters, demons+illness, healing, love, protection, rings, images, orisons, magic alphabets; Romanus-Buchlein; folk extracts",
+   "source": "The Book of Grimoires.md",
+   "location": "md pp.4-5 contents",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "grimoire_inventory",
+   "title": "Solomonic Magic (Sofer 2025)",
+   "tradition": "academic textual-network history",
+   "contents_schema": "clusters: Liber Bileth, Clavicula Salomonis (Italian/Latin/English/French/Hebrew), Sapientia Salomonis (demon catalog, consecrations), Liber Centum Regum; catalogs of demons & pentacles",
+   "source": "Dr. Gal Sofer - Solomonic Magic - Methodology, Texts, and Histories (2025).md",
+   "location": "md pp.6-8 contents",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "grimoire_inventory",
+   "title": "Dictionary of Angels (Davidson)",
+   "tradition": "reference compilation",
+   "contents_schema": "A-Z angels, hierarchy appendix with rival schemes, day/heaven rulers, sigil existence notes",
+   "source": "Dictionary of Angels - Gustav Davidson.md",
+   "location": "md pp.73,113,366",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "grimoire_inventory",
+   "title": "Encyclopedia of Angels (Webster)",
+   "tradition": "popular reference",
+   "contents_schema": "A-Z, Dionysian hierarchy, day angels, heavens",
+   "source": "Encyclopedia of Angels - Richard Webster.md",
+   "location": "md pp.62,101-102",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "grimoire_inventory",
+   "title": "72 Angels of Magick (Brand 2015)",
+   "tradition": "modern Gallery of Magick",
+   "contents_schema": "Shem talisman + per-angel sigil/chant/psalm-verse schema, 11-day contact schema (labels)",
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md p.4 contents; pp.50-207 entries",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "grimoire_inventory",
+   "title": "Demons of Magick (Winterfield 2017)",
+   "tradition": "modern Gallery of Magick",
+   "contents_schema": "72 Goetic demons, 3 ritual methods (labels), per-demon sigil/powers schema",
+   "source": "Demons of Magick Three Practical Rituals For Working With The 72 Demons by Gordon Winterfield(wizardforums.com).md",
+   "location": "md pp.3-5 contents; pp.112-270 entries",
+   "epistemic_tag": "HISTORICAL"
+  },
+  {
+   "kind": "ritual_schema_labels",
+   "name": "goetic_evocation_schema_labels",
+   "steps": [
+    "seal worn as lamen",
+    "circle/triangle (source schema)",
+    "conjuration",
+    "constraint",
+    "license to depart"
+   ],
+   "source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "location": "md pp.23-65 passim",
+   "epistemic_tag": "RITUAL",
+   "note": "Step labels only; no conjuration text reproduced"
+  },
+  {
+   "kind": "ritual_schema_labels",
+   "name": "brand_angel_contact_schema_labels",
+   "steps": [
+    "charge Shem talisman+sigil",
+    "face East",
+    "master ritual opening",
+    "gaze sigil",
+    "chant/psalm verse",
+    "request",
+    "letting go",
+    "11-day repetition option"
+   ],
+   "source": "Brand, Damon - The 72 Angels of Magick - Instant Access to the Angels of Power - 2015, The Gallery of Magick.md",
+   "location": "md pp.17-49",
+   "epistemic_tag": "RITUAL",
+   "note": "Step labels only; no conjuration text reproduced"
+  },
+  {
+   "kind": "ritual_schema_labels",
+   "name": "hygromanteia_evocation_schema_labels",
+   "steps": [
+    "knife/pen/parchment preparation (historical)",
+    "circle",
+    "conjure four kings",
+    "oath of obedience",
+    "demand (love/money in source)"
+   ],
+   "source": "The Magical Treatise of Solomon or Hygromanteia - Ioannis Marathakis (wizardforums.com).md",
+   "location": "md pp.97,208-209",
+   "epistemic_tag": "RITUAL",
+   "note": "Step labels only; no conjuration text reproduced"
+  },
+  {
+   "kind": "ritual_schema_labels",
+   "name": "almadel_schema_labels",
+   "steps": [
+    "wax tablet+candles in altitude color",
+    "gold/silver seal",
+    "light candles",
+    "invocation on parchment",
+    "request proper to altitude office"
+   ],
+   "source": "The Lesser Key of Solomon by Joseph H. Peterson (wizardforums.com).md",
+   "location": "md pp.161-168",
+   "epistemic_tag": "RITUAL",
+   "note": "Step labels only; no conjuration text reproduced"
+  }
+ ]
+}

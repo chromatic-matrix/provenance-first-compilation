@@ -1,0 +1,2671 @@
+{
+  "cluster": "S_WITCHCRAFT_WICCA_PAGAN",
+  "generated": "2026-12-19",
+  "scope": "Structured facts only; short labels; no copyrighted prose. Rival schemes preserved.",
+  "sources_read": [
+    {
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md"
+    },
+    {
+      "source": "WITCHCRAFT - Buckland's Complete Book of Wit - Raymond Buckland.md.md"
+    },
+    {
+      "source": "WHEEL OF THE YEAR - Seasons of Witchery_ Celebratin - Dugan, Ellen.md.md"
+    },
+    {
+      "source": "Luke_Eastwood_-_Druid's_Primer,_The.md.md"
+    },
+    {
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md"
+    },
+    {
+      "source": "Pagan spirituality _ a guide to personal transformation -- Higginbotham, River, Higginbotham, Joyce -- First edition, fourth printing 2011, Woodbury, -- 9780738705743 -- 1bde6b2399cd13fde734713958756339 -- Anna’s.md.md"
+    },
+    {
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md"
+    },
+    {
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]"
+    },
+    {
+      "source": "Fahrun, Mary-Grace - Living Folk Magic- Crafting Your Own Magical Life - 2025, Red Wheel, Weiser.md.md"
+    },
+    {
+      "source": "Veneficium Magic, Witchcraft and the Poison Path.md.md"
+    },
+    {
+      "source": "WITCHCRAFT - HedgeWitch - Silver RavenWolf.md.md"
+    },
+    {
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md"
+    }
+  ],
+  "record_count": 159,
+  "counts_by_category": {
+    "altar_cloth": 1,
+    "altar_furniture": 1,
+    "calendar_history": 2,
+    "calendar_schema": 2,
+    "candle_cloth_robe_color_allonewicca": 23,
+    "candle_color_pamita": 14,
+    "candle_schema": 1,
+    "circle_casting_schema": 2,
+    "color_correspondence_furie": 16,
+    "color_symbolism_greer": 7,
+    "deity_schema": 2,
+    "druid_station_greer": 8,
+    "element_conflict": 1,
+    "element_direction_greer_druid": 5,
+    "element_system": 2,
+    "folk_magic_schema": 1,
+    "ingredient_schema": 1,
+    "magic_classification": 1,
+    "magic_type_direction_higginbotham": 4,
+    "moon_esbat": 1,
+    "moon_phase_timing": 4,
+    "power_raising": 1,
+    "quarter_gesture_cunningham": 4,
+    "ritual_garment": 1,
+    "ritual_tool_cunningham": 9,
+    "ritual_tool_set": 2,
+    "sabbat_correspondences_dugan": 8,
+    "sabbat_wiccan_cunningham": 8,
+    "safety_practice": 2,
+    "safety_toxic_label": 10,
+    "shape_correspondence_ravenwolf": 9,
+    "spell_timing": 1,
+    "symbolism_principle": 1,
+    "temple_wall_color_buckland": 4
+  },
+  "records": [
+    {
+      "category": "sabbat_wiccan_cunningham",
+      "name": "Yule",
+      "date_or_solar_point": "circa Dec 21 (winter solstice)",
+      "themes": [
+        "rebirth of sun/God",
+        "greatest darkness",
+        "fires/candles"
+      ],
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.8 Days of Power, p.76",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "sabbat_wiccan_cunningham",
+      "name": "Imbolc",
+      "date_or_solar_point": "Feb 2",
+      "themes": [
+        "purification",
+        "light",
+        "fertility",
+        "initiation/dedication"
+      ],
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.8 Days of Power, p.76",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "sabbat_wiccan_cunningham",
+      "name": "Ostara",
+      "date_or_solar_point": "circa Mar 21 (spring equinox)",
+      "themes": [
+        "beginnings",
+        "planting spells",
+        "equal day/night"
+      ],
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.8 Days of Power, p.77",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "sabbat_wiccan_cunningham",
+      "name": "Beltane",
+      "date_or_solar_point": "Apr 30",
+      "themes": [
+        "vitality",
+        "passion",
+        "fertility",
+        "maypole/cauldron"
+      ],
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.8 Days of Power, p.77",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "sabbat_wiccan_cunningham",
+      "name": "Midsummer/Litha",
+      "date_or_solar_point": "circa Jun 21 (summer solstice)",
+      "themes": [
+        "peak nature power",
+        "bonfires",
+        "general magic"
+      ],
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.8 Days of Power, p.78",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "sabbat_wiccan_cunningham",
+      "name": "Lughnasadh/Lammas",
+      "date_or_solar_point": "Aug 1",
+      "themes": [
+        "first harvest",
+        "bread",
+        "waning sun"
+      ],
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.8 Days of Power, p.78",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "sabbat_wiccan_cunningham",
+      "name": "Mabon",
+      "date_or_solar_point": "circa Sep 21 (autumn equinox)",
+      "themes": [
+        "harvest completion",
+        "equal day/night",
+        "decline/rest"
+      ],
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.8 Days of Power, p.79",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "sabbat_wiccan_cunningham",
+      "name": "Samhain",
+      "date_or_solar_point": "Oct 31",
+      "themes": [
+        "ancestors/dead",
+        "reflection",
+        "thin veil",
+        "farewell to God"
+      ],
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.8 Days of Power, p.79",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "calendar_schema",
+      "name": "Wiccan year (Cunningham)",
+      "sabbats": 8,
+      "full_moon_esbats": "12-13/year",
+      "cross_quarter": [
+        "Imbolc",
+        "Beltane",
+        "Lughnasadh",
+        "Samhain"
+      ],
+      "solar": [
+        "solstices",
+        "equinoxes"
+      ],
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.8, p.74-75",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "calendar_schema",
+      "name": "Greater/Lesser sabbats (Buckland)",
+      "greater_cross_quarter": [
+        "Samhain",
+        "Imbolc",
+        "Beltane",
+        "Lughnasadh"
+      ],
+      "lesser_solar": [
+        "spring equinox",
+        "autumn equinox",
+        "summer solstice",
+        "winter solstice"
+      ],
+      "most_important_pair": [
+        "Samhain",
+        "Beltane"
+      ],
+      "source": "WITCHCRAFT - Buckland's Complete Book of Wit - Raymond Buckland.md.md",
+      "location": "p.181",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "sabbat_correspondences_dugan",
+      "name": "Midsummer/Summer Solstice",
+      "themes": [
+        "growth",
+        "tides of change"
+      ],
+      "deities": [
+        "Green Man",
+        "Tatiana",
+        "Aine",
+        "Oberon"
+      ],
+      "colors": [
+        "green",
+        "white",
+        "beach colors"
+      ],
+      "herbs": [
+        "lavender",
+        "yarrow",
+        "St John's wort",
+        "valerian",
+        "dill",
+        "parsley",
+        "basil"
+      ],
+      "scents": [
+        "rosemary",
+        "rose",
+        "lavender"
+      ],
+      "source": "WHEEL OF THE YEAR - Seasons of Witchery_ Celebratin - Dugan, Ellen.md.md",
+      "location": "Appendix Sabbat Correspondences, p.233",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "sabbat_correspondences_dugan",
+      "name": "Lughnasadh/Lammas",
+      "themes": [
+        "first harvest",
+        "goal setting",
+        "creativity"
+      ],
+      "deities": [
+        "Lugh",
+        "Rosemerta"
+      ],
+      "colors": [
+        "gold",
+        "yellow",
+        "green",
+        "golden brown"
+      ],
+      "herbs": [
+        "rosemary",
+        "hyssop",
+        "artemisia",
+        "wheat",
+        "sage",
+        "lavender",
+        "thyme"
+      ],
+      "scents": [
+        "orange",
+        "rose geranium",
+        "sage"
+      ],
+      "source": "WHEEL OF THE YEAR - Seasons of Witchery_ Celebratin - Dugan, Ellen.md.md",
+      "location": "Appendix Sabbat Correspondences, p.233-234",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "sabbat_correspondences_dugan",
+      "name": "Autumn Equinox/Mabon",
+      "themes": [
+        "harvest",
+        "abundance",
+        "thanksgiving"
+      ],
+      "deities": [
+        "Ceres/Demeter",
+        "Persephone",
+        "Hades",
+        "Dionysus"
+      ],
+      "colors": [
+        "red",
+        "bronze",
+        "yellow",
+        "orange"
+      ],
+      "herbs": [
+        "rosemary",
+        "sage",
+        "basil",
+        "thyme",
+        "cinnamon",
+        "nutmeg",
+        "cloves"
+      ],
+      "scents": [
+        "apple",
+        "nutmeg",
+        "ginger",
+        "musk"
+      ],
+      "source": "WHEEL OF THE YEAR - Seasons of Witchery_ Celebratin - Dugan, Ellen.md.md",
+      "location": "Appendix Sabbat Correspondences, p.234",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "sabbat_correspondences_dugan",
+      "name": "Samhain/Halloween",
+      "themes": [
+        "completion",
+        "final harvest",
+        "Celtic New Year",
+        "divination",
+        "ancestors"
+      ],
+      "deities": [
+        "Hecate",
+        "Cerridwen",
+        "Morrigan",
+        "Anubis",
+        "Nephthys",
+        "Herne"
+      ],
+      "colors": [
+        "orange",
+        "black",
+        "white"
+      ],
+      "herbs": [
+        "apple",
+        "oak",
+        "acorn",
+        "cinnamon",
+        "mullein",
+        "sage",
+        "wolf's bane (TOXIC-label only)"
+      ],
+      "scents": [
+        "cinnamon",
+        "pumpkin",
+        "clove",
+        "patchouli"
+      ],
+      "source": "WHEEL OF THE YEAR - Seasons of Witchery_ Celebratin - Dugan, Ellen.md.md",
+      "location": "Appendix Sabbat Correspondences, p.234-235",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "sabbat_correspondences_dugan",
+      "name": "Yule/Winter Solstice",
+      "themes": [
+        "birth",
+        "illumination"
+      ],
+      "deities": [
+        "Odin",
+        "Lucy",
+        "Freya",
+        "Frigga"
+      ],
+      "colors": [
+        "red",
+        "green",
+        "white",
+        "silver",
+        "gold"
+      ],
+      "herbs": [
+        "pine",
+        "holly (toxic berries-label)",
+        "mistletoe (TOXIC-label only)",
+        "ivy",
+        "sage",
+        "thyme"
+      ],
+      "scents": [
+        "cranberry",
+        "pine",
+        "bayberry",
+        "cinnamon"
+      ],
+      "source": "WHEEL OF THE YEAR - Seasons of Witchery_ Celebratin - Dugan, Ellen.md.md",
+      "location": "Appendix Sabbat Correspondences, p.235",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "sabbat_correspondences_dugan",
+      "name": "Imbolc/Candlemas",
+      "themes": [
+        "introspection",
+        "wisdom",
+        "preparation"
+      ],
+      "deities": [
+        "Brigid",
+        "Dagda"
+      ],
+      "colors": [
+        "white",
+        "purple"
+      ],
+      "herbs": [
+        "hellebore (TOXIC-label only)",
+        "pine",
+        "juniper"
+      ],
+      "scents": [
+        "mint",
+        "sandalwood"
+      ],
+      "source": "WHEEL OF THE YEAR - Seasons of Witchery_ Celebratin - Dugan, Ellen.md.md",
+      "location": "Appendix Sabbat Correspondences, p.235-236",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "sabbat_correspondences_dugan",
+      "name": "Vernal Equinox/Ostara",
+      "themes": [
+        "growth",
+        "new opportunities",
+        "rebirth"
+      ],
+      "deities": [
+        "Eostre",
+        "Pan"
+      ],
+      "colors": [
+        "spring green",
+        "pastel pink/blue/yellow/purple"
+      ],
+      "herbs": [
+        "clover",
+        "dandelion"
+      ],
+      "scents": [
+        "hyacinth",
+        "violet"
+      ],
+      "source": "WHEEL OF THE YEAR - Seasons of Witchery_ Celebratin - Dugan, Ellen.md.md",
+      "location": "Appendix Sabbat Correspondences, p.236",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "sabbat_correspondences_dugan",
+      "name": "Beltane",
+      "themes": [
+        "unity",
+        "partnership",
+        "romance"
+      ],
+      "deities": [
+        "Flora",
+        "Green Man"
+      ],
+      "colors": [
+        "green",
+        "white",
+        "rose pink"
+      ],
+      "herbs": [
+        "thyme",
+        "oregano",
+        "viburnum",
+        "rue (irritant/toxic-label)",
+        "foxglove (TOXIC-label only)",
+        "chive"
+      ],
+      "scents": [
+        "lilac",
+        "peony",
+        "thyme"
+      ],
+      "source": "WHEEL OF THE YEAR - Seasons of Witchery_ Celebratin - Dugan, Ellen.md.md",
+      "location": "Appendix Sabbat Correspondences, p.236-237",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "druid_station_greer",
+      "name": "Samhuinn",
+      "date": "Nov 1",
+      "planet": "Moon",
+      "element_or_current": "Gwyar",
+      "colors": [
+        "violet",
+        "silver"
+      ],
+      "emblem": "cauldron",
+      "time_of_day_analogy": "evening 21:00-23:59",
+      "moon_phase_analogy": "last crescent",
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 2-3 p.78; Table 2-4 p.81",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "druid_station_greer",
+      "name": "Alban Arthuan",
+      "date": "Dec 21",
+      "planet": "Sun",
+      "element_or_current": "Nwyfre",
+      "colors": [
+        "white",
+        "gold"
+      ],
+      "emblem": "crown",
+      "time_of_day_analogy": "midnight 00:00-02:59",
+      "moon_phase_analogy": "new moon",
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 2-3 p.78; Table 2-4 p.81",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "druid_station_greer",
+      "name": "Imbolc",
+      "date": "Feb 2",
+      "planet": "Earth",
+      "element_or_current": "Calas",
+      "colors": [
+        "brown",
+        "black"
+      ],
+      "emblem": "circle of candles",
+      "time_of_day_analogy": "first light 03:00-05:59",
+      "moon_phase_analogy": "first crescent",
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 2-3 p.78; Table 2-4 p.81",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "druid_station_greer",
+      "name": "Alban Eiler",
+      "date": "Mar 22",
+      "planet": "Saturn",
+      "element_or_current": "Earth",
+      "colors": [
+        "indigo",
+        "red"
+      ],
+      "emblem": "dragon",
+      "time_of_day_analogy": "dawn 06:00-08:59",
+      "moon_phase_analogy": "first quarter",
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 2-3 p.78; Table 2-4 p.81",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "druid_station_greer",
+      "name": "Belteinne",
+      "date": "May 1",
+      "planet": "Jupiter",
+      "element_or_current": "Water",
+      "colors": [
+        "sky blue",
+        "orange"
+      ],
+      "emblem": "hirlas/mead horn",
+      "time_of_day_analogy": "morning 09:00-11:59",
+      "moon_phase_analogy": "waxing gibbous",
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 2-3 p.78; Table 2-4 p.81",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "druid_station_greer",
+      "name": "Alban Heruin",
+      "date": "Jun 21",
+      "planet": "Mars",
+      "element_or_current": "Fire",
+      "colors": [
+        "red",
+        "yellow"
+      ],
+      "emblem": "three rays",
+      "time_of_day_analogy": "noon 12:00-14:59",
+      "moon_phase_analogy": "full moon",
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 2-3 p.78; Table 2-4 p.81",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "druid_station_greer",
+      "name": "Lughnasadh",
+      "date": "Aug 1",
+      "planet": "Venus",
+      "element_or_current": "Air",
+      "colors": [
+        "gold",
+        "green"
+      ],
+      "emblem": "fiery wheel",
+      "time_of_day_analogy": "afternoon 15:00-17:59",
+      "moon_phase_analogy": "waning gibbous",
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 2-3 p.78; Table 2-4 p.81",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "druid_station_greer",
+      "name": "Alban Elued",
+      "date": "Sep 23",
+      "planet": "Mercury",
+      "element_or_current": "Spirit",
+      "colors": [
+        "leaf green",
+        "blue"
+      ],
+      "emblem": "silver branch",
+      "time_of_day_analogy": "dusk 18:00-20:59",
+      "moon_phase_analogy": "last quarter",
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 2-3 p.78; Table 2-4 p.81",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "calendar_history",
+      "name": "Eightfold wheel origin claim (Greer)",
+      "claim_labels": [
+        "Druid 4 solar festivals pre-1950s",
+        "Gardner/Nichols fused with 4 cross-quarter festivals early 1950s",
+        "no pre-Gardner 8-only calendar trace claimed"
+      ],
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "pp.76-77",
+      "epistemic_tag": "HISTORICAL"
+    },
+    {
+      "category": "calendar_history",
+      "name": "Coligny calendar dispute (Eastwood)",
+      "labels": [
+        "5-year lunar, 12 months + intercalary month every 2.5 years",
+        "Samonios start disputed: winter solstice vs May 1 vs Samhain/November",
+        "solstice/equinox celebration by Celts disputed"
+      ],
+      "source": "Luke_Eastwood_-_Druid's_Primer,_The.md.md",
+      "location": "pp.97-99",
+      "epistemic_tag": "HISTORICAL"
+    },
+    {
+      "category": "element_direction_greer_druid",
+      "name": "Air",
+      "direction": "East",
+      "color": "yellow",
+      "time_of_day": "dawn",
+      "animal": "hawk",
+      "season": "spring",
+      "qualities": "warm+moist; intellect",
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 2-1, p.69-70",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "element_direction_greer_druid",
+      "name": "Fire",
+      "direction": "South",
+      "color": "red",
+      "time_of_day": "noon",
+      "animal": "stag",
+      "season": "summer",
+      "qualities": "warm+dry; will",
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 2-1, p.69-70",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "element_direction_greer_druid",
+      "name": "Water",
+      "direction": "West",
+      "color": "blue",
+      "time_of_day": "dusk",
+      "animal": "salmon",
+      "season": "autumn",
+      "qualities": "cold+moist; emotions",
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 2-1, p.69-70",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "element_direction_greer_druid",
+      "name": "Earth",
+      "direction": "North",
+      "color": "green",
+      "time_of_day": "midnight",
+      "animal": "bear",
+      "season": "winter",
+      "qualities": "cold+dry; senses",
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 2-1, p.69-70",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "element_direction_greer_druid",
+      "name": "Spirit",
+      "direction": "Center",
+      "color": "white",
+      "time_of_day": "now/present",
+      "animal": "human",
+      "season": null,
+      "qualities": "origin/witness; awareness",
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 2-1, p.69-70",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "element_system",
+      "name": "AODA seven elements (Greer)",
+      "labels": [
+        "Air",
+        "Fire",
+        "Water",
+        "Earth",
+        "Spirit Above/nwyfre",
+        "Spirit Below/gwyar",
+        "Spirit Within/calas"
+      ],
+      "number_schema": "3 spirit + 4 matter = 7 universe",
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "p.70",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "quarter_gesture_cunningham",
+      "name": "North",
+      "element": "Earth",
+      "gesture_label": "flat hand parallel to ground",
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "p.56",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "quarter_gesture_cunningham",
+      "name": "East",
+      "element": "Air",
+      "gesture_label": "upraised hand, fingers spread",
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "p.56",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "quarter_gesture_cunningham",
+      "name": "South",
+      "element": "Fire",
+      "gesture_label": "upraised fist",
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "p.56",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "quarter_gesture_cunningham",
+      "name": "West",
+      "element": "Water",
+      "gesture_label": "cupped hand",
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "p.56",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "temple_wall_color_buckland",
+      "name": "North",
+      "color": "green",
+      "note": "implies N=Earth,E=Air,S=Fire,W=Water scheme",
+      "source": "WITCHCRAFT - Buckland's Complete Book of Wit - Raymond Buckland.md.md",
+      "location": "p.78",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "temple_wall_color_buckland",
+      "name": "East",
+      "color": "yellow",
+      "note": "implies N=Earth,E=Air,S=Fire,W=Water scheme",
+      "source": "WITCHCRAFT - Buckland's Complete Book of Wit - Raymond Buckland.md.md",
+      "location": "p.78",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "temple_wall_color_buckland",
+      "name": "South",
+      "color": "red",
+      "note": "implies N=Earth,E=Air,S=Fire,W=Water scheme",
+      "source": "WITCHCRAFT - Buckland's Complete Book of Wit - Raymond Buckland.md.md",
+      "location": "p.78",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "temple_wall_color_buckland",
+      "name": "West",
+      "color": "blue",
+      "note": "implies N=Earth,E=Air,S=Fire,W=Water scheme",
+      "source": "WITCHCRAFT - Buckland's Complete Book of Wit - Raymond Buckland.md.md",
+      "location": "p.78",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "magic_type_direction_higginbotham",
+      "name": "conscious creation",
+      "direction": "North",
+      "element": "Earth",
+      "source": "Pagan spirituality _ a guide to personal transformation -- Higginbotham, River, Higginbotham, Joyce -- First edition, fourth printing 2011, Woodbury, -- 9780738705743 -- 1bde6b2399cd13fde734713958756339 -- Anna’s.md.md",
+      "location": "Ch.3, p.108-109 Fig.3.1",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "magic_type_direction_higginbotham",
+      "name": "divination",
+      "direction": "East",
+      "element": "Air",
+      "source": "Pagan spirituality _ a guide to personal transformation -- Higginbotham, River, Higginbotham, Joyce -- First edition, fourth printing 2011, Woodbury, -- 9780738705743 -- 1bde6b2399cd13fde734713958756339 -- Anna’s.md.md",
+      "location": "Ch.3, p.108-109 Fig.3.1",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "magic_type_direction_higginbotham",
+      "name": "energy work",
+      "direction": "South",
+      "element": "Fire",
+      "source": "Pagan spirituality _ a guide to personal transformation -- Higginbotham, River, Higginbotham, Joyce -- First edition, fourth printing 2011, Woodbury, -- 9780738705743 -- 1bde6b2399cd13fde734713958756339 -- Anna’s.md.md",
+      "location": "Ch.3, p.108-109 Fig.3.1",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "magic_type_direction_higginbotham",
+      "name": "communing",
+      "direction": "West",
+      "element": "Water",
+      "source": "Pagan spirituality _ a guide to personal transformation -- Higginbotham, River, Higginbotham, Joyce -- First edition, fourth printing 2011, Woodbury, -- 9780738705743 -- 1bde6b2399cd13fde734713958756339 -- Anna’s.md.md",
+      "location": "Ch.3, p.108-109 Fig.3.1",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "element_system",
+      "name": "Celtic three realms (Eastwood)",
+      "labels": [
+        "land",
+        "sea",
+        "sky"
+      ],
+      "welsh_triad": [
+        "calas/solidity-earth-stone",
+        "gwyar/fluid-water",
+        "nwyfre/sky-life force"
+      ],
+      "three_cauldrons": [
+        "warming",
+        "motion/vocation",
+        "wisdom/knowledge"
+      ],
+      "source": "Luke_Eastwood_-_Druid's_Primer,_The.md.md",
+      "location": "pp.69-71",
+      "epistemic_tag": "HISTORICAL"
+    },
+    {
+      "category": "element_conflict",
+      "name": "Four treasures direction models (Eastwood)",
+      "labels": [
+        "Kondratiev model vs Boutet model differ",
+        "Boutet: spear=earth, stone=fire",
+        "water east-vs-west disputed",
+        "no definitive ancient direction allocation claimed",
+        "treasures: Lugh spear, Nuada sword, Dagda cauldron, Lia Fail stone"
+      ],
+      "source": "Luke_Eastwood_-_Druid's_Primer,_The.md.md",
+      "location": "pp.67-69 (diagrams pp.68,70 missing in text layer)",
+      "epistemic_tag": "HISTORICAL"
+    },
+    {
+      "category": "symbolism_principle",
+      "name": "Correspondence context-dependence (Greer)",
+      "example_labels": [
+        "Western Druid: water=west/blue",
+        "Taoist: water=north/black"
+      ],
+      "rule": "meaning from whole system context",
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "pp.60-61",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "shape_correspondence_ravenwolf",
+      "name": "Square",
+      "element": "Earth (roots/stability)",
+      "colors": [
+        "tan",
+        "beige",
+        "caramel",
+        "toffee",
+        "orange",
+        "gold"
+      ],
+      "directions": [
+        "northeast",
+        "southwest"
+      ],
+      "purposes": [
+        "education",
+        "luck",
+        "romance",
+        "stability"
+      ],
+      "source": "WITCHCRAFT - HedgeWitch - Silver RavenWolf.md.md",
+      "location": "Rite of Stone list, pp.127-129",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "shape_correspondence_ravenwolf",
+      "name": "Circle",
+      "element": "Metal",
+      "colors": [
+        "white",
+        "silver",
+        "gold"
+      ],
+      "directions": [
+        "west",
+        "northwest"
+      ],
+      "purposes": [
+        "family luck",
+        "mentors",
+        "protection"
+      ],
+      "source": "WITCHCRAFT - HedgeWitch - Silver RavenWolf.md.md",
+      "location": "Rite of Stone list, pp.127-129",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "shape_correspondence_ravenwolf",
+      "name": "Triangle/Chevron",
+      "element": "Fire",
+      "colors": [
+        "red",
+        "purple"
+      ],
+      "directions": [
+        "south"
+      ],
+      "purposes": [
+        "success",
+        "action",
+        "passion",
+        "creativity"
+      ],
+      "source": "WITCHCRAFT - HedgeWitch - Silver RavenWolf.md.md",
+      "location": "Rite of Stone list, pp.127-129",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "shape_correspondence_ravenwolf",
+      "name": "Rectangle",
+      "element": "Earth (growth/flowering)",
+      "colors": [
+        "green",
+        "brown",
+        "sienna",
+        "red ochre",
+        "bronze"
+      ],
+      "directions": [
+        "east",
+        "southeast"
+      ],
+      "purposes": [
+        "health",
+        "growth",
+        "prosperity"
+      ],
+      "source": "WITCHCRAFT - HedgeWitch - Silver RavenWolf.md.md",
+      "location": "Rite of Stone list, pp.127-129",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "shape_correspondence_ravenwolf",
+      "name": "Wave",
+      "element": "Water",
+      "colors": [
+        "blue",
+        "lavender",
+        "black"
+      ],
+      "directions": [
+        "north"
+      ],
+      "purposes": [
+        "career",
+        "emotions",
+        "flow"
+      ],
+      "source": "WITCHCRAFT - HedgeWitch - Silver RavenWolf.md.md",
+      "location": "Rite of Stone list, pp.127-129",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "shape_correspondence_ravenwolf",
+      "name": "Rosette (six-petal)",
+      "element": "Earth+Sky",
+      "colors": [
+        "green",
+        "blue",
+        "gold"
+      ],
+      "directions": [
+        "center"
+      ],
+      "purposes": [
+        "balance",
+        "harmony",
+        "spiritual growth"
+      ],
+      "source": "WITCHCRAFT - HedgeWitch - Silver RavenWolf.md.md",
+      "location": "Rite of Stone list, pp.127-129",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "shape_correspondence_ravenwolf",
+      "name": "Stars",
+      "element": "Fire+Ice",
+      "colors": [
+        "gold",
+        "white"
+      ],
+      "directions": [
+        "heaven"
+      ],
+      "purposes": [
+        "protection",
+        "luck"
+      ],
+      "source": "WITCHCRAFT - HedgeWitch - Silver RavenWolf.md.md",
+      "location": "Rite of Stone list, pp.127-129",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "shape_correspondence_ravenwolf",
+      "name": "Hearts",
+      "element": "Spirit",
+      "colors": [
+        "red",
+        "pink"
+      ],
+      "directions": [
+        "none"
+      ],
+      "purposes": [
+        "love",
+        "compassion",
+        "healing"
+      ],
+      "source": "WITCHCRAFT - HedgeWitch - Silver RavenWolf.md.md",
+      "location": "Rite of Stone list, pp.127-129",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "shape_correspondence_ravenwolf",
+      "name": "Crescent/Archway",
+      "element": "Spirit+Metal+Water",
+      "colors": [
+        "white",
+        "silver",
+        "gold",
+        "blue"
+      ],
+      "directions": [
+        "west",
+        "north",
+        "northwest"
+      ],
+      "purposes": [
+        "moon magic",
+        "timing",
+        "protection",
+        "creativity"
+      ],
+      "source": "WITCHCRAFT - HedgeWitch - Silver RavenWolf.md.md",
+      "location": "Rite of Stone list, pp.127-129",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "ritual_tool_cunningham",
+      "name": "broom/besom",
+      "element": "Water (Cunningham)",
+      "use_labels": "purification/protection; sweep ritual area; threshold guard",
+      "deity_link": "Goddess+God",
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.4 Tools, p.39",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "ritual_tool_cunningham",
+      "name": "wand",
+      "element": "Air (some Wiccans)",
+      "use_labels": "invocation; direct energy; draw circle/symbols",
+      "deity_link": "God",
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.4 Tools, p.40",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "ritual_tool_cunningham",
+      "name": "censer/thurible",
+      "element": "Air (some)",
+      "use_labels": "hold burning incense; indoor rite focal",
+      "deity_link": "",
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.4 Tools, p.41",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "ritual_tool_cunningham",
+      "name": "cauldron",
+      "element": "Water",
+      "use_labels": "transformation; scrying; seasonal fire/water focal",
+      "deity_link": "Goddess",
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.4 Tools, p.42",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "ritual_tool_cunningham",
+      "name": "athame/magic knife",
+      "element": "Fire",
+      "use_labels": "direct/command energy; not for cutting (Cunningham)",
+      "deity_link": "God",
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.4 Tools, p.43",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "ritual_tool_cunningham",
+      "name": "white-handled knife/bolline",
+      "element": "practical",
+      "use_labels": "cut herbs/wands/cords; inscribe candles",
+      "deity_link": "",
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.4 Tools, p.44",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "ritual_tool_cunningham",
+      "name": "crystal sphere",
+      "element": "lunar/sea symbolism",
+      "use_labels": "scrying; altar Goddess symbol; store energy",
+      "deity_link": "Goddess",
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.4 Tools, p.45",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "ritual_tool_cunningham",
+      "name": "cup/chalice",
+      "element": "Water",
+      "use_labels": "ritual beverage; fertility",
+      "deity_link": "Goddess",
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.4 Tools, p.46",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "ritual_tool_cunningham",
+      "name": "pentacle",
+      "element": "Earth",
+      "use_labels": "consecration surface; protection; summoning",
+      "deity_link": "",
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "Ch.4 Tools, p.46",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "ritual_tool_set",
+      "name": "Gardnerian eight tools (Buckland, partial list in text)",
+      "labels": [
+        "athame",
+        "sword",
+        "wand",
+        "scourge",
+        "cords",
+        "white-handled knife",
+        "pentacle"
+      ],
+      "note": "text says eight, lists seven names in extracted passage",
+      "source": "WITCHCRAFT - Buckland's Complete Book of Wit - Raymond Buckland.md.md",
+      "location": "p.98",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "ritual_tool_set",
+      "name": "Saxon tools (Buckland)",
+      "labels": [
+        "seax knife",
+        "sword",
+        "spear"
+      ],
+      "source": "WITCHCRAFT - Buckland's Complete Book of Wit - Raymond Buckland.md.md",
+      "location": "p.98",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "altar_furniture",
+      "name": "Buckland altar set",
+      "labels": [
+        "altar candle(s)",
+        "censer/thurible",
+        "salt dish",
+        "water dish",
+        "libation dish",
+        "goblet(s)",
+        "deity figures"
+      ],
+      "placement": "center, face east preferred; enter circle from east",
+      "material_rule": "avoid steel in altar; brass acceptable; knife/sword/wand conductive",
+      "source": "WITCHCRAFT - Buckland's Complete Book of Wit - Raymond Buckland.md.md",
+      "location": "pp.77,82",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "altar_cloth",
+      "name": "Altar cloth schema (All One Wicca grimoire)",
+      "shape": [
+        "circular",
+        "square"
+      ],
+      "hang": "about halfway to floor",
+      "usual_colors": [
+        "white",
+        "black/deep blue for lunar",
+        "night-sky star-studded"
+      ],
+      "pairing_rule": "colored cloth + white candles OR white cloth + colored candles (usual)",
+      "meaning_rule": "cloth color meaning = candle color chart; also robes",
+      "safety": [
+        "cotton preferred untreated",
+        "glass top vs wax/fire",
+        "velvet burns easily, salt-water damage",
+        "fire extinguisher/water nearby"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 1 Altars and Altar Cloths, pp.1-2; Section 3 p.9-11",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "ritual_garment",
+      "name": "HedgeWitch garment colors (RavenWolf)",
+      "colors": {
+        "black": "earth/birth",
+        "green": "vegetation/growth",
+        "gold": "Spirit/sunlight/stars",
+        "white": "nourishing waters/herbs"
+      },
+      "garment_labels": [
+        "green robe gold+black trim/sash",
+        "white robe green+gold+black trim/sash",
+        "embroidered serpent figure-eight or signature herb"
+      ],
+      "source": "WITCHCRAFT - HedgeWitch - Silver RavenWolf.md.md",
+      "location": "Traditional Colors, p.66",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "circle_casting_schema",
+      "name": "Wiccan circle sequence labels (Cunningham synthesis)",
+      "steps": [
+        "sweep/purify area (broom)",
+        "set altar/tools",
+        "purify/consecrate salt+water",
+        "cast circle (athame/wand/finger)",
+        "call quarters/elements with pentagram gestures",
+        "invoke Goddess+God (thank/invite, not command-dismiss)",
+        "working/celebration",
+        "thank deities/quarters",
+        "break/disperse circle matching casting method"
+      ],
+      "variants": [
+        "visualized sphere",
+        "standing-stones/trilithon visualization",
+        "outdoor simplified/no formal circle"
+      ],
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "pp.39,56-57,109-117,129-134",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "circle_casting_schema",
+      "name": "Temple/circle layout (Buckland)",
+      "steps": [
+        "compass-align room N/E/S/W",
+        "altar center facing east",
+        "mark circle on floor",
+        "enter/leave from east",
+        "cleanse salt-water; initial purification at new moon (indoor temple)"
+      ],
+      "source": "WITCHCRAFT - Buckland's Complete Book of Wit - Raymond Buckland.md.md",
+      "location": "pp.77-78,81",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "power_raising",
+      "name": "Five power-raising types (All One Wicca)",
+      "labels": [
+        "drumming (accelerating heartbeat)",
+        "dancing (circle, sudden stop)",
+        "chanting (ancient-language / translated / simple schools)",
+        "plus two further types in section (not extracted here)"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 7, p.15",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "moon_esbat",
+      "name": "Esbat schema (Cunningham)",
+      "labels": [
+        "full moon celebration",
+        "12-13/year",
+        "Goddess emphasis, God also revered",
+        "triple Goddess: waxing=maiden, full=mother, waning=crone"
+      ],
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "pp.23,58,75",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "moon_phase_timing",
+      "name": "waxing (new->full)",
+      "use_labels": "invocation/attraction/bringing in",
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "p.90",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "moon_phase_timing",
+      "name": "waning (full->dark)",
+      "use_labels": "clearing/removing/banishing/purification",
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "p.90",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "moon_phase_timing",
+      "name": "full",
+      "use_labels": "positive spells, meditation, mirror/psychic work, crystal scrying (Cunningham)",
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "pp.136-137",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "moon_phase_timing",
+      "name": "new/dark",
+      "use_labels": "initial temple purification (Buckland); dark-moon boundary (Pamita)",
+      "source": "WITCHCRAFT - Buckland's Complete Book of Wit - Raymond Buckland.md.md",
+      "location": "p.78",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "spell_timing",
+      "name": "Candle color+phase example (Pamita)",
+      "labels": [
+        "red candle + waxing moon = love attraction example"
+      ],
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "p.10",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "candle_color_pamita",
+      "name": "black",
+      "use_labels": [
+        "banishing",
+        "transformation",
+        "uncrossing",
+        "protection",
+        "reversing",
+        "closure",
+        "shielding"
+      ],
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "Color Magic, pp.38-41",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_color_pamita",
+      "name": "blue",
+      "use_labels": [
+        "reconciliation",
+        "peace",
+        "healing",
+        "wisdom",
+        "communication",
+        "calm",
+        "truth"
+      ],
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "Color Magic, pp.38-41",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_color_pamita",
+      "name": "brown",
+      "use_labels": [
+        "justice",
+        "grounding",
+        "court/legal",
+        "stability",
+        "home",
+        "earth/nature"
+      ],
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "Color Magic, pp.38-41",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_color_pamita",
+      "name": "gray",
+      "use_labels": [
+        "neutrality",
+        "invisibility",
+        "anonymity",
+        "secrets",
+        "reversing",
+        "undoing"
+      ],
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "Color Magic, pp.38-41",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_color_pamita",
+      "name": "green",
+      "use_labels": [
+        "prosperity",
+        "abundance",
+        "money/career",
+        "growth",
+        "fertility",
+        "healing"
+      ],
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "Color Magic, pp.38-41",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_color_pamita",
+      "name": "lavender",
+      "use_labels": [
+        "healing",
+        "calming",
+        "spirituality",
+        "meditation",
+        "compassion"
+      ],
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "Color Magic, pp.38-41",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_color_pamita",
+      "name": "metallic gold",
+      "use_labels": [
+        "prosperity",
+        "fame",
+        "victory",
+        "sun magic",
+        "confidence",
+        "power"
+      ],
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "Color Magic, pp.38-41",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_color_pamita",
+      "name": "metallic silver",
+      "use_labels": [
+        "dreams",
+        "intuition",
+        "psychic work",
+        "moon magic",
+        "divination",
+        "glamour"
+      ],
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "Color Magic, pp.38-41",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_color_pamita",
+      "name": "orange",
+      "use_labels": [
+        "opportunity",
+        "new ventures",
+        "road opening",
+        "ambition",
+        "courage",
+        "optimism"
+      ],
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "Color Magic, pp.38-41",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_color_pamita",
+      "name": "pink",
+      "use_labels": [
+        "romantic love",
+        "friendship",
+        "emotional healing",
+        "nurturing",
+        "compassion",
+        "beauty"
+      ],
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "Color Magic, pp.38-41",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_color_pamita",
+      "name": "purple",
+      "use_labels": [
+        "empowerment",
+        "commanding",
+        "mastery",
+        "psychic ability",
+        "spirituality",
+        "justice",
+        "divination"
+      ],
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "Color Magic, pp.38-41",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_color_pamita",
+      "name": "red",
+      "use_labels": [
+        "passionate love",
+        "energy",
+        "action",
+        "sexuality",
+        "will",
+        "courage",
+        "vitality"
+      ],
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "Color Magic, pp.38-41",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_color_pamita",
+      "name": "white",
+      "use_labels": [
+        "cleansing",
+        "clarity",
+        "blessing",
+        "healing",
+        "truth",
+        "consecration",
+        "peace",
+        "all-purpose substitute"
+      ],
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "Color Magic, pp.38-41",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_color_pamita",
+      "name": "yellow",
+      "use_labels": [
+        "optimism",
+        "prosperity",
+        "luck",
+        "success",
+        "communication",
+        "intellect",
+        "learning"
+      ],
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "Color Magic, pp.38-41",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_schema",
+      "name": "Multi-color candle types (Pamita)",
+      "labels": [
+        "double-action: black half first (reverse), then white/red/green (bless)",
+        "triple-action: three sections/aspects or divine trinity",
+        "reverse-action: colored core, black coating",
+        "layered vigil 2-7 colors",
+        "rainbow 7-layer = chakra sequence red-orange-yellow-green-blue-indigo-purple/white"
+      ],
+      "source": "The book of candle magic _ candle spell secrets to change -- Madame Pamita; Judika Illes -- Woodbury, Minnesota, 2020 -- Llewellyn Worldwide, LTD_ -- 9780738765242 -- 75e982434c734022b0bfae61cc351f13 -- Anna’s Ar.md.md",
+      "location": "pp.36-38,41-42",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "color_correspondence_furie",
+      "name": "black",
+      "use_labels": [
+        "drawing in",
+        "dissolving negativity/illness",
+        "protection",
+        "Pluto"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 1, p.224",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_correspondence_furie",
+      "name": "white",
+      "use_labels": [
+        "sending out",
+        "purification",
+        "protection",
+        "air",
+        "Uranus"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 1, p.224",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_correspondence_furie",
+      "name": "red",
+      "use_labels": [
+        "strength",
+        "passion",
+        "courage",
+        "protection",
+        "fire",
+        "Mars"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 1, p.224",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_correspondence_furie",
+      "name": "orange",
+      "use_labels": [
+        "communication",
+        "energy",
+        "change by will",
+        "Mercury"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 1, p.224",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_correspondence_furie",
+      "name": "yellow",
+      "use_labels": [
+        "intellect",
+        "divination",
+        "learning",
+        "persuasion",
+        "air",
+        "Sun; bright yellow substitutes gold"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 1, p.224",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_correspondence_furie",
+      "name": "green",
+      "use_labels": [
+        "growth",
+        "fertility",
+        "healing",
+        "abundance",
+        "love",
+        "plants",
+        "earth/Venus"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 1, p.224",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_correspondence_furie",
+      "name": "blue",
+      "use_labels": [
+        "happiness",
+        "peace",
+        "soothing",
+        "water",
+        "Jupiter"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 1, p.224",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_correspondence_furie",
+      "name": "indigo",
+      "use_labels": [
+        "psychic ability",
+        "Saturn"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 1, p.224",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_correspondence_furie",
+      "name": "violet",
+      "use_labels": [
+        "spirituality",
+        "meditation",
+        "higher power"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 1, p.224",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_correspondence_furie",
+      "name": "brown",
+      "use_labels": [
+        "earth",
+        "animals",
+        "Saturn"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 1, p.224",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_correspondence_furie",
+      "name": "gray",
+      "use_labels": [
+        "neutrality",
+        "stalemate",
+        "light gray substitutes silver"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 1, p.224",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_correspondence_furie",
+      "name": "silver",
+      "use_labels": [
+        "Goddess",
+        "dreams",
+        "moon magic",
+        "intuition",
+        "Moon"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 1, p.224",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_correspondence_furie",
+      "name": "gold",
+      "use_labels": [
+        "God",
+        "strength",
+        "sun magic",
+        "success",
+        "prosperity",
+        "Sun"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 1, p.224",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_correspondence_furie",
+      "name": "copper",
+      "use_labels": [
+        "love",
+        "beauty",
+        "Venus"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 1, p.224",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_correspondence_furie",
+      "name": "pink",
+      "use_labels": [
+        "love",
+        "friendship",
+        "emotional healing",
+        "Venus"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 1, p.224",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_correspondence_furie",
+      "name": "opalescent",
+      "use_labels": [
+        "Neptune"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 1, p.224",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "black",
+      "use_labels": [
+        "Samhain",
+        "Yule",
+        "astral/night/ceremonial",
+        "Saturday",
+        "earth",
+        "grounding",
+        "protection",
+        "wisdom",
+        "dispelling"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "cobalt blue",
+      "use_labels": [
+        "Samhain",
+        "Yule",
+        "lunar/astral/night",
+        "Mon/Thu",
+        "protection",
+        "wisdom",
+        "logic",
+        "emotional control"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "primary blue",
+      "use_labels": [
+        "summer",
+        "Lughnasa",
+        "Samhain",
+        "Yule",
+        "Imbolc",
+        "Thu",
+        "water",
+        "clear thought",
+        "generic ritual"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "sky blue",
+      "use_labels": [
+        "spring",
+        "Beltane",
+        "solar",
+        "Imbolc",
+        "water",
+        "air",
+        "bardic"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "brown",
+      "use_labels": [
+        "Lughnasa",
+        "autumn",
+        "Samhain",
+        "Druidic",
+        "earth",
+        "craftsmanship",
+        "artisan"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "copper",
+      "use_labels": [
+        "autumn",
+        "Yule",
+        "money",
+        "solar",
+        "Druidic",
+        "Sunday",
+        "fire",
+        "leadership",
+        "love",
+        "luck"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "gray",
+      "use_labels": [
+        "Yule",
+        "Imbolc",
+        "astral/lunar/Druidic",
+        "fire",
+        "balance"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "deep green",
+      "use_labels": [
+        "Lughnasa",
+        "autumn",
+        "Yule",
+        "Imbolc",
+        "night/Druidic",
+        "earth",
+        "grounding",
+        "strength",
+        "protection"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "light green",
+      "use_labels": [
+        "spring",
+        "Beltane",
+        "summer",
+        "Imbolc",
+        "Druidic",
+        "earth",
+        "prosperity",
+        "money",
+        "luck",
+        "faerie"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "gold",
+      "use_labels": [
+        "summer",
+        "autumn",
+        "Yule",
+        "money",
+        "solar",
+        "fire",
+        "lust",
+        "passion",
+        "priests"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "indigo",
+      "use_labels": [
+        "Samhain",
+        "Yule",
+        "astral/night/ceremonial",
+        "Wednesday",
+        "wisdom",
+        "logic",
+        "music",
+        "secondary bardic"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "lavender",
+      "use_labels": [
+        "spring",
+        "Beltane",
+        "summer",
+        "Imbolc",
+        "calming",
+        "love",
+        "healing"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "orange",
+      "use_labels": [
+        "spring",
+        "Beltane",
+        "summer",
+        "Lughnasa",
+        "autumn",
+        "Samhain",
+        "solar",
+        "Sunday",
+        "fire",
+        "passion"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "pink",
+      "use_labels": [
+        "spring",
+        "Beltane",
+        "Friday",
+        "calming",
+        "love",
+        "luck",
+        "healing"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "peach",
+      "use_labels": [
+        "spring",
+        "Beltane",
+        "Lughnasa",
+        "Friday",
+        "calming",
+        "love"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "red",
+      "use_labels": [
+        "Beltane",
+        "summer",
+        "Lughnasa",
+        "Samhain",
+        "Yule",
+        "ceremonial",
+        "Tuesday",
+        "fire",
+        "strength",
+        "protection",
+        "leadership",
+        "passion"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "rust",
+      "use_labels": [
+        "Lughnasa",
+        "autumn",
+        "Samhain",
+        "Druidic",
+        "fire",
+        "earth",
+        "passion",
+        "oneness"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "silver",
+      "use_labels": [
+        "Yule",
+        "astral/lunar",
+        "Monday",
+        "air",
+        "protection",
+        "logic",
+        "priestesses"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "turquoise",
+      "use_labels": [
+        "spring",
+        "Beltane",
+        "summer",
+        "astral/lunar",
+        "water",
+        "protection",
+        "logic",
+        "luck",
+        "healing-eyes"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "violet",
+      "use_labels": [
+        "Samhain",
+        "Yule",
+        "astral/night/ceremonial",
+        "Thu/Sat",
+        "wisdom",
+        "logic",
+        "leadership",
+        "mental healing",
+        "power"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "white",
+      "use_labels": [
+        "positive workings generally"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "saffron yellow-orange",
+      "use_labels": [
+        "spring",
+        "Beltane",
+        "summer",
+        "Lughnasa",
+        "autumn",
+        "Yule",
+        "solar/Druidic/ceremonial",
+        "Sunday",
+        "fire",
+        "wisdom",
+        "luck",
+        "sanity"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "candle_cloth_robe_color_allonewicca",
+      "name": "yellow",
+      "use_labels": [
+        "spring",
+        "Beltane",
+        "summer",
+        "Imbolc",
+        "solar",
+        "Sunday",
+        "fire",
+        "clear thought",
+        "passion",
+        "mental healing"
+      ],
+      "applies_to": [
+        "candle",
+        "altar cloth",
+        "robe"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Section 3 Candles chart, pp.10-11",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_symbolism_greer",
+      "name": "red",
+      "use_labels": [
+        "energizing",
+        "vitality",
+        "strength",
+        "courage"
+      ],
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 4-1, p.126",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_symbolism_greer",
+      "name": "orange",
+      "use_labels": [
+        "focus",
+        "precision",
+        "mind direction"
+      ],
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 4-1, p.126",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_symbolism_greer",
+      "name": "yellow",
+      "use_labels": [
+        "clarity",
+        "uplift",
+        "inspiration"
+      ],
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 4-1, p.126",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_symbolism_greer",
+      "name": "green",
+      "use_labels": [
+        "growth",
+        "healing",
+        "creativity",
+        "finance"
+      ],
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 4-1, p.126",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_symbolism_greer",
+      "name": "blue",
+      "use_labels": [
+        "receptive",
+        "intuition",
+        "dreams"
+      ],
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 4-1, p.126",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_symbolism_greer",
+      "name": "violet",
+      "use_labels": [
+        "power",
+        "psychic/artistic gifts"
+      ],
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 4-1, p.126",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "color_symbolism_greer",
+      "name": "white",
+      "use_labels": [
+        "pure spirit",
+        "spiritual development",
+        "unites colors"
+      ],
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Table 4-1, p.126",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "folk_magic_schema",
+      "name": "Four pillars (Fahrun)",
+      "labels": [
+        "cleansing: remove negative energy",
+        "blessing: imbue with love",
+        "protection: repel evil",
+        "defense: combat active harm"
+      ],
+      "context_labels": [
+        "Italian/Catholic folk magic",
+        "animism",
+        "saints/ancestors/spirit court",
+        "mundane action first"
+      ],
+      "source": "Fahrun, Mary-Grace - Living Folk Magic- Crafting Your Own Magical Life - 2025, Red Wheel, Weiser.md.md",
+      "location": "Intro pp.13-15; Ch.1 p.30",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "magic_classification",
+      "name": "Four types of magick (Higginbotham)",
+      "labels": [
+        "communing",
+        "energy work",
+        "divination",
+        "conscious creation"
+      ],
+      "note": "interpretation varies by developmental perspective (Spiral Dynamics colors)",
+      "source": "Pagan spirituality _ a guide to personal transformation -- Higginbotham, River, Higginbotham, Joyce -- First edition, fourth printing 2011, Woodbury, -- 9780738705743 -- 1bde6b2399cd13fde734713958756339 -- Anna’s.md.md",
+      "location": "Contents pp.10-11; Ch.3 p.108",
+      "epistemic_tag": "SPECULATIVE"
+    },
+    {
+      "category": "deity_schema",
+      "name": "Wiccan duotheism (Cunningham)",
+      "labels": [
+        "Goddess: triple waxing/full/waning; moon",
+        "God: sun; born Yule, matures Beltane, dies Samhain (myth cycle)",
+        "invoke/invite rather than command"
+      ],
+      "source": "WICCA _ a Guide for the Solitary WICCA - Practitioner -- Scott Cunningham.md.md",
+      "location": "pp.23-24,76-80,117",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "deity_schema",
+      "name": "Druid quarter deity alternatives (Greer water example)",
+      "labels": [
+        "Esus (Gaulish/tree-spirit chief, modern Druid usage)",
+        "Manannan (Irish sea god alternative)",
+        "Gabriel (Christian alternative)",
+        "no personal power (optional)"
+      ],
+      "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md.md",
+      "location": "Gate of Water, p.129",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "ingredient_schema",
+      "name": "Supermarket ingredient table schema (Furie)",
+      "fields": [
+        "ingredient",
+        "element",
+        "planet",
+        "polarity yin/yang",
+        "magical uses"
+      ],
+      "examples_labels": [
+        "agave Fire/Mars/Yang love",
+        "apple Water/Venus/Yin love-healing-faery",
+        "almond Air/Mercury/Yang money-wisdom"
+      ],
+      "source": "Supermarket sabbats _ a magical year using everyday -- Michael Furie -- First edition, Woodbury, Minnesota, 2017 -- Llewellyn Worldwide, LTD_ -- 9780738738710 -- 16f4a59cd2ab1cc21f600a24a6788c96 -- Anna’s Archive.md.md",
+      "location": "Appendix 2, pp.225-226",
+      "epistemic_tag": "SYMBOLIC"
+    },
+    {
+      "category": "safety_toxic_label",
+      "name": "wolf's bane / aconite",
+      "safety": "TOXIC - label only, no use instructions",
+      "source": "WHEEL OF THE YEAR - Seasons of Witchery_ Celebratin - Dugan, Ellen.md.md",
+      "location": "Appendix Samhain p.235",
+      "epistemic_tag": "HISTORICAL"
+    },
+    {
+      "category": "safety_toxic_label",
+      "name": "hellebore",
+      "safety": "TOXIC - label only",
+      "source": "WHEEL OF THE YEAR - Seasons of Witchery_ Celebratin - Dugan, Ellen.md.md",
+      "location": "Appendix Imbolc p.235",
+      "epistemic_tag": "HISTORICAL"
+    },
+    {
+      "category": "safety_toxic_label",
+      "name": "foxglove",
+      "safety": "TOXIC (cardiac glycosides) - label only",
+      "source": "WHEEL OF THE YEAR - Seasons of Witchery_ Celebratin - Dugan, Ellen.md.md",
+      "location": "Appendix Beltane p.236",
+      "epistemic_tag": "HISTORICAL"
+    },
+    {
+      "category": "safety_toxic_label",
+      "name": "rue",
+      "safety": "irritant/photosensitizing, poisoning risk - label only",
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Herbalism p.9",
+      "epistemic_tag": "HISTORICAL"
+    },
+    {
+      "category": "safety_toxic_label",
+      "name": "wormwood",
+      "safety": "poisoning risk; commercial preparations caution in source - label only",
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "Herbalism p.9",
+      "epistemic_tag": "HISTORICAL"
+    },
+    {
+      "category": "safety_toxic_label",
+      "name": "mistletoe/holly",
+      "safety": "toxic berries - label only",
+      "source": "WHEEL OF THE YEAR - Seasons of Witchery_ Celebratin - Dugan, Ellen.md.md",
+      "location": "Appendix Yule p.235",
+      "epistemic_tag": "HISTORICAL"
+    },
+    {
+      "category": "safety_toxic_label",
+      "name": "belladonna/henbane/mandrake",
+      "safety": "TOXIC nightshades, Poison Path - label only, no preparation/use",
+      "source": "Veneficium Magic, Witchcraft and the Poison Path.md.md",
+      "location": "pp.16,107",
+      "epistemic_tag": "HISTORICAL"
+    },
+    {
+      "category": "safety_toxic_label",
+      "name": "cowbane/dogbane/baneberry/henbane/wolfsbane",
+      "safety": "'bane' name = poison warning schema",
+      "source": "Veneficium Magic, Witchcraft and the Poison Path.md.md",
+      "location": "p.16",
+      "epistemic_tag": "HISTORICAL"
+    },
+    {
+      "category": "safety_toxic_label",
+      "name": "fly agaric",
+      "safety": "toxic/psychoactive - label only",
+      "source": "Veneficium Magic, Witchcraft and the Poison Path.md.md",
+      "location": "p.16",
+      "epistemic_tag": "HISTORICAL"
+    },
+    {
+      "category": "safety_toxic_label",
+      "name": "lead/mercury compounds",
+      "safety": "toxic metals, Saturn association in source - label only",
+      "source": "Veneficium Magic, Witchcraft and the Poison Path.md.md",
+      "location": "p.41",
+      "epistemic_tag": "HISTORICAL"
+    },
+    {
+      "category": "safety_practice",
+      "name": "Fire safety (altar/candles)",
+      "labels": [
+        "glass over altar cloth",
+        "cotton over velvet near flame",
+        "water bucket/fire extinguisher nearby",
+        "candle crowns = wax-drip/fire hazard in source anecdote"
+      ],
+      "source": "WITCHCRAFT - Grimoire for the green witch _ a complete book of shadows -- Ann Moura.md.md [content actually All One Wicca Book Two: A Grimoire]",
+      "location": "pp.2,11",
+      "epistemic_tag": "RITUAL"
+    },
+    {
+      "category": "safety_practice",
+      "name": "Fumigation hazard schema (Veneficium)",
+      "labels": [
+        "historical incense recipes include toxic/psychoactive plants",
+        "do not reproduce; app must flag/block such ingredients",
+        "Saturn/poison correspondence is symbolic-historical, not safety guidance"
+      ],
+      "source": "Veneficium Magic, Witchcraft and the Poison Path.md.md",
+      "location": "pp.41,107,126",
+      "epistemic_tag": "HISTORICAL"
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "element-direction-color",
+      "schemes": [
+        "Greer/Cunningham/Buckland/Higginbotham: E-Air-yellow, S-Fire-red, W-Water-blue, N-Earth-green (Greer earth=green; Buckland wall N=green)",
+        "RavenWolf shape system: Wave/Water=north, Rectangle/Earth=east/southeast, Circle/Metal=west/northwest (different system)",
+        "Eastwood: Kondratiev vs Boutet treasure models differ; spear/stone element swap; water east vs west disputed",
+        "Greer Taoist contrast: water=north/black"
+      ]
+    },
+    {
+      "topic": "tool-element",
+      "schemes": [
+        "Cunningham: wand=Air (some), censer=Air (some), athame=Fire, cup/cauldron/broom=Water, pentacle=Earth",
+        "Eastwood treasures: spear~wand, sword, cauldron~cup, stone~pentacle with disputed directions/elements"
+      ]
+    },
+    {
+      "topic": "sabbat dates/names",
+      "schemes": [
+        "Cunningham: Beltane Apr 30, Samhain Oct 31, Ostara c.Mar21, Mabon c.Sep21",
+        "Greer: Belteinne May 1, Samhuinn Nov 1, Alban Eiler Mar 22, Alban Elued Sep 23",
+        "Dugan: Beltane from sundown Apr 30; Midsummer Jun 20-23"
+      ]
+    },
+    {
+      "topic": "sabbat colors",
+      "schemes": [
+        "Dugan Midsummer green/white/beach vs Greer Alban Heruin red/yellow vs Moura yellow/gold/orange summer",
+        "Dugan Samhain orange/black/white vs Greer Samhuinn violet/silver vs Moura black/cobalt/indigo/violet/red",
+        "Dugan Imbolc white/purple vs Greer Imbolc brown/black"
+      ]
+    },
+    {
+      "topic": "calendar antiquity",
+      "schemes": [
+        "Cunningham presents sabbats as old folk/agricultural + solar",
+        "Greer: eightfold fusion is 1950s Gardner/Nichols; no ancient 8-only trace",
+        "Eastwood: Coligny start and Celtic solar-festival observance disputed"
+      ]
+    },
+    {
+      "topic": "color meanings",
+      "schemes": [
+        "Pamita black=banishing/protection/reversing; Furie black=drawing-in/Pluto; Moura black=earth/grounding/Samhain-Yule",
+        "Furie white=air/Uranus/sending-out; Pamita white=all-purpose cleansing; Moura white=positive generally",
+        "RavenWolf black=earth/birth, white=water (vs common air associations)"
+      ]
+    }
+  ],
+  "blockers_ocr_queue": [
+    "Eastwood Druid's Primer pp.68,70,98 diagram/image pages missing from .md text layer (element-direction models) - OCR/image extraction needed",
+    "Higginbotham Fig.3.1 p.109 OCR-garbled; quadrant details partially recovered from p.108 text",
+    "Moura-named file content is All One Wicca Book Two grimoire (41 pp.), not Moura Green Witch - index mislabel flag",
+    "549 book-format hits for witch/wicca/pagan/druid terms in index; only 12 read this wave - remainder unmined, not exhausted",
+    "PDF-only titles not downloaded this wave (readable .md preferred): e.g. Buckland PDF duplicate, Cunningham kitchen/herbal PDFs, Druid Path/Handbook PDFs - dedupe against .md before OCR queue"
+  ]
+}

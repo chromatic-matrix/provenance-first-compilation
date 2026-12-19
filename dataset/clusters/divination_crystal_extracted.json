@@ -1,0 +1,1069 @@
+{
+ "cluster": "J divination+crystal",
+ "geomantic_figures": [
+  {
+   "figure": "Via",
+   "planet_traditional": "Moon",
+   "element_traditional": "Water",
+   "epistemic": "SYMBOLIC/HISTORICAL",
+   "verification": "pending Greer/Agrippa PDF extraction (no md conversion in Drive)"
+  },
+  {
+   "figure": "Populus",
+   "planet_traditional": "Moon",
+   "element_traditional": "Water",
+   "epistemic": "SYMBOLIC/HISTORICAL",
+   "verification": "pending Greer/Agrippa PDF extraction (no md conversion in Drive)"
+  },
+  {
+   "figure": "Conjunctio",
+   "planet_traditional": "Mercury",
+   "element_traditional": "Air",
+   "epistemic": "SYMBOLIC/HISTORICAL",
+   "verification": "pending Greer/Agrippa PDF extraction (no md conversion in Drive)"
+  },
+  {
+   "figure": "Carcer",
+   "planet_traditional": "Saturn",
+   "element_traditional": "Earth",
+   "epistemic": "SYMBOLIC/HISTORICAL",
+   "verification": "pending Greer/Agrippa PDF extraction (no md conversion in Drive)"
+  },
+  {
+   "figure": "Fortuna Major",
+   "planet_traditional": "Sun",
+   "element_traditional": "Earth",
+   "epistemic": "SYMBOLIC/HISTORICAL",
+   "verification": "pending Greer/Agrippa PDF extraction (no md conversion in Drive)"
+  },
+  {
+   "figure": "Fortuna Minor",
+   "planet_traditional": "Sun",
+   "element_traditional": "Air",
+   "epistemic": "SYMBOLIC/HISTORICAL",
+   "verification": "pending Greer/Agrippa PDF extraction (no md conversion in Drive)"
+  },
+  {
+   "figure": "Acquisitio",
+   "planet_traditional": "Jupiter",
+   "element_traditional": "Air",
+   "epistemic": "SYMBOLIC/HISTORICAL",
+   "verification": "pending Greer/Agrippa PDF extraction (no md conversion in Drive)"
+  },
+  {
+   "figure": "Amissio",
+   "planet_traditional": "Venus",
+   "element_traditional": "Fire",
+   "epistemic": "SYMBOLIC/HISTORICAL",
+   "verification": "pending Greer/Agrippa PDF extraction (no md conversion in Drive)"
+  },
+  {
+   "figure": "Laetitia",
+   "planet_traditional": "Jupiter",
+   "element_traditional": "Air",
+   "epistemic": "SYMBOLIC/HISTORICAL",
+   "verification": "pending Greer/Agrippa PDF extraction (no md conversion in Drive)"
+  },
+  {
+   "figure": "Tristitia",
+   "planet_traditional": "Saturn",
+   "element_traditional": "Earth",
+   "epistemic": "SYMBOLIC/HISTORICAL",
+   "verification": "pending Greer/Agrippa PDF extraction (no md conversion in Drive)"
+  },
+  {
+   "figure": "Puella",
+   "planet_traditional": "Venus",
+   "element_traditional": "Water",
+   "epistemic": "SYMBOLIC/HISTORICAL",
+   "verification": "pending Greer/Agrippa PDF extraction (no md conversion in Drive)"
+  },
+  {
+   "figure": "Puer",
+   "planet_traditional": "Mars",
+   "element_traditional": "Air",
+   "epistemic": "SYMBOLIC/HISTORICAL",
+   "verification": "pending Greer/Agrippa PDF extraction (no md conversion in Drive)"
+  },
+  {
+   "figure": "Albus",
+   "planet_traditional": "Mercury",
+   "element_traditional": "Water",
+   "epistemic": "SYMBOLIC/HISTORICAL",
+   "verification": "pending Greer/Agrippa PDF extraction (no md conversion in Drive)"
+  },
+  {
+   "figure": "Rubeus",
+   "planet_traditional": "Mars",
+   "element_traditional": "Air",
+   "epistemic": "SYMBOLIC/HISTORICAL",
+   "verification": "pending Greer/Agrippa PDF extraction (no md conversion in Drive)"
+  },
+  {
+   "figure": "Caput Draconis",
+   "planet_traditional": "North Node",
+   "element_traditional": "Earth",
+   "epistemic": "SYMBOLIC/HISTORICAL",
+   "verification": "pending Greer/Agrippa PDF extraction (no md conversion in Drive)"
+  },
+  {
+   "figure": "Cauda Draconis",
+   "planet_traditional": "South Node",
+   "element_traditional": "Fire",
+   "epistemic": "SYMBOLIC/HISTORICAL",
+   "verification": "pending Greer/Agrippa PDF extraction (no md conversion in Drive)"
+  }
+ ],
+ "bagua_trigrams": {
+  "111": {
+   "name": "Qian (Heaven)",
+   "nature": "Creative, Strong",
+   "attribute": "Force",
+   "symbol": "☰"
+  },
+  "000": {
+   "name": "Kun (Earth)",
+   "nature": "Receptive, Yielding",
+   "attribute": "Devotion",
+   "symbol": "☷"
+  },
+  "100": {
+   "name": "Zhen (Thunder)",
+   "nature": "Arousing, Movement",
+   "attribute": "Initiative",
+   "symbol": "☳"
+  },
+  "010": {
+   "name": "Kan (Water)",
+   "nature": "Abysmal, Dangerous",
+   "attribute": "Depth",
+   "symbol": "☵"
+  },
+  "001": {
+   "name": "Gen (Mountain)",
+   "nature": "Keeping Still, Resting",
+   "attribute": "Stillness",
+   "symbol": "☶"
+  },
+  "110": {
+   "name": "Dui (Lake)",
+   "nature": "Joyous, Open",
+   "attribute": "Joy",
+   "symbol": "☱"
+  },
+  "101": {
+   "name": "Li (Fire)",
+   "nature": "Clinging, Radiance",
+   "attribute": "Clarity",
+   "symbol": "☲"
+  },
+  "011": {
+   "name": "Xun (Wind/Wood)",
+   "nature": "Gentle, Penetrating",
+   "attribute": "Penetration",
+   "symbol": "☴"
+  }
+ },
+ "hexagrams64": [
+  {
+   "n": 1,
+   "modern_title_mcelroy": "Taking Action",
+   "upper": "Qian",
+   "lower": "Qian",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 2,
+   "modern_title_mcelroy": "Being Receptive",
+   "upper": "Kun",
+   "lower": "Kun",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 3,
+   "modern_title_mcelroy": "Getting Started",
+   "upper": "Kan",
+   "lower": "Zhen",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 4,
+   "modern_title_mcelroy": "Acting Rashly",
+   "upper": "Gen",
+   "lower": "Kan",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 5,
+   "modern_title_mcelroy": "Planning Action",
+   "upper": "Kan",
+   "lower": "Qian",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 6,
+   "modern_title_mcelroy": "Resolving Conflict",
+   "upper": "Qian",
+   "lower": "Kan",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 7,
+   "modern_title_mcelroy": "Rallying Others",
+   "upper": "Kun",
+   "lower": "Kan",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 8,
+   "modern_title_mcelroy": "Coming Together",
+   "upper": "Kan",
+   "lower": "Kun",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 9,
+   "modern_title_mcelroy": "Taking Small Steps",
+   "upper": "Xun",
+   "lower": "Qian",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 10,
+   "modern_title_mcelroy": "Walking Softly",
+   "upper": "Qian",
+   "lower": "Dui",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 11,
+   "modern_title_mcelroy": "Working Together",
+   "upper": "Kun",
+   "lower": "Qian",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 12,
+   "modern_title_mcelroy": "Falling Apart",
+   "upper": "Qian",
+   "lower": "Kun",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 13,
+   "modern_title_mcelroy": "Getting Along",
+   "upper": "Qian",
+   "lower": "Li",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 14,
+   "modern_title_mcelroy": "Having What It Takes",
+   "upper": "Li",
+   "lower": "Qian",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 15,
+   "modern_title_mcelroy": "Being Modest",
+   "upper": "Kun",
+   "lower": "Gen",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 16,
+   "modern_title_mcelroy": "Building Enthusiasm",
+   "upper": "Zhen",
+   "lower": "Kun",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 17,
+   "modern_title_mcelroy": "Adapting to the Times",
+   "upper": "Dui",
+   "lower": "Zhen",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 18,
+   "modern_title_mcelroy": "Correcting Mistakes",
+   "upper": "Gen",
+   "lower": "Xun",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 19,
+   "modern_title_mcelroy": "Making Progress",
+   "upper": "Kun",
+   "lower": "Dui",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 20,
+   "modern_title_mcelroy": "Inspecting Progress",
+   "upper": "Xun",
+   "lower": "Kun",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 21,
+   "modern_title_mcelroy": "Enforcing the Rules",
+   "upper": "Li",
+   "lower": "Zhen",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 22,
+   "modern_title_mcelroy": "Seeing Beyond the Surface",
+   "upper": "Gen",
+   "lower": "Li",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 23,
+   "modern_title_mcelroy": "Tumbling Down",
+   "upper": "Gen",
+   "lower": "Kun",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 24,
+   "modern_title_mcelroy": "Turning the Corner",
+   "upper": "Kun",
+   "lower": "Zhen",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 25,
+   "modern_title_mcelroy": "Living with Purpose",
+   "upper": "Qian",
+   "lower": "Zhen",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 26,
+   "modern_title_mcelroy": "Controlling Yourself",
+   "upper": "Gen",
+   "lower": "Qian",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 27,
+   "modern_title_mcelroy": "Nurturing Yourself and Others",
+   "upper": "Gen",
+   "lower": "Zhen",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 28,
+   "modern_title_mcelroy": "Shifting the Burden",
+   "upper": "Dui",
+   "lower": "Xun",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 29,
+   "modern_title_mcelroy": "Responding to Challenges",
+   "upper": "Kan",
+   "lower": "Kan",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 30,
+   "modern_title_mcelroy": "Setting an Example",
+   "upper": "Li",
+   "lower": "Li",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 31,
+   "modern_title_mcelroy": "Taking Direction",
+   "upper": "Dui",
+   "lower": "Gen",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 32,
+   "modern_title_mcelroy": "Maintaining Progress",
+   "upper": "Zhen",
+   "lower": "Xun",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 33,
+   "modern_title_mcelroy": "Stepping Back",
+   "upper": "Qian",
+   "lower": "Gen",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 34,
+   "modern_title_mcelroy": "Restraining Impulsiveness",
+   "upper": "Zhen",
+   "lower": "Qian",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 35,
+   "modern_title_mcelroy": "Seizing the Moment",
+   "upper": "Li",
+   "lower": "Kun",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 36,
+   "modern_title_mcelroy": "Surviving Dark Times",
+   "upper": "Kun",
+   "lower": "Li",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 37,
+   "modern_title_mcelroy": "Establishing Order",
+   "upper": "Xun",
+   "lower": "Li",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 38,
+   "modern_title_mcelroy": "Resolving Tensions",
+   "upper": "Li",
+   "lower": "Dui",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 39,
+   "modern_title_mcelroy": "Encountering Obstacles",
+   "upper": "Kan",
+   "lower": "Gen",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 40,
+   "modern_title_mcelroy": "Maintaining Effort",
+   "upper": "Zhen",
+   "lower": "Kan",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 41,
+   "modern_title_mcelroy": "Accepting Limits",
+   "upper": "Gen",
+   "lower": "Dui",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 42,
+   "modern_title_mcelroy": "Transcending Limits",
+   "upper": "Xun",
+   "lower": "Zhen",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 43,
+   "modern_title_mcelroy": "Pursuing the Best Course",
+   "upper": "Dui",
+   "lower": "Qian",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 44,
+   "modern_title_mcelroy": "Resisting Weakness",
+   "upper": "Qian",
+   "lower": "Xun",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 45,
+   "modern_title_mcelroy": "Building Community",
+   "upper": "Dui",
+   "lower": "Kun",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 46,
+   "modern_title_mcelroy": "Pushing Upward",
+   "upper": "Kun",
+   "lower": "Xun",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 47,
+   "modern_title_mcelroy": "Dealing with Weariness",
+   "upper": "Dui",
+   "lower": "Kan",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 48,
+   "modern_title_mcelroy": "Tapping Potential",
+   "upper": "Kan",
+   "lower": "Xun",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 49,
+   "modern_title_mcelroy": "Transforming Yourself",
+   "upper": "Dui",
+   "lower": "Li",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 50,
+   "modern_title_mcelroy": "Embracing Your Calling",
+   "upper": "Li",
+   "lower": "Xun",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 51,
+   "modern_title_mcelroy": "Handling a Crisis",
+   "upper": "Zhen",
+   "lower": "Zhen",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 52,
+   "modern_title_mcelroy": "Being in the Moment",
+   "upper": "Gen",
+   "lower": "Gen",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 53,
+   "modern_title_mcelroy": "Taking Things Slowly",
+   "upper": "Xun",
+   "lower": "Gen",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 54,
+   "modern_title_mcelroy": "Managing Relationships",
+   "upper": "Zhen",
+   "lower": "Dui",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 55,
+   "modern_title_mcelroy": "Having It All",
+   "upper": "Zhen",
+   "lower": "Li",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 56,
+   "modern_title_mcelroy": "Crossing Unfamiliar Territory",
+   "upper": "Li",
+   "lower": "Gen",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 57,
+   "modern_title_mcelroy": "Exerting Subtle Influence",
+   "upper": "Xun",
+   "lower": "Xun",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 58,
+   "modern_title_mcelroy": "Interacting with Others",
+   "upper": "Dui",
+   "lower": "Dui",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 59,
+   "modern_title_mcelroy": "Achieving Unity",
+   "upper": "Xun",
+   "lower": "Kan",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 60,
+   "modern_title_mcelroy": "Setting Limits",
+   "upper": "Kan",
+   "lower": "Dui",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 61,
+   "modern_title_mcelroy": "Influencing Others",
+   "upper": "Xun",
+   "lower": "Dui",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 62,
+   "modern_title_mcelroy": "Dealing with Tradition",
+   "upper": "Zhen",
+   "lower": "Gen",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 63,
+   "modern_title_mcelroy": "Coasting Along",
+   "upper": "Kan",
+   "lower": "Li",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  },
+  {
+   "n": 64,
+   "modern_title_mcelroy": "Reaching the Goal",
+   "upper": "Li",
+   "lower": "Kan",
+   "source": "McElroy contents pp.ix-x (titles/order); trigram pairing standard King Wen [COMPUTATIONAL]"
+  }
+ ],
+ "elder_futhark_tony_engine": {
+  "Fehu": {
+   "name": "Fehu",
+   "phonetic": "F",
+   "aett": "Freya's Aett",
+   "element": "Fire & Earth",
+   "meaning": "Mobile Wealth, Cattle, Energy, Vitality",
+   "galdr_chant": "f e e e e e e e e h u u u u u u u u",
+   "stadhagaldr_posture": "Arms extended forward and upward at a 45-degree angle, palms facing down.",
+   "magical_domain": "Attracting liquid assets, mobilizing stagnant energy, projecting raw power."
+  },
+  "Uruz": {
+   "name": "Uruz",
+   "phonetic": "U",
+   "aett": "Freya's Aett",
+   "element": "Earth",
+   "meaning": "Aurochs, Wild Physical Strength, Endurance, Health",
+   "galdr_chant": "u u u u u u u u u r u u u u u u u u",
+   "stadhagaldr_posture": "Bent forward at the waist with spine parallel to ground, arms hanging toward earth.",
+   "magical_domain": "Somatic healing, physical endurance, grounding primal vitality, willpower."
+  },
+  "Thurisaz": {
+   "name": "Thurisaz",
+   "phonetic": "Th",
+   "aett": "Freya's Aett",
+   "element": "Fire",
+   "meaning": "Thorn, Giant, Defense, Active Force, Gateway",
+   "galdr_chant": "th u u u u u r i i i s a a a z z z",
+   "stadhagaldr_posture": "Standing straight, left hand resting on left hip with elbow pointed outward to form a triangle.",
+   "magical_domain": "Active defense, shattering barriers, directed force, breaking opposition."
+  },
+  "Ansuz": {
+   "name": "Ansuz",
+   "phonetic": "A",
+   "aett": "Freya's Aett",
+   "element": "Air",
+   "meaning": "Odin, Divine Voice, Inspiration, Sacred Speech",
+   "galdr_chant": "a a a a a n s u u u z z z z z z",
+   "stadhagaldr_posture": "Standing erect, left arm angled downward at 45 degrees, right arm angled downward at 45 degrees.",
+   "magical_domain": "Gnosis, eloquence, invocation of ancestral wisdom, magic speech."
+  },
+  "Raidho": {
+   "name": "Raidho",
+   "phonetic": "R",
+   "aett": "Freya's Aett",
+   "element": "Air",
+   "meaning": "Wagon, Journey, Rhythm, Cosmic Order, Law",
+   "galdr_chant": "r a a a i i i d h o o o o o o o",
+   "stadhagaldr_posture": "Standing upright, right hand on hip, left leg extended forward.",
+   "magical_domain": "Astral journeying, establishing rhythmic order, guiding movement and travel."
+  },
+  "Kenaz": {
+   "name": "Kenaz",
+   "phonetic": "K",
+   "aett": "Freya's Aett",
+   "element": "Fire",
+   "meaning": "Torch, Beacon, Technical Skill, Illumination",
+   "galdr_chant": "k e e e n a a a z z z z z z z z",
+   "stadhagaldr_posture": "Arms extended forward forming an open 'V' shape.",
+   "magical_domain": "Transformation, artistic creation, intellectual illumination, controlled fire."
+  },
+  "Gebo": {
+   "name": "Gebo",
+   "phonetic": "G",
+   "aett": "Freya's Aett",
+   "element": "Air",
+   "meaning": "Gift, Exchange, Covenant, Partnership",
+   "galdr_chant": "g e e e b o o o o o o o o o o o",
+   "stadhagaldr_posture": "Standing straight with arms and legs spread wide in an 'X' shape.",
+   "magical_domain": "Creating covenants, balancing energy exchanges, binding spiritual alliances."
+  },
+  "Wunjo": {
+   "name": "Wunjo",
+   "phonetic": "W",
+   "aett": "Freya's Aett",
+   "element": "Air",
+   "meaning": "Joy, Harmony, Fellowship, Fulfillment",
+   "galdr_chant": "w u u u n j o o o o o o o o o o",
+   "stadhagaldr_posture": "Standing erect, right thumb touching top of head with elbow angled out.",
+   "magical_domain": "Harmonizing group fields, manifesting joy, overcoming alienation."
+  },
+  "Hagalaz": {
+   "name": "Hagalaz",
+   "phonetic": "H",
+   "aett": "Heimdall's Aett",
+   "element": "Ice & Fire",
+   "meaning": "Hail, Cosmic Egg, Disruption, Transformation",
+   "galdr_chant": "h a a a g a a a l a a a z z z z",
+   "stadhagaldr_posture": "Arms crossed over chest, body forming a central axis.",
+   "magical_domain": "Dissolving stagnant patterns, catalytic transformation, protective crystallization."
+  },
+  "Nauthiz": {
+   "name": "Nauthiz",
+   "phonetic": "N",
+   "aett": "Heimdall's Aett",
+   "element": "Fire",
+   "meaning": "Need, Necessity, Constraint, Resistance",
+   "galdr_chant": "n a a a u u u t h i i i z z z z",
+   "stadhagaldr_posture": "One arm angled upward, the other angled downward diagonally across the torso.",
+   "magical_domain": "Overcoming hardship, generating friction-fire, mastering fate (Orlog)."
+  },
+  "Isa": {
+   "name": "Isa",
+   "phonetic": "I",
+   "aett": "Heimdall's Aett",
+   "element": "Ice",
+   "meaning": "Ice, Stillness, Concentration, Ego Pillar",
+   "galdr_chant": "i i i i i s a a a a a a a a a a",
+   "stadhagaldr_posture": "Standing rigid like a vertical pillar, feet together, arms pressed against sides.",
+   "magical_domain": "Absolute focus, freezing unwanted actions, ego crystallization, binding."
+  },
+  "Jera": {
+   "name": "Jera",
+   "phonetic": "J",
+   "aett": "Heimdall's Aett",
+   "element": "Earth",
+   "meaning": "Year, Harvest, Cycle, Natural Reward",
+   "galdr_chant": "j e e e r a a a a a a a a a a a",
+   "stadhagaldr_posture": "Right arm bent at elbow pointing down, left arm bent at elbow pointing up.",
+   "magical_domain": "Harvesting long-term effort, aligning with seasonal cycles, patience."
+  },
+  "Eihwaz": {
+   "name": "Eihwaz",
+   "phonetic": "EI",
+   "aett": "Heimdall's Aett",
+   "element": "All Elements",
+   "meaning": "Yew Tree, World Axis, Death & Rebirth, Defense",
+   "galdr_chant": "e e e i i i h w a a a z z z z z",
+   "stadhagaldr_posture": "Both arms extended diagonally downward, spine erect as world pillar.",
+   "magical_domain": "Kundalini ascension, shamanic axis travel, invulnerability, overcoming fear of death."
+  },
+  "Perthro": {
+   "name": "Perthro",
+   "phonetic": "P",
+   "aett": "Heimdall's Aett",
+   "element": "Water",
+   "meaning": "Dice Cup, Matrix of Wyrd, Hidden Mysteries",
+   "galdr_chant": "p e e e r t h r o o o o o o o o",
+   "stadhagaldr_posture": "Seated or crouching with knees pulled toward chest and arms curved.",
+   "magical_domain": "Unveiling fate, divinatory insight, accessing the Akashic matrix."
+  },
+  "Algiz": {
+   "name": "Algiz",
+   "phonetic": "Z",
+   "aett": "Heimdall's Aett",
+   "element": "Air",
+   "meaning": "Elk, Divine Protection, Sanctuary, Higher Self",
+   "galdr_chant": "a a a l g i i i z z z z z z z z",
+   "stadhagaldr_posture": "Standing with both arms extended upward and outward like antlers.",
+   "magical_domain": "Universal warding, connection to guardian spirits, spiritual shield."
+  },
+  "Sowilo": {
+   "name": "Sowilo",
+   "phonetic": "S",
+   "aett": "Heimdall's Aett",
+   "element": "Fire",
+   "meaning": "Sun, Solar Wheel, Victory, Health, Higher Will",
+   "galdr_chant": "s o o o w i i i l o o o o o o o",
+   "stadhagaldr_posture": "Body angled in a lightning bolt zig-zag shape.",
+   "magical_domain": "Solar victory, banishing darkness, vitalizing energy body, spiritual success."
+  },
+  "Tiwaz": {
+   "name": "Tiwaz",
+   "phonetic": "T",
+   "aett": "Tyr's Aett",
+   "element": "Air & Fire",
+   "meaning": "Tyr, Spear, Justice, Sacrifice, Sovereign Law",
+   "galdr_chant": "t i i i w a a a z z z z z z z z",
+   "stadhagaldr_posture": "Standing straight with arms pointed downward and outward forming an arrow point.",
+   "magical_domain": "Legal victory, self-sacrifice for high cause, unwavering justice, willpower."
+  },
+  "Berkano": {
+   "name": "Berkano",
+   "phonetic": "B",
+   "aett": "Tyr's Aett",
+   "element": "Earth",
+   "meaning": "Birch Goddess, Rebirth, Renewal, Sanctuary",
+   "galdr_chant": "b e e e r k a a a n o o o o o o",
+   "stadhagaldr_posture": "Left hand on left hip, left knee bent inward toward center.",
+   "magical_domain": "Nurturing new beginnings, healing, protection of secrets, fertility."
+  },
+  "Ehwaz": {
+   "name": "Ehwaz",
+   "phonetic": "E",
+   "aett": "Tyr's Aett",
+   "element": "Earth",
+   "meaning": "Horse, Partnership, Fetch (Fylgja), Speed",
+   "galdr_chant": "e e e h w a a a z z z z z z z z",
+   "stadhagaldr_posture": "Both arms raised and bent inward at elbows, facing each other.",
+   "magical_domain": "Shamanic journeying with spirit vehicles, speed, mutual trust."
+  },
+  "Mannaz": {
+   "name": "Mannaz",
+   "phonetic": "M",
+   "aett": "Tyr's Aett",
+   "element": "Air",
+   "meaning": "Mankind, Humanity, Integrated Mind, Self",
+   "galdr_chant": "m a a a n n a a a z z z z z z z",
+   "stadhagaldr_posture": "Standing erect with arms crossed at wrists above head.",
+   "magical_domain": "Intellectual integration, social cohesion, self-realization."
+  },
+  "Laguz": {
+   "name": "Laguz",
+   "phonetic": "L",
+   "aett": "Tyr's Aett",
+   "element": "Water",
+   "meaning": "Lake, Water, Intuition, Unconscious Flow",
+   "galdr_chant": "l a a a g u u u z z z z z z z z",
+   "stadhagaldr_posture": "Standing erect with arms pointing straight down in front like falling water.",
+   "magical_domain": "Astral fluidity, dream mastery, emotional cleansing, intuition."
+  },
+  "Ingwaz": {
+   "name": "Ingwaz",
+   "phonetic": "NG",
+   "aett": "Tyr's Aett",
+   "element": "Earth & Water",
+   "meaning": "Ing/Freyr, Seed, Internal Energy Vessel",
+   "galdr_chant": "i i i n g w a a a z z z z z z z",
+   "stadhagaldr_posture": "Hands placed on hips with fingertips touching over solar plexus forming a diamond.",
+   "magical_domain": "Storing creative energy, inner gestation, sudden explosive realization."
+  },
+  "Dagaz": {
+   "name": "Dagaz",
+   "phonetic": "D",
+   "aett": "Tyr's Aett",
+   "element": "Fire & Air",
+   "meaning": "Day, Dawn, Paradox Resolution, Hyper-Awareness",
+   "galdr_chant": "d a a a g a a a z z z z z z z z",
+   "stadhagaldr_posture": "Arms crossed over chest forming an 'X' over heart center.",
+   "magical_domain": "Achieving breakthrough, polar union, invisibility in plain sight."
+  },
+  "Othala": {
+   "name": "Othala",
+   "phonetic": "O",
+   "aett": "Tyr's Aett",
+   "element": "Earth",
+   "meaning": "Ancestral Land, Heritage, Enclosed Estate",
+   "galdr_chant": "o o o t h a a a l a a a a a a a",
+   "stadhagaldr_posture": "Hands placed over head with thumbs and index fingers touching to form a diamond apex.",
+   "magical_domain": "Anchoring ancestral inheritance, physical estate protection, family lineage."
+  }
+ },
+ "armanen_tony_engine": {
+  "Fa": {
+   "name": "Fa",
+   "phonetic": "F",
+   "meaning": "Fire, Primitive Fire, Wealth",
+   "galdr": "fa fa fa fa"
+  },
+  "Ur": {
+   "name": "Ur",
+   "phonetic": "U",
+   "meaning": "Primal Eternity, Origin, Cause",
+   "galdr": "ur ur ur ur"
+  },
+  "Thurs": {
+   "name": "Thurs",
+   "phonetic": "Th",
+   "meaning": "Thorn, Death, Resistance",
+   "galdr": "thurs thurs thurs"
+  },
+  "Os": {
+   "name": "Os",
+   "phonetic": "O",
+   "meaning": "Asa, Mouth, Divine Wisdom",
+   "galdr": "os os os os"
+  },
+  "Rit": {
+   "name": "Rit",
+   "phonetic": "R",
+   "meaning": "Right, Cosmic Law, Order",
+   "galdr": "rit rit rit rit"
+  },
+  "Ka": {
+   "name": "Ka",
+   "phonetic": "K",
+   "meaning": "Ability, Female Principle, Torch",
+   "galdr": "ka ka ka ka"
+  },
+  "Hagal": {
+   "name": "Hagal",
+   "phonetic": "H",
+   "meaning": "All-Enclosure, World Axis",
+   "galdr": "hagal hagal hagal"
+  },
+  "Nauth": {
+   "name": "Nauth",
+   "phonetic": "N",
+   "meaning": "Need, Fate, Deliverance",
+   "galdr": "nauth nauth nauth"
+  },
+  "Is": {
+   "name": "Is",
+   "phonetic": "I",
+   "meaning": "Ice, Ego, Personal Will",
+   "galdr": "is is is is"
+  },
+  "Ar": {
+   "name": "Ar",
+   "phonetic": "A",
+   "meaning": "Sun-Fire, Noble Light",
+   "galdr": "ar ar ar ar"
+  },
+  "Sig": {
+   "name": "Sig",
+   "phonetic": "S",
+   "meaning": "Sun, Victory, Salvation",
+   "galdr": "sig sig sig sig"
+  },
+  "Tyr": {
+   "name": "Tyr",
+   "phonetic": "T",
+   "meaning": "Rebirth, Spear of Creation",
+   "galdr": "tyr tyr tyr tyr"
+  },
+  "Bar": {
+   "name": "Bar",
+   "phonetic": "B",
+   "meaning": "Birth, Song, Life-Breath",
+   "galdr": "bar bar bar bar"
+  },
+  "Laf": {
+   "name": "Laf",
+   "phonetic": "L",
+   "meaning": "Life, Water, Initiation",
+   "galdr": "laf laf laf laf"
+  },
+  "Man": {
+   "name": "Man",
+   "phonetic": "M",
+   "meaning": "Spirit, Mankind, Higher Self",
+   "galdr": "man man man man"
+  },
+  "Yr": {
+   "name": "Yr",
+   "phonetic": "Y",
+   "meaning": "Err, Root, Underworld",
+   "galdr": "yr yr yr yr"
+  },
+  "Eh": {
+   "name": "Eh",
+   "phonetic": "E",
+   "meaning": "Marriage, Union, Law of Two",
+   "galdr": "eh eh eh eh"
+  },
+  "Gibor": {
+   "name": "Gibor",
+   "phonetic": "G",
+   "meaning": "God-Giver, Cosmic Union",
+   "galdr": "gibor gibor gibor"
+  }
+ },
+ "crystals_sample": [
+  {
+   "name": "Amethyst",
+   "color": "purple",
+   "geology_empirical": "quartz SiO2, iron trace [EMPIRICAL, Lembo intro]",
+   "lore_symbolic": "Jupiter/Neptune lore varies",
+   "sources": "Hall Crystal Bible md (524k chars, APPEARANCE/RARITY/SOURCE/ATTRIBUTES fields); Lembo Essential Guide md (612k, element/planet fields)"
+  },
+  {
+   "name": "Clear Quartz",
+   "color": "clear/white",
+   "geology_empirical": "quartz SiO2 [EMPIRICAL]",
+   "lore_symbolic": "all-purpose lore",
+   "sources": "Hall Crystal Bible md (524k chars, APPEARANCE/RARITY/SOURCE/ATTRIBUTES fields); Lembo Essential Guide md (612k, element/planet fields)"
+  },
+  {
+   "name": "Citrine",
+   "color": "yellow",
+   "geology_empirical": "quartz SiO2, iron [EMPIRICAL]",
+   "lore_symbolic": "Sun lore",
+   "sources": "Hall Crystal Bible md (524k chars, APPEARANCE/RARITY/SOURCE/ATTRIBUTES fields); Lembo Essential Guide md (612k, element/planet fields)"
+  },
+  {
+   "name": "Rose Quartz",
+   "color": "pink",
+   "geology_empirical": "quartz SiO2 [EMPIRICAL]",
+   "lore_symbolic": "Venus lore",
+   "sources": "Hall Crystal Bible md (524k chars, APPEARANCE/RARITY/SOURCE/ATTRIBUTES fields); Lembo Essential Guide md (612k, element/planet fields)"
+  },
+  {
+   "name": "Smoky Quartz",
+   "color": "brown/grey",
+   "geology_empirical": "quartz SiO2, irradiated [EMPIRICAL]",
+   "lore_symbolic": "Saturn/grounding lore",
+   "sources": "Hall Crystal Bible md (524k chars, APPEARANCE/RARITY/SOURCE/ATTRIBUTES fields); Lembo Essential Guide md (612k, element/planet fields)"
+  },
+  {
+   "name": "Obsidian",
+   "color": "black",
+   "geology_empirical": "volcanic glass, amorphous [EMPIRICAL, Lembo]",
+   "lore_symbolic": "protection lore",
+   "sources": "Hall Crystal Bible md (524k chars, APPEARANCE/RARITY/SOURCE/ATTRIBUTES fields); Lembo Essential Guide md (612k, element/planet fields)"
+  },
+  {
+   "name": "Hematite",
+   "color": "metallic grey/red streak",
+   "geology_empirical": "iron oxide Fe2O3 [EMPIRICAL]",
+   "lore_symbolic": "Mars/grounding lore",
+   "sources": "Hall Crystal Bible md (524k chars, APPEARANCE/RARITY/SOURCE/ATTRIBUTES fields); Lembo Essential Guide md (612k, element/planet fields)"
+  },
+  {
+   "name": "Turquoise",
+   "color": "blue-green",
+   "geology_empirical": "hydrated copper aluminium phosphate [EMPIRICAL]",
+   "lore_symbolic": "Venus/protection lore",
+   "sources": "Hall Crystal Bible md (524k chars, APPEARANCE/RARITY/SOURCE/ATTRIBUTES fields); Lembo Essential Guide md (612k, element/planet fields)"
+  },
+  {
+   "name": "Lapis Lazuli",
+   "color": "deep blue",
+   "geology_empirical": "lazurite rock [EMPIRICAL]",
+   "lore_symbolic": "Jupiter/wisdom lore",
+   "sources": "Hall Crystal Bible md (524k chars, APPEARANCE/RARITY/SOURCE/ATTRIBUTES fields); Lembo Essential Guide md (612k, element/planet fields)"
+  },
+  {
+   "name": "Carnelian",
+   "color": "orange-red",
+   "geology_empirical": "chalcedony quartz [EMPIRICAL]",
+   "lore_symbolic": "Mars/Sun vitality lore",
+   "sources": "Hall Crystal Bible md (524k chars, APPEARANCE/RARITY/SOURCE/ATTRIBUTES fields); Lembo Essential Guide md (612k, element/planet fields)"
+  },
+  {
+   "name": "Moonstone",
+   "color": "white adularescent",
+   "geology_empirical": "feldspar [EMPIRICAL]",
+   "lore_symbolic": "Moon lore",
+   "sources": "Hall Crystal Bible md (524k chars, APPEARANCE/RARITY/SOURCE/ATTRIBUTES fields); Lembo Essential Guide md (612k, element/planet fields)"
+  },
+  {
+   "name": "Malachite",
+   "color": "banded green",
+   "geology_empirical": "copper carbonate — TOXIC dust, never ingest/elixir [EMPIRICAL safety]",
+   "lore_symbolic": "Venus lore",
+   "sources": "Hall Crystal Bible md (524k chars, APPEARANCE/RARITY/SOURCE/ATTRIBUTES fields); Lembo Essential Guide md (612k, element/planet fields)"
+  },
+  {
+   "name": "Selenite",
+   "color": "white translucent",
+   "geology_empirical": "gypsum, water-soluble [EMPIRICAL]",
+   "lore_symbolic": "Moon lore",
+   "sources": "Hall Crystal Bible md (524k chars, APPEARANCE/RARITY/SOURCE/ATTRIBUTES fields); Lembo Essential Guide md (612k, element/planet fields)"
+  },
+  {
+   "name": "Labradorite",
+   "color": "grey iridescent",
+   "geology_empirical": "feldspar [EMPIRICAL]",
+   "lore_symbolic": "transformation lore",
+   "sources": "Hall Crystal Bible md (524k chars, APPEARANCE/RARITY/SOURCE/ATTRIBUTES fields); Lembo Essential Guide md (612k, element/planet fields)"
+  }
+ ]
+}

@@ -1,0 +1,2088 @@
+{
+ "wave": "Q",
+ "date": "2026-12-19",
+ "rules": "structured facts only; headwords/short labels; no copyrighted prose; rival schemes preserved",
+ "man_myth_magic": {
+  "inventory": {
+   "index_files": 40,
+   "unique_volumes_by_filename": 20,
+   "filename_volumes_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "duplication": "each volume present twice: '..._vol (N).md' and '..._vol (N).md.md' (unnumbered file = vol 1 by contents header)",
+   "sampled_filename_volumes": [
+    1,
+    2,
+    5,
+    10,
+    15,
+    20
+   ],
+   "unsampled_filename_volumes": [
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19
+   ],
+   "anomaly": "file named vol (15) has contents header 'CONTENTS Volume 16' and entries Rastafarians p.2167 - Science Fiction and Fantasy p.2297; filename numbering therefore cannot be trusted for at least this file - verify each unsampled file's contents header before census (possible duplicate/missing true vol 15)",
+   "edition_note": "1995 Marshall Cavendish edition per front matter of sampled vols; continuous encyclopedia pagination across volumes",
+   "coverage_estimate": "sampled contents entry counts 54-78 per volume; 19 entry volumes x ~65 = ~1,200-1,400 headword entries estimated for full set (vol 20 = index). Estimate only - unsampled vols not yet censused."
+  },
+  "sampled_volumes": [
+   {
+    "filename_volume": 1,
+    "contents_header_volume": 1,
+    "drive_file_id": "1upoPe36tYvGbQhGECFU_mcTvpOi8KT06",
+    "entry_count_contents": 56,
+    "column1_paired": 29,
+    "column2_unpaired": 27,
+    "detached_page_numbers_ocr": [
+     97,
+     98,
+     100,
+     103,
+     108,
+     109,
+     110,
+     110,
+     110,
+     111,
+     114,
+     115,
+     116,
+     116,
+     116,
+     118,
+     119,
+     119,
+     120,
+     126,
+     126,
+     129,
+     131,
+     131,
+     131,
+     132,
+     135,
+     138
+    ],
+    "alphabetical_range": [
+     "Abbots Bromley",
+     "Astrology"
+    ],
+    "encyclopedia_page_range_paired": [
+     46,
+     97
+    ],
+    "entries": [
+     {
+      "headword": "Abbots Bromley",
+      "encyclopedia_page": 46,
+      "contents_column": 1
+     },
+     {
+      "headword": "Aberdeen Witches",
+      "encyclopedia_page": 46,
+      "contents_column": 1
+     },
+     {
+      "headword": "Abominable Snowman",
+      "encyclopedia_page": 48,
+      "contents_column": 1
+     },
+     {
+      "headword": "Abracadabra",
+      "encyclopedia_page": 48,
+      "contents_column": 1
+     },
+     {
+      "headword": "Achilles",
+      "encyclopedia_page": 49,
+      "contents_column": 1
+     },
+     {
+      "headword": "Acorn",
+      "encyclopedia_page": 50,
+      "contents_column": 1
+     },
+     {
+      "headword": "Acupuncture",
+      "encyclopedia_page": 51,
+      "contents_column": 1
+     },
+     {
+      "headword": "Adonis",
+      "encyclopedia_page": 53,
+      "contents_column": 1
+     },
+     {
+      "headword": "Africa",
+      "encyclopedia_page": 54,
+      "contents_column": 1
+     },
+     {
+      "headword": "Afro-American Lore",
+      "encyclopedia_page": 62,
+      "contents_column": 1
+     },
+     {
+      "headword": "Agrippa",
+      "encyclopedia_page": 64,
+      "contents_column": 1
+     },
+     {
+      "headword": "Ahriman",
+      "encyclopedia_page": 66,
+      "contents_column": 1
+     },
+     {
+      "headword": "Ahura Mazda",
+      "encyclopedia_page": 68,
+      "contents_column": 1
+     },
+     {
+      "headword": "Air",
+      "encyclopedia_page": 68,
+      "contents_column": 1
+     },
+     {
+      "headword": "Aix-en-Provence Nuns",
+      "encyclopedia_page": 69,
+      "contents_column": 1
+     },
+     {
+      "headword": "Alchemy",
+      "encyclopedia_page": 71,
+      "contents_column": 1
+     },
+     {
+      "headword": "Alexander the Great",
+      "encyclopedia_page": 78,
+      "contents_column": 1
+     },
+     {
+      "headword": "Algonquin Indians",
+      "encyclopedia_page": 82,
+      "contents_column": 1
+     },
+     {
+      "headword": "Alien Visitors",
+      "encyclopedia_page": 85,
+      "contents_column": 1
+     },
+     {
+      "headword": "All Hallows' Eve",
+      "encyclopedia_page": 87,
+      "contents_column": 1
+     },
+     {
+      "headword": "Alligator",
+      "encyclopedia_page": 89,
+      "contents_column": 1
+     },
+     {
+      "headword": "Aloes",
+      "encyclopedia_page": 89,
+      "contents_column": 1
+     },
+     {
+      "headword": "Alphabet",
+      "encyclopedia_page": 90,
+      "contents_column": 1
+     },
+     {
+      "headword": "Altar",
+      "encyclopedia_page": 92,
+      "contents_column": 1
+     },
+     {
+      "headword": "Amazons",
+      "encyclopedia_page": 94,
+      "contents_column": 1
+     },
+     {
+      "headword": "Amida",
+      "encyclopedia_page": 95,
+      "contents_column": 1
+     },
+     {
+      "headword": "Amulet",
+      "encyclopedia_page": 97,
+      "contents_column": 1
+     },
+     {
+      "headword": "Anabaptists",
+      "encyclopedia_page": 97,
+      "contents_column": 1
+     },
+     {
+      "headword": "Astrology",
+      "encyclopedia_page": 97,
+      "contents_column": 1
+     },
+     {
+      "headword": "Anandamayi Ma",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Ananse",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Angels",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Animals",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Animism",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "St Anthony",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Antichrist",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Antisemitism",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Anubis",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Aphrodite",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Apollo",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Apollonius",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Apotheosis",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Apparition",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Apple",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Aquarius",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Aries",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Aromatherapy",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Arthur",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Ash",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Ashanti",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Ashes",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Asmodeus",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Ass",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Assyria",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Astarte",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     },
+     {
+      "headword": "Astral Body",
+      "encyclopedia_page": null,
+      "contents_column": 2,
+      "page_note": "page numbers detached in OCR as a trailing numeric block; not reliably assignable"
+     }
+    ],
+    "epistemic_tag": "HISTORICAL",
+    "provenance": "contents page (scan Page 9), OCR markdown",
+    "note": "Astrology is last paired headword (p.97); detached OCR page block runs to 138, consistent with a long Astrology entry closing the volume before vol.2 Atavism p.151"
+   },
+   {
+    "filename_volume": 2,
+    "contents_header_volume": 2,
+    "drive_file_id": "1nLOocjFKKWCSFfdBjfTK05g7OxhqLPwd",
+    "entry_count_contents": 78,
+    "alphabetical_range": [
+     "Atavism",
+     "Giordano Bruno"
+    ],
+    "encyclopedia_page_range": [
+     151,
+     288
+    ],
+    "entries": [
+     {
+      "headword": "Atavism",
+      "encyclopedia_page": 151,
+      "contents_column": 1
+     },
+     {
+      "headword": "Ate",
+      "encyclopedia_page": 152,
+      "contents_column": 1
+     },
+     {
+      "headword": "Aten",
+      "encyclopedia_page": 152,
+      "contents_column": 1
+     },
+     {
+      "headword": "Athene",
+      "encyclopedia_page": 153,
+      "contents_column": 1
+     },
+     {
+      "headword": "Atlantis",
+      "encyclopedia_page": 156,
+      "contents_column": 1
+     },
+     {
+      "headword": "Atlas",
+      "encyclopedia_page": 160,
+      "contents_column": 1
+     },
+     {
+      "headword": "Atman",
+      "encyclopedia_page": 160,
+      "contents_column": 1
+     },
+     {
+      "headword": "Atonement",
+      "encyclopedia_page": 160,
+      "contents_column": 1
+     },
+     {
+      "headword": "Attila",
+      "encyclopedia_page": 161,
+      "contents_column": 1
+     },
+     {
+      "headword": "Attis",
+      "encyclopedia_page": 161,
+      "contents_column": 1
+     },
+     {
+      "headword": "Attribute",
+      "encyclopedia_page": 161,
+      "contents_column": 1
+     },
+     {
+      "headword": "Augury",
+      "encyclopedia_page": 162,
+      "contents_column": 1
+     },
+     {
+      "headword": "Aura",
+      "encyclopedia_page": 163,
+      "contents_column": 1
+     },
+     {
+      "headword": "Australia",
+      "encyclopedia_page": 164,
+      "contents_column": 1
+     },
+     {
+      "headword": "Automatic Art",
+      "encyclopedia_page": 171,
+      "contents_column": 1
+     },
+     {
+      "headword": "Auxonne Nuns",
+      "encyclopedia_page": 175,
+      "contents_column": 1
+     },
+     {
+      "headword": "Avalon",
+      "encyclopedia_page": 176,
+      "contents_column": 1
+     },
+     {
+      "headword": "Axe",
+      "encyclopedia_page": 176,
+      "contents_column": 1
+     },
+     {
+      "headword": "Ayurveda",
+      "encyclopedia_page": 177,
+      "contents_column": 1
+     },
+     {
+      "headword": "Azande",
+      "encyclopedia_page": 178,
+      "contents_column": 1
+     },
+     {
+      "headword": "Aztecs",
+      "encyclopedia_page": 180,
+      "contents_column": 1
+     },
+     {
+      "headword": "Baal",
+      "encyclopedia_page": 188,
+      "contents_column": 1
+     },
+     {
+      "headword": "Babylonia",
+      "encyclopedia_page": 189,
+      "contents_column": 1
+     },
+     {
+      "headword": "Bacchus",
+      "encyclopedia_page": 189,
+      "contents_column": 1
+     },
+     {
+      "headword": "Bahais",
+      "encyclopedia_page": 190,
+      "contents_column": 1
+     },
+     {
+      "headword": "Balder",
+      "encyclopedia_page": 192,
+      "contents_column": 1
+     },
+     {
+      "headword": "Bamberg Witches",
+      "encyclopedia_page": 193,
+      "contents_column": 1
+     },
+     {
+      "headword": "Baphomet",
+      "encyclopedia_page": 195,
+      "contents_column": 1
+     },
+     {
+      "headword": "Baptism",
+      "encyclopedia_page": 195,
+      "contents_column": 1
+     },
+     {
+      "headword": "Bards",
+      "encyclopedia_page": 199,
+      "contents_column": 1
+     },
+     {
+      "headword": "Barnacle Goose",
+      "encyclopedia_page": 199,
+      "contents_column": 1
+     },
+     {
+      "headword": "Barrett",
+      "encyclopedia_page": 199,
+      "contents_column": 1
+     },
+     {
+      "headword": "Basque Witchcraft",
+      "encyclopedia_page": 201,
+      "contents_column": 1
+     },
+     {
+      "headword": "Bat",
+      "encyclopedia_page": 204,
+      "contents_column": 1
+     },
+     {
+      "headword": "Battle of Bewitchment",
+      "encyclopedia_page": 206,
+      "contents_column": 1
+     },
+     {
+      "headword": "Bear",
+      "encyclopedia_page": 208,
+      "contents_column": 1
+     },
+     {
+      "headword": "Beelzebub",
+      "encyclopedia_page": 211,
+      "contents_column": 1
+     },
+     {
+      "headword": "Belial",
+      "encyclopedia_page": 211,
+      "contents_column": 1
+     },
+     {
+      "headword": "Bells",
+      "encyclopedia_page": 212,
+      "contents_column": 1
+     },
+     {
+      "headword": "Beowulf",
+      "encyclopedia_page": 214,
+      "contents_column": 2
+     },
+     {
+      "headword": "Berbers",
+      "encyclopedia_page": 215,
+      "contents_column": 2
+     },
+     {
+      "headword": "Bermuda Triangle",
+      "encyclopedia_page": 217,
+      "contents_column": 2
+     },
+     {
+      "headword": "Annie Besant",
+      "encyclopedia_page": 218,
+      "contents_column": 2
+     },
+     {
+      "headword": "Bhagavad Gita",
+      "encyclopedia_page": 220,
+      "contents_column": 2
+     },
+     {
+      "headword": "Bigfoot",
+      "encyclopedia_page": 225,
+      "contents_column": 2
+     },
+     {
+      "headword": "Bilocation",
+      "encyclopedia_page": 226,
+      "contents_column": 2
+     },
+     {
+      "headword": "Birds",
+      "encyclopedia_page": 227,
+      "contents_column": 2
+     },
+     {
+      "headword": "Black Madonnas",
+      "encyclopedia_page": 232,
+      "contents_column": 2
+     },
+     {
+      "headword": "Black Magic",
+      "encyclopedia_page": 233,
+      "contents_column": 2
+     },
+     {
+      "headword": "Black Mass",
+      "encyclopedia_page": 235,
+      "contents_column": 2
+     },
+     {
+      "headword": "Black Muslims",
+      "encyclopedia_page": 236,
+      "contents_column": 2
+     },
+     {
+      "headword": "William Blake",
+      "encyclopedia_page": 239,
+      "contents_column": 2
+     },
+     {
+      "headword": "Madame Blavatsky",
+      "encyclopedia_page": 244,
+      "contents_column": 2
+     },
+     {
+      "headword": "Blood",
+      "encyclopedia_page": 248,
+      "contents_column": 2
+     },
+     {
+      "headword": "Blue",
+      "encyclopedia_page": 249,
+      "contents_column": 2
+     },
+     {
+      "headword": "Bluebeard",
+      "encyclopedia_page": 249,
+      "contents_column": 2
+     },
+     {
+      "headword": "Boar",
+      "encyclopedia_page": 250,
+      "contents_column": 2
+     },
+     {
+      "headword": "Body",
+      "encyclopedia_page": 251,
+      "contents_column": 2
+     },
+     {
+      "headword": "Bodhisattva",
+      "encyclopedia_page": 253,
+      "contents_column": 2
+     },
+     {
+      "headword": "Jacob Boehme",
+      "encyclopedia_page": 253,
+      "contents_column": 2
+     },
+     {
+      "headword": "Bogomils",
+      "encyclopedia_page": 255,
+      "contents_column": 2
+     },
+     {
+      "headword": "Bones",
+      "encyclopedia_page": 256,
+      "contents_column": 2
+     },
+     {
+      "headword": "Book of the Dead",
+      "encyclopedia_page": 257,
+      "contents_column": 2
+     },
+     {
+      "headword": "Book of the Dead, Tibetan",
+      "encyclopedia_page": 262,
+      "contents_column": 2
+     },
+     {
+      "headword": "Borneo",
+      "encyclopedia_page": 263,
+      "contents_column": 2
+     },
+     {
+      "headword": "Hieronymus Bosch",
+      "encyclopedia_page": 266,
+      "contents_column": 2
+     },
+     {
+      "headword": "Brahman",
+      "encyclopedia_page": 270,
+      "contents_column": 2
+     },
+     {
+      "headword": "Bran",
+      "encyclopedia_page": 270,
+      "contents_column": 2
+     },
+     {
+      "headword": "Brazil",
+      "encyclopedia_page": 272,
+      "contents_column": 2
+     },
+     {
+      "headword": "Bread",
+      "encyclopedia_page": 276,
+      "contents_column": 2
+     },
+     {
+      "headword": "Breath",
+      "encyclopedia_page": 277,
+      "contents_column": 2
+     },
+     {
+      "headword": "St Brendan",
+      "encyclopedia_page": 281,
+      "contents_column": 2
+     },
+     {
+      "headword": "Brer Rabbit",
+      "encyclopedia_page": 283,
+      "contents_column": 2
+     },
+     {
+      "headword": "St Brigit",
+      "encyclopedia_page": 283,
+      "contents_column": 2
+     },
+     {
+      "headword": "Brittany",
+      "encyclopedia_page": 284,
+      "contents_column": 2
+     },
+     {
+      "headword": "Brocken",
+      "encyclopedia_page": 286,
+      "contents_column": 2
+     },
+     {
+      "headword": "Broomstick",
+      "encyclopedia_page": 286,
+      "contents_column": 2
+     },
+     {
+      "headword": "Giordano Bruno",
+      "encyclopedia_page": 288,
+      "contents_column": 2
+     }
+    ],
+    "epistemic_tag": "HISTORICAL",
+    "provenance": "contents page (scan Page 9), two OCR-interleaved columns de-interleaved, sorted by encyclopedia page"
+   },
+   {
+    "filename_volume": 5,
+    "contents_header_volume": 5,
+    "drive_file_id": "113XqtqOClY44ypo81Mnk_lFpx7ZCR5aw",
+    "entry_count_contents": 50,
+    "alphabetical_range": [
+     "Dionysus",
+     "Egg"
+    ],
+    "encyclopedia_page_range": [
+     583,
+     717
+    ],
+    "entries": [
+     {
+      "headword": "Dionysus",
+      "encyclopedia_page": 583,
+      "contents_column": 1
+     },
+     {
+      "headword": "Dioscuri",
+      "encyclopedia_page": 587,
+      "contents_column": 1
+     },
+     {
+      "headword": "Directions",
+      "encyclopedia_page": 588,
+      "contents_column": 1
+     },
+     {
+      "headword": "Disease",
+      "encyclopedia_page": 589,
+      "contents_column": 1
+     },
+     {
+      "headword": "Diver",
+      "encyclopedia_page": 596,
+      "contents_column": 1
+     },
+     {
+      "headword": "Divination",
+      "encyclopedia_page": 597,
+      "contents_column": 1
+     },
+     {
+      "headword": "Divine Principles",
+      "encyclopedia_page": 604,
+      "contents_column": 1
+     },
+     {
+      "headword": "Divine Right",
+      "encyclopedia_page": 606,
+      "contents_column": 1
+     },
+     {
+      "headword": "Dodona",
+      "encyclopedia_page": 606,
+      "contents_column": 1
+     },
+     {
+      "headword": "Dog",
+      "encyclopedia_page": 607,
+      "contents_column": 1
+     },
+     {
+      "headword": "Dogon",
+      "encyclopedia_page": 612,
+      "contents_column": 1
+     },
+     {
+      "headword": "Dolphin",
+      "encyclopedia_page": 614,
+      "contents_column": 1
+     },
+     {
+      "headword": "Double",
+      "encyclopedia_page": 615,
+      "contents_column": 1
+     },
+     {
+      "headword": "Doukhobors",
+      "encyclopedia_page": 620,
+      "contents_column": 1
+     },
+     {
+      "headword": "Dove",
+      "encyclopedia_page": 620,
+      "contents_column": 1
+     },
+     {
+      "headword": "[Dowsing",
+      "encyclopedia_page": 623,
+      "contents_column": 1
+     },
+     {
+      "headword": "1 Arthur Conan Doyle",
+      "encyclopedia_page": 626,
+      "contents_column": 1
+     },
+     {
+      "headword": "Dracula",
+      "encyclopedia_page": 628,
+      "contents_column": 1
+     },
+     {
+      "headword": "Dragon",
+      "encyclopedia_page": 629,
+      "contents_column": 1
+     },
+     {
+      "headword": "Drama",
+      "encyclopedia_page": 636,
+      "contents_column": 1
+     },
+     {
+      "headword": "Draupnir",
+      "encyclopedia_page": 639,
+      "contents_column": 1
+     },
+     {
+      "headword": "pravidians",
+      "encyclopedia_page": 639,
+      "contents_column": 1
+     },
+     {
+      "headword": "IDreams",
+      "encyclopedia_page": 640,
+      "contents_column": 1
+     },
+     {
+      "headword": "Drugs",
+      "encyclopedia_page": 649,
+      "contents_column": 1
+     },
+     {
+      "headword": "Druids",
+      "encyclopedia_page": 655,
+      "contents_column": 1
+     },
+     {
+      "headword": "Drum",
+      "encyclopedia_page": 662,
+      "contents_column": 2
+     },
+     {
+      "headword": "Drummer of Tedworth",
+      "encyclopedia_page": 664,
+      "contents_column": 2
+     },
+     {
+      "headword": "Druzes",
+      "encyclopedia_page": 665,
+      "contents_column": 2
+     },
+     {
+      "headword": "Dryads",
+      "encyclopedia_page": 666,
+      "contents_column": 2
+     },
+     {
+      "headword": "Dualism",
+      "encyclopedia_page": 667,
+      "contents_column": 2
+     },
+     {
+      "headword": "Dung-beetle",
+      "encyclopedia_page": 671,
+      "contents_column": 2
+     },
+     {
+      "headword": "Dunkers",
+      "encyclopedia_page": 671,
+      "contents_column": 2
+     },
+     {
+      "headword": "Dunmow Flitch",
+      "encyclopedia_page": 671,
+      "contents_column": 2
+     },
+     {
+      "headword": "Dwarfs",
+      "encyclopedia_page": 672,
+      "contents_column": 2
+     },
+     {
+      "headword": "Dying God",
+      "encyclopedia_page": 676,
+      "contents_column": 2
+     },
+     {
+      "headword": "Ea",
+      "encyclopedia_page": 682,
+      "contents_column": 2
+     },
+     {
+      "headword": "Eagle",
+      "encyclopedia_page": 682,
+      "contents_column": 2
+     },
+     {
+      "headword": "Earth",
+      "encyclopedia_page": 685,
+      "contents_column": 2
+     },
+     {
+      "headword": "East Anglian & Essex Witches",
+      "encyclopedia_page": 689,
+      "contents_column": 2
+     },
+     {
+      "headword": "Easter & Holy Week",
+      "encyclopedia_page": 696,
+      "contents_column": 2
+     },
+     {
+      "headword": "Ebionites",
+      "encyclopedia_page": 703,
+      "contents_column": 2
+     },
+     {
+      "headword": "Echo",
+      "encyclopedia_page": 704,
+      "contents_column": 2
+     },
+     {
+      "headword": "Eckankar",
+      "encyclopedia_page": 705,
+      "contents_column": 2
+     },
+     {
+      "headword": "Eckhart",
+      "encyclopedia_page": 705,
+      "contents_column": 2
+     },
+     {
+      "headword": "Eclipse",
+      "encyclopedia_page": 707,
+      "contents_column": 2
+     },
+     {
+      "headword": "Ecstasy",
+      "encyclopedia_page": 709,
+      "contents_column": 2
+     },
+     {
+      "headword": "Ectoplasm",
+      "encyclopedia_page": 714,
+      "contents_column": 2
+     },
+     {
+      "headword": "Edda",
+      "encyclopedia_page": 714,
+      "contents_column": 2
+     },
+     {
+      "headword": "Mary Baker Eddy",
+      "encyclopedia_page": 715,
+      "contents_column": 2
+     },
+     {
+      "headword": "Egg",
+      "encyclopedia_page": 717,
+      "contents_column": 2
+     }
+    ],
+    "epistemic_tag": "HISTORICAL",
+    "provenance": "contents page (scan Page 9), two OCR-interleaved columns de-interleaved, sorted by encyclopedia page"
+   },
+   {
+    "filename_volume": 10,
+    "contents_header_volume": 10,
+    "drive_file_id": "1kWi0h75ZURC2J4FFtwLrC41ExyKrvf3u",
+    "entry_count_contents": 54,
+    "alphabetical_range": [
+     "Illuminati",
+     "Judas"
+    ],
+    "encyclopedia_page_range": [
+     1303,
+     1440
+    ],
+    "entries": [
+     {
+      "headword": "Illuminati",
+      "encyclopedia_page": 1303,
+      "contents_column": 1
+     },
+     {
+      "headword": "Imhotep",
+      "encyclopedia_page": 1304,
+      "contents_column": 1
+     },
+     {
+      "headword": "Imitative Magic",
+      "encyclopedia_page": 1306,
+      "contents_column": 1
+     },
+     {
+      "headword": "Immaculate Conception",
+      "encyclopedia_page": 1312,
+      "contents_column": 1
+     },
+     {
+      "headword": "Immanent",
+      "encyclopedia_page": 1312,
+      "contents_column": 1
+     },
+     {
+      "headword": "Immortality",
+      "encyclopedia_page": 1313,
+      "contents_column": 1
+     },
+     {
+      "headword": "Imp",
+      "encyclopedia_page": 1317,
+      "contents_column": 1
+     },
+     {
+      "headword": "Incantation",
+      "encyclopedia_page": 1318,
+      "contents_column": 1
+     },
+     {
+      "headword": "Incarnation",
+      "encyclopedia_page": 1320,
+      "contents_column": 1
+     },
+     {
+      "headword": "Incas",
+      "encyclopedia_page": 1323,
+      "contents_column": 1
+     },
+     {
+      "headword": "Incense",
+      "encyclopedia_page": 1328,
+      "contents_column": 1
+     },
+     {
+      "headword": "Incest",
+      "encyclopedia_page": 1329,
+      "contents_column": 1
+     },
+     {
+      "headword": "Incubus and Succubus",
+      "encyclopedia_page": 1330,
+      "contents_column": 1
+     },
+     {
+      "headword": "India",
+      "encyclopedia_page": 1334,
+      "contents_column": 1
+     },
+     {
+      "headword": "Initiation",
+      "encyclopedia_page": 1337,
+      "contents_column": 1
+     },
+     {
+      "headword": "Inquisition",
+      "encyclopedia_page": 1344,
+      "contents_column": 1
+     },
+     {
+      "headword": "Insects",
+      "encyclopedia_page": 1345,
+      "contents_column": 1
+     },
+     {
+      "headword": "Inspiration",
+      "encyclopedia_page": 1348,
+      "contents_column": 1
+     },
+     {
+      "headword": "Interrogation of the Dead",
+      "encyclopedia_page": 1349,
+      "contents_column": 1
+     },
+     {
+      "headword": "Inuit",
+      "encyclopedia_page": 1350,
+      "contents_column": 1
+     },
+     {
+      "headword": "Inverted Symbols",
+      "encyclopedia_page": 1356,
+      "contents_column": 1
+     },
+     {
+      "headword": "Invisibility",
+      "encyclopedia_page": 1356,
+      "contents_column": 1
+     },
+     {
+      "headword": "Iridology",
+      "encyclopedia_page": 1357,
+      "contents_column": 1
+     },
+     {
+      "headword": "Iron",
+      "encyclopedia_page": 1358,
+      "contents_column": 1
+     },
+     {
+      "headword": "Iroquois",
+      "encyclopedia_page": 1359,
+      "contents_column": 1
+     },
+     {
+      "headword": "Irving",
+      "encyclopedia_page": 1362,
+      "contents_column": 1
+     },
+     {
+      "headword": "Ishtar",
+      "encyclopedia_page": 1363,
+      "contents_column": 1
+     },
+     {
+      "headword": "Isis",
+      "encyclopedia_page": 1364,
+      "contents_column": 2
+     },
+     {
+      "headword": "Islam",
+      "encyclopedia_page": 1368,
+      "contents_column": 2
+     },
+     {
+      "headword": "Italian Witchcraft",
+      "encyclopedia_page": 1377,
+      "contents_column": 2
+     },
+     {
+      "headword": "Ithyphallic",
+      "encyclopedia_page": 1380,
+      "contents_column": 2
+     },
+     {
+      "headword": "Jack",
+      "encyclopedia_page": 1381,
+      "contents_column": 2
+     },
+     {
+      "headword": "Jackal",
+      "encyclopedia_page": 1382,
+      "contents_column": 2
+     },
+     {
+      "headword": "Jade",
+      "encyclopedia_page": 1382,
+      "contents_column": 2
+     },
+     {
+      "headword": "Jaguar",
+      "encyclopedia_page": 1384,
+      "contents_column": 2
+     },
+     {
+      "headword": "Jains",
+      "encyclopedia_page": 1384,
+      "contents_column": 2
+     },
+     {
+      "headword": "Janus",
+      "encyclopedia_page": 1387,
+      "contents_column": 2
+     },
+     {
+      "headword": "Japan",
+      "encyclopedia_page": 1389,
+      "contents_column": 2
+     },
+     {
+      "headword": "Jehovah’s Witnesses",
+      "encyclopedia_page": 1401,
+      "contents_column": 2
+     },
+     {
+      "headword": "Jerusalem",
+      "encyclopedia_page": 1403,
+      "contents_column": 2
+     },
+     {
+      "headword": "Jesus",
+      "encyclopedia_page": 1405,
+      "contents_column": 2
+     },
+     {
+      "headword": "Jewels",
+      "encyclopedia_page": 1412,
+      "contents_column": 2
+     },
+     {
+      "headword": "J.J.Jezreel",
+      "encyclopedia_page": 1416,
+      "contents_column": 2
+     },
+     {
+      "headword": "Jihad",
+      "encyclopedia_page": 1418,
+      "contents_column": 2
+     },
+     {
+      "headword": "Jinn",
+      "encyclopedia_page": 1418,
+      "contents_column": 2
+     },
+     {
+      "headword": "Joan of Arc",
+      "encyclopedia_page": 1420,
+      "contents_column": 2
+     },
+     {
+      "headword": "Job",
+      "encyclopedia_page": 1424,
+      "contents_column": 2
+     },
+     {
+      "headword": "John of the Cross",
+      "encyclopedia_page": 1426,
+      "contents_column": 2
+     },
+     {
+      "headword": "Jonah",
+      "encyclopedia_page": 1428,
+      "contents_column": 2
+     },
+     {
+      "headword": "Joseph of Arimathea",
+      "encyclopedia_page": 1430,
+      "contents_column": 2
+     },
+     {
+      "headword": "Joss-stick",
+      "encyclopedia_page": 1430,
+      "contents_column": 2
+     },
+     {
+      "headword": "Journey",
+      "encyclopedia_page": 1430,
+      "contents_column": 2
+     },
+     {
+      "headword": "Judaism",
+      "encyclopedia_page": 1431,
+      "contents_column": 2
+     },
+     {
+      "headword": "Judas",
+      "encyclopedia_page": 1440,
+      "contents_column": 2
+     }
+    ],
+    "epistemic_tag": "HISTORICAL",
+    "provenance": "contents page (scan Page 9), two OCR-interleaved columns de-interleaved, sorted by encyclopedia page"
+   },
+   {
+    "filename_volume": 15,
+    "contents_header_volume": 16,
+    "drive_file_id": "1cidy39thr5lvQM3Vd40LJugjXiMhmNtI",
+    "entry_count_contents": 60,
+    "alphabetical_range": [
+     "Rastafarians",
+     "Science Fiction and Fantasy"
+    ],
+    "encyclopedia_page_range": [
+     2167,
+     2297
+    ],
+    "entries": [
+     {
+      "headword": "Rastafarians",
+      "encyclopedia_page": 2167,
+      "contents_column": 1
+     },
+     {
+      "headword": "Raudive Voices",
+      "encyclopedia_page": 2167,
+      "contents_column": 1
+     },
+     {
+      "headword": "Redon",
+      "encyclopedia_page": 2168,
+      "contents_column": 1
+     },
+     {
+      "headword": "Reflexology",
+      "encyclopedia_page": 2169,
+      "contents_column": 1
+     },
+     {
+      "headword": "Refrigerium",
+      "encyclopedia_page": 2169,
+      "contents_column": 1
+     },
+     {
+      "headword": "Israel Regardie",
+      "encyclopedia_page": 2170,
+      "contents_column": 1
+     },
+     {
+      "headword": "Regression",
+      "encyclopedia_page": 2171,
+      "contents_column": 1
+     },
+     {
+      "headword": "Wilhelm Reich",
+      "encyclopedia_page": 2172,
+      "contents_column": 1
+     },
+     {
+      "headword": "Reincarnation",
+      "encyclopedia_page": 2172,
+      "contents_column": 1
+     },
+     {
+      "headword": "Relics",
+      "encyclopedia_page": 2177,
+      "contents_column": 1
+     },
+     {
+      "headword": "Religious Architecture",
+      "encyclopedia_page": 2180,
+      "contents_column": 1
+     },
+     {
+      "headword": "Renaissance",
+      "encyclopedia_page": 2189,
+      "contents_column": 1
+     },
+     {
+      "headword": "Sister Maria Renata",
+      "encyclopedia_page": 2195,
+      "contents_column": 1
+     },
+     {
+      "headword": "Revelation",
+      "encyclopedia_page": 2196,
+      "contents_column": 1
+     },
+     {
+      "headword": "Revenant",
+      "encyclopedia_page": 2203,
+      "contents_column": 1
+     },
+     {
+      "headword": "Rice",
+      "encyclopedia_page": 2203,
+      "contents_column": 1
+     },
+     {
+      "headword": "Riddles",
+      "encyclopedia_page": 2204,
+      "contents_column": 1
+     },
+     {
+      "headword": "Ring",
+      "encyclopedia_page": 2206,
+      "contents_column": 1
+     },
+     {
+      "headword": "Rites of Passage",
+      "encyclopedia_page": 2209,
+      "contents_column": 1
+     },
+     {
+      "headword": "Ritual",
+      "encyclopedia_page": 2212,
+      "contents_column": 1
+     },
+     {
+      "headword": "Ritual Magic",
+      "encyclopedia_page": 2217,
+      "contents_column": 1
+     },
+     {
+      "headword": "Rivers",
+      "encyclopedia_page": 2221,
+      "contents_column": 1
+     },
+     {
+      "headword": "Robes",
+      "encyclopedia_page": 2221,
+      "contents_column": 1
+     },
+     {
+      "headword": "Robin",
+      "encyclopedia_page": 2222,
+      "contents_column": 1
+     },
+     {
+      "headword": "Robin Goodfellow",
+      "encyclopedia_page": 2223,
+      "contents_column": 1
+     },
+     {
+      "headword": "Robin Hood",
+      "encyclopedia_page": 2223,
+      "contents_column": 1
+     },
+     {
+      "headword": "Rock Paintings",
+      "encyclopedia_page": 2226,
+      "contents_column": 1
+     },
+     {
+      "headword": "Rome",
+      "encyclopedia_page": 2230,
+      "contents_column": 1
+     },
+     {
+      "headword": "Rosary",
+      "encyclopedia_page": 2236,
+      "contents_column": 1
+     },
+     {
+      "headword": "Rose",
+      "encyclopedia_page": 2237,
+      "contents_column": 1
+     },
+     {
+      "headword": "Rose Cross",
+      "encyclopedia_page": 2238,
+      "contents_column": 2
+     },
+     {
+      "headword": "Rosemary",
+      "encyclopedia_page": 2238,
+      "contents_column": 2
+     },
+     {
+      "headword": "Rosicrucians",
+      "encyclopedia_page": 2239,
+      "contents_column": 2
+     },
+     {
+      "headword": "Rowan",
+      "encyclopedia_page": 2247,
+      "contents_column": 2
+     },
+     {
+      "headword": "Jalalu'd-Din Rumi",
+      "encyclopedia_page": 2248,
+      "contents_column": 2
+     },
+     {
+      "headword": "Runes",
+      "encyclopedia_page": 2251,
+      "contents_column": 2
+     },
+     {
+      "headword": "G. W. Russell",
+      "encyclopedia_page": 2252,
+      "contents_column": 2
+     },
+     {
+      "headword": "Sabbath",
+      "encyclopedia_page": 2254,
+      "contents_column": 2
+     },
+     {
+      "headword": "Sacraments",
+      "encyclopedia_page": 2257,
+      "contents_column": 2
+     },
+     {
+      "headword": "Sacred Magic of Abra-Melin",
+      "encyclopedia_page": 2260,
+      "contents_column": 2
+     },
+     {
+      "headword": "Sacrifice",
+      "encyclopedia_page": 2261,
+      "contents_column": 2
+     },
+     {
+      "headword": "Sadducees",
+      "encyclopedia_page": 2266,
+      "contents_column": 2
+     },
+     {
+      "headword": "Sadhu",
+      "encyclopedia_page": 2266,
+      "contents_column": 2
+     },
+     {
+      "headword": "Sagittarius",
+      "encyclopedia_page": 2267,
+      "contents_column": 2
+     },
+     {
+      "headword": "Sai Baba",
+      "encyclopedia_page": 2267,
+      "contents_column": 2
+     },
+     {
+      "headword": "Comte de St-Germain",
+      "encyclopedia_page": 2268,
+      "contents_column": 2
+     },
+     {
+      "headword": "St John's Wort",
+      "encyclopedia_page": 2269,
+      "contents_column": 2
+     },
+     {
+      "headword": "Saints",
+      "encyclopedia_page": 2270,
+      "contents_column": 2
+     },
+     {
+      "headword": "Salem Witches",
+      "encyclopedia_page": 2280,
+      "contents_column": 2
+     },
+     {
+      "headword": "Salmon",
+      "encyclopedia_page": 2281,
+      "contents_column": 2
+     },
+     {
+      "headword": "Salt",
+      "encyclopedia_page": 2282,
+      "contents_column": 2
+     },
+     {
+      "headword": "Satanism",
+      "encyclopedia_page": 2283,
+      "contents_column": 2
+     },
+     {
+      "headword": "Saturn",
+      "encyclopedia_page": 2285,
+      "contents_column": 2
+     },
+     {
+      "headword": "Satyrs",
+      "encyclopedia_page": 2287,
+      "contents_column": 2
+     },
+     {
+      "headword": "Scalping",
+      "encyclopedia_page": 2288,
+      "contents_column": 2
+     },
+     {
+      "headword": "Scandinavia",
+      "encyclopedia_page": 2289,
+      "contents_column": 2
+     },
+     {
+      "headword": "Scapegoat",
+      "encyclopedia_page": 2293,
+      "contents_column": 2
+     },
+     {
+      "headword": "Scarab",
+      "encyclopedia_page": 2294,
+      "contents_column": 2
+     },
+     {
+      "headword": "Schneider Brothers",
+      "encyclopedia_page": 2295,
+      "contents_column": 2
+     },
+     {
+      "headword": "Science Fiction and Fantasy",
+      "encyclopedia_page": 2297,
+      "contents_column": 2
+     }
+    ],
+    "epistemic_tag": "HISTORICAL",
+    "provenance": "contents page (scan Page 9), two OCR-interleaved columns de-interleaved, sorted by encyclopedia page"
+   },
+   {
+    "filename_volume": 20,
+    "contents_header_volume": null,
+    "role": "A-Z index + 16 classified study indexes (no contents headword list sampled)",
+    "drive_file_id": "1myBVzUxfj10JUE4l_IZ2j0fx_C1-jUeT",
+    "scan_page_headings": 96,
+    "index_reference_lines_vol_page": 13502,
+    "see_cross_reference_lines": 991,
+    "study_index_count": 16,
+    "epistemic_tag": "HISTORICAL",
+    "provenance": "vol20 OCR markdown, lines 142-18486 (A-Z index), study indexes from line 18487"
+   }
+  ]
+ },
+ "ferguson_ogham": {
+  "source": {
+   "file": "oghaminscription00ferguoft.epub",
+   "drive_file_id": "1YntOEYsMZhuy0yzFsnQyIomJBsmIPR6N",
+   "title": "Ogham Inscriptions in Ireland, Wales, and Scotland",
+   "author": "Sir Samuel Ferguson",
+   "publisher_place": "Edinburgh: David Douglas",
+   "year": 1887,
+   "epub_pages": 178,
+   "epub_page_range": [
+    0,
+    184
+   ],
+   "ocr_note": "EPUB OCR self-reports ~20-28% accuracy per page; names/legends below carry OCR uncertainty",
+   "epistemic_tag": "HISTORICAL"
+  },
+  "classification_schema": {
+   "chapters": [
+    {
+     "chapter": "I",
+     "pages": "1-18",
+     "scope": "general: verified-from-casts legends in Roman capitals vs less certain in italic; origin question pagan vs Christian"
+    },
+    {
+     "chapter": "II",
+     "pages": "19-41",
+     "scope": "Ireland, Co. Kerry, Barony of Corkaguiny"
+    },
+    {
+     "chapter": "III",
+     "pages": "42-63",
+     "scope": "Kerry/Limerick/Clare and northern/western Irish sites"
+    },
+    {
+     "chapter": "IV",
+     "pages": "64-84",
+     "scope": "Armagh/Boyne/east and south-east Ireland incl. Killeen Cormac, Ardmore"
+    },
+    {
+     "chapter": "V",
+     "pages": "85-112",
+     "scope": "Cork/Waterford/Kerry sites incl. Kiltera, Seskinan, Glenawillen, Monataggart"
+    },
+    {
+     "chapter": "VI",
+     "pages": "113-132",
+     "scope": "British (Welsh/Devon) oghams, frequently bilingual with Roman epigraphs"
+    },
+    {
+     "chapter": "VII",
+     "pages": "133-154",
+     "scope": "Scottish oghams (Shetland, Orkney, Aberdeenshire, Fife, Sutherland)"
+    }
+   ],
+   "index_to_ogham_legends": {
+    "pages": "155-157 (epub pages 172-174)",
+    "schema": "paragraph number | legend (transliterated) | site | county/region | book page",
+    "paragraph_number_range_observed": [
+     29,
+     226
+    ],
+    "note": "OCR column flattening prevents reliable per-record parsing in this pass; chapter/site census below is from contents + index headings"
+   },
+   "certainty_convention": "Roman capitals = verified from casts; italic = less certain [HISTORICAL]"
+  },
+  "alphabet_table_ferguson_p4": {
+   "name": "Bethluisnion",
+   "aicmes": [
+    {
+     "aicme": "B",
+     "letters": [
+      "B",
+      "L",
+      "F",
+      "S",
+      "N"
+     ],
+     "stroke_position": "under stem line"
+    },
+    {
+     "aicme": "H",
+     "letters": [
+      "H",
+      "D",
+      "T",
+      "C",
+      "Q"
+     ],
+     "stroke_position": "over stem line"
+    },
+    {
+     "aicme": "M",
+     "letters": [
+      "M",
+      "G",
+      "NG",
+      "ST",
+      "R"
+     ],
+     "stroke_position": "across stem line"
+    },
+    {
+     "aicme": "A",
+     "letters": [
+      "A",
+      "O",
+      "U",
+      "E",
+      "I"
+     ],
+     "stroke_position": "on stem line"
+    }
+   ],
+   "stroke_count_rule": "1-5 strokes = 1st-5th letter of the aicme",
+   "forfeda": "fifth supplementary division of five diphthong signs, later addition, absent from older examples (p.5)",
+   "cross_check": "Ferguson order B-L-F-S-N confirms historical order; engine order B-L-N-F-S noted in ledger is wrong (N and F/S transposed). Rival value preserved: Ferguson writes 4th letter of M-aicme as 'ST' where other schemes write Z (Straif) - do not collapse.",
+   "epistemic_tag": "HISTORICAL",
+   "provenance": "epub page_21 (book p.4), page_22 (book p.5)"
+  },
+  "sites_named_in_contents_by_chapter": {
+   "II": [
+    "Rath-cave/Roovesmore",
+    "Rathmalode",
+    "Lougher",
+    "Ballynahunt",
+    "Ballinvoher",
+    "Brackloon",
+    "Ballintarmon",
+    "Gortnegullanagh",
+    "Lugnagappul",
+    "Aglish",
+    "Aghacarrible",
+    "Kinard",
+    "Trabeg",
+    "Ballintaggart",
+    "Ballynesteenig",
+    "Emlagh West",
+    "Burnham House",
+    "Kilfountain",
+    "Maumanorigh",
+    "Cahirna-gat",
+    "Temple Manahan",
+    "Tyvoria",
+    "Dunmore/Clogher Head"
+   ],
+   "III": [
+    "Ballyneanig",
+    "Ballinrannig",
+    "Burnham",
+    "Kilmalkedar",
+    "Gallerus",
+    "Brandon Mountain",
+    "Clonsharagh",
+    "Martramane",
+    "Camp",
+    "Knockfierna",
+    "Callan Mountain",
+    "Knockastoolery",
+    "Clonmacnois",
+    "Rath Croghan",
+    "Brestagh",
+    "Topped",
+    "Castlederg",
+    "Aghascribba",
+    "Knock Many"
+   ],
+   "IV": [
+    "Lennan",
+    "Mulloch",
+    "Slieve-na-Calliagh",
+    "Tailten",
+    "New Grange",
+    "Castletimon",
+    "Donard",
+    "Killeen Cormac",
+    "Gowran",
+    "Claragh",
+    "Dunbell",
+    "Ballyboodan",
+    "Windgap",
+    "Ballyvooney",
+    "Island",
+    "Drumlohan",
+    "Kilgrovan",
+    "Ardmore"
+   ],
+   "V": [
+    "Kiltera",
+    "Seskinan",
+    "Salter Bridge",
+    "Glenawillen",
+    "Knockboy",
+    "Burntfort",
+    "Greenhill",
+    "Bweeng",
+    "Monataggart",
+    "Kilcullen",
+    "Barrachauran",
+    "Aghabulloge",
+    "Knockrour",
+    "Liads",
+    "Glounaglogh",
+    "Tulligmore",
+    "Ballyhauk",
+    "Roovesmore",
+    "Garranes",
+    "Cooldorrihy",
+    "Knockouran",
+    "Shanacloon",
+    "Coomliath",
+    "Kilcaskan",
+    "Ballycrovane",
+    "Cappagh",
+    "Lomanagh",
+    "Gortnacaree",
+    "Derrygurrane",
+    "Dromkeare",
+    "Killogrone",
+    "Killeenadreena",
+    "Lough Carra",
+    "Kilcolaght",
+    "Kilgobinet",
+    "Whitefield",
+    "Dunloe",
+    "Kilbonane",
+    "Tinnahally",
+    "Ardywanig",
+    "Keel",
+    "Corkaboy"
+   ],
+   "VI": [
+    "Laughar",
+    "Cwm Gloyn",
+    "Usk Park",
+    "Treffgarn",
+    "St Dogmael's",
+    "Llanfechan",
+    "Clydai",
+    "Cilgerran",
+    "Ruthin",
+    "Tavistock/Roborough Down",
+    "Fardel",
+    "Llandawke",
+    "Trallong",
+    "Dugoed",
+    "Llanwinio/Middleton Hall",
+    "Caldey Island",
+    "Bridell",
+    "Kenfigg/Pyle",
+    "Llywell",
+    "Maen Achwnfaen/Mostyn"
+   ],
+   "VII": [
+    "Lunnasting",
+    "St Ninian's",
+    "Bressay",
+    "Burrian",
+    "Newton",
+    "Logie",
+    "Aboyne",
+    "Scoonie",
+    "Golspie"
+   ]
+  }
+ },
+ "bardon_cipher_alphabet": {
+  "source": {
+   "file": "Franz Bardon - Cipher Alphabet.pdf",
+   "drive_file_id": "1F7l4FRLUcayv6sPIYTaP_1t1etBinmLs",
+   "pages": 1,
+   "page_size": "A4 (595x842 pts)",
+   "file_size_bytes": 45125,
+   "pdf_version": "1.3",
+   "created": "2003-02-11",
+   "text_layer": "present, clean (pdftotext); Times New Roman only; no embedded images/glyphs",
+   "stated_use": "cipher alphabet used by Franz Bardon to communicate spirit names to students/friends (short label paraphrase)",
+   "epistemic_tag": "RITUAL"
+  },
+  "mapping_count": 25,
+  "mappings": {
+   "A": "E",
+   "B": "R",
+   "CH": "H",
+   "D": "M",
+   "E": "A",
+   "F": "V",
+   "G": "W",
+   "I": "O",
+   "K": "Z",
+   "L": "S",
+   "LH": "SCH",
+   "M": "L",
+   "N": "G",
+   "O": "U",
+   "P": "F",
+   "R": "T",
+   "S": "N",
+   "T": "B",
+   "TZ": "K",
+   "U": "I",
+   "V": "D",
+   "W": "P",
+   "Y": "J",
+   "ZH": "CH",
+   "Z": "C"
+  },
+  "structure": {
+   "type": "letter/digraph substitution, German-influenced digraphs (CH, LH, TZ, ZH, SCH)",
+   "cycles": [
+    [
+     "A",
+     "E"
+    ],
+    [
+     "B",
+     "R",
+     "T"
+    ],
+    [
+     "D",
+     "M",
+     "L",
+     "S",
+     "N",
+     "G",
+     "W",
+     "P",
+     "F",
+     "V"
+    ],
+    [
+     "I",
+     "O",
+     "U"
+    ]
+   ],
+   "chains_into_cycles_or_terminals": [
+    [
+     "ZH",
+     "CH",
+     "H"
+    ],
+    [
+     "TZ",
+     "K",
+     "Z",
+     "C"
+    ],
+    [
+     "LH",
+     "SCH"
+    ],
+    [
+     "Y",
+     "J"
+    ]
+   ],
+   "keys_without_inverse": [
+    "TZ",
+    "LH",
+    "ZH",
+    "Y"
+   ],
+   "values_never_keys": [
+    "H",
+    "C",
+    "SCH",
+    "J"
+   ],
+   "note": "not a pure involution: only A<->E is reciprocal; B-R-T and I-O-U are 3-cycles, D-chain is a 10-cycle; decoding direction must be specified in any tool"
+  },
+  "glyphs": "none present - no figure tracing needed; OCR queue not required"
+ }
+}

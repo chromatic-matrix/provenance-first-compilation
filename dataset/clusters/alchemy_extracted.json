@@ -1,0 +1,514 @@
+{
+ "cluster": "I_ALCHEMY",
+ "date": "2026-12-18",
+ "method": "drive_index.json filename search (alchem=161 hits: 43 PDF,6 EPUB,84 MD) + 18 files downloaded/read; structured facts only, no prose; toxic prep parameters omitted",
+ "sources_mined": [
+  {
+   "file": "AlchemyKey18ed.pdf (The Alchemy Key)",
+   "bytes": 6208299,
+   "pages": 642,
+   "chars": 1175741
+  },
+  {
+   "file": "Al-Kimia The Mystical Islamic Essence of the Sacred Art of Alchemy.pdf",
+   "bytes": 1023368,
+   "pages": 142,
+   "chars": 237375
+  },
+  {
+   "file": "PaulFosterCase-HermeticAlchemySciencePractice-1931.pdf",
+   "bytes": 9728850,
+   "pages": 311,
+   "chars": 447266
+  },
+  {
+   "file": "Esoteric Keys of Alchemy.pdf",
+   "bytes": 4837191,
+   "pages": 152,
+   "chars": 274260
+  },
+  {
+   "file": "ALCHEMY - Regardie/Cicero - Gold.pdf",
+   "bytes": 2692000,
+   "pages": 225,
+   "chars": 464111
+  },
+  {
+   "file": "ALCHEMY - The Path of Alchemy - Mark Stavish.pdf",
+   "bytes": 3485216,
+   "pages": 256,
+   "chars": 402078
+  },
+  {
+   "file": "The Tower of Alchemy (Goddard).pdf",
+   "bytes": 2829134,
+   "pages": 187,
+   "chars": 586008
+  },
+  {
+   "file": "Mark Stavish - Introduction to Alchemy A Golden Dawn Perspective.pdf",
+   "bytes": 885308,
+   "pages": 60,
+   "chars": 191289
+  },
+  {
+   "file": "john-french_art-of-distillation.epub (1651)",
+   "bytes": 727034,
+   "chars": 321077
+  },
+  {
+   "file": "ALCHEMY - The Philosopher's Stone - Israel Regardie.md",
+   "bytes": 898230,
+   "chars": 892592,
+   "page_markers": 535
+  },
+  {
+   "file": "Lessons in the Unfoldment of the Philosophers Stone.md",
+   "bytes": 299015,
+   "chars": 299012,
+   "page_markers": 121
+  },
+  {
+   "file": "Arthur Edward Waite - Turba Philosophorum.md",
+   "bytes": 238201,
+   "chars": 238201,
+   "page_markers": 219
+  },
+  {
+   "file": "Book of Symbols - Hermetic and Alchemical Symbols.md",
+   "bytes": 221901,
+   "chars": 218647,
+   "page_markers": 552
+  },
+  {
+   "file": "Basil Valentine - The Twelve Keys.md",
+   "bytes": 89457,
+   "chars": 89210,
+   "page_markers": 94
+  },
+  {
+   "file": "Baron Tschoudy - Alchemical Catechism.md",
+   "bytes": 48663,
+   "chars": 48659,
+   "page_markers": 12
+  },
+  {
+   "file": "Paracelsus - The Book Concerning The Tincture Of The Philosophers.md",
+   "bytes": 46151,
+   "chars": 46150,
+   "page_markers": 12
+  },
+  {
+   "file": "EMERALD TABLET SPAGYRIC TINCTURE INSTRUCTIONS.md",
+   "bytes": 26087,
+   "chars": 26041,
+   "page_markers": 9
+  },
+  {
+   "file": "Golden Tractate of Hermes Trismegistus.md",
+   "bytes": 26175,
+   "chars": 26175,
+   "page_markers": 8
+  }
+ ],
+ "color_stage_schemes_rival_preserved": [
+  {
+   "scheme": "classical_3_stage",
+   "epistemic": "historical/symbolic",
+   "stages": [
+    {
+     "stage": "nigredo",
+     "color": "black",
+     "operation_assoc": "putrefaction",
+     "source": "Al-Kimia pdfp.70; Regardie Stone glossary CROW p.469"
+    },
+    {
+     "stage": "albedo",
+     "color": "white",
+     "operation_assoc": "calcination (Al-Kimia) / washing-whitening (Alchemy Key)",
+     "source": "Al-Kimia pdfp.70; AlchemyKey pdfp.282"
+    },
+    {
+     "stage": "rubedo",
+     "color": "red",
+     "operation_assoc": "formation of Red Stone / Red Sulphur (kibrit al-ahmar)",
+     "source": "Al-Kimia pdfp.70"
+    }
+   ],
+   "note": "citrinitas: 0 hits in all 18 mined texts; 4-stage version NOT attested in this corpus sample - do not present as sourced here"
+  },
+  {
+   "scheme": "alchemykey_planetary_rules",
+   "epistemic": "historical/speculative",
+   "safety": "ANTIMONY-BASED PROCESS IN SOURCE - TOXIC. Color/order schema only; all materials, doses, temperatures, durations-as-instructions omitted. Never a workshop recipe.",
+   "source": "AlchemyKey18ed.pdf pdfpp.280-284",
+   "sequence": [
+    {
+     "rule": "Saturn",
+     "color_event": "black mass / nigredo, crow/raven"
+    },
+    {
+     "rule": "Jupiter",
+     "color_event": "peacock's tail - iridescent multi-color (oil-on-water refraction simile)"
+    },
+    {
+     "rule": "Luna",
+     "color_event": "white / albedo / white dove / rosa alba"
+    },
+    {
+     "rule": "Venus",
+     "color_event": "king+queen union -> green lion"
+    },
+    {
+     "rule": "Mars",
+     "color_event": "azure, grey, citrine overcome green lion -> red earth/sulphur"
+    },
+    {
+     "rule": "Sol",
+     "color_event": "Tyrian / sparkling red / vermillion"
+    }
+   ]
+  },
+  {
+   "scheme": "alkimia_sufi_color_semantics",
+   "epistemic": "symbolic/ritual",
+   "source": "Al-Kimia pdfp.70 (citing Iraqi Resala-ye lama'at tradition)",
+   "colors": {
+    "red": "strength on the Path",
+    "yellow": "weakness on the Path",
+    "blue": "loving-kindness blended with other",
+    "green": "absolute perfection"
+   },
+   "seven_color_schema": "4 element primaries (nature) + white/black/orange-or-sandalwood (spirit) = 7 colors assigned to weekday planets; exact planet assignment table not extracted - gap"
+  },
+  {
+   "scheme": "tower_gd_color_scales",
+   "epistemic": "symbolic",
+   "source": "Tower of Alchemy Appendix I, pdfp.167",
+   "note": "4 worlds x 10 sephiroth King/Queen/Knight/Page scales + 22 tarot path colors; likely duplicates Clusters A/H GD scales - cross-check before ingest, full table in report"
+  }
+ ],
+ "operations_frequency": {
+  "note": "counts across mined texts; Case=spiritual-alchemy course, Regardie Stone, Stavish Path",
+  "case_hermetic": {
+   "calcination": 21,
+   "dissolution": 18,
+   "separation": 26,
+   "putrefaction": 29,
+   "fermentation": 17,
+   "distillation": 19,
+   "coagulation": 8,
+   "sublimation": 18,
+   "fixation": 22,
+   "multiplication": 15,
+   "projection": 13,
+   "conjunction": 3
+  },
+  "regardie_stone": {
+   "calcination": 29,
+   "dissolution": 37,
+   "separation": 38,
+   "putrefaction": 17,
+   "fermentation": 12,
+   "distillation": 38,
+   "coagulation": 3,
+   "sublimation": 12,
+   "fixation": 4,
+   "multiplication": 3,
+   "projection": 31,
+   "conjunction": 12
+  },
+  "stavish_path": {
+   "calcination": 9,
+   "dissolution": 2,
+   "separation": 10,
+   "putrefaction": 0,
+   "fermentation": 5,
+   "distillation": 45,
+   "coagulation": 1,
+   "sublimation": 1,
+   "fixation": 3,
+   "multiplication": 3,
+   "projection": 13,
+   "conjunction": 3,
+   "spagyric": 59,
+   "tincture": 127
+  }
+ },
+ "spagyric_plant_schema": {
+  "epistemic": "historical/practice + empirical safety",
+  "tria_prima_plant_mapping": {
+   "sulfur": "essential oils / soul",
+   "mercury": "alcohol extract / spirit-bond",
+   "salt": "ash-derived mineral salts / body",
+   "source": "Emerald Tablet Spagyric p.6; Stavish Path ch.2 pdfp.41"
+  },
+  "stavish_basic_tincture": {
+   "source": "Stavish Path pdfpp.48-51",
+   "ratio": "1 oz herb : 4-8 oz alcohol (1:4 to 1:8)",
+   "timing": "begin planetary hour of herb ruler; macerate 7-14 days, up to 40 days 'alchemical month'; shake 1-2x/day; dark, sealed, no metal contact",
+   "steps_schema": [
+    "select herb by planet",
+    "grind",
+    "macerate in menstruum",
+    "filter/separate",
+    "(plant stone variant) calcine residue, leach salt, recombine"
+   ],
+   "safety": "high-proof alcohol flammable; ingestion claims in source NOT endorsed; dye-extraction analog only"
+  },
+  "emerald_tablet_variant": {
+   "source": "EMERALD TABLET SPAGYRIC TINCTURE INSTRUCTIONS.md pp.1-9",
+   "schema": [
+    "grind+menstruum",
+    "daily agitation, warm dark",
+    "filter (mercury fraction)",
+    "dry then calcine residue (salt fraction)",
+    "leach/crystallize salts",
+    "recombine"
+   ],
+   "safety": "open-flame calcination + alcohol: fire/ventilation gate; salt sublimation temps in source p.7 not reproduced as instructions"
+  },
+  "stavish_herb_planet_table": {
+   "source": "Stavish Path pdfp.49",
+   "rows": [
+    [
+     "Saturday",
+     "Saturn",
+     "horsetail",
+     "Equisetum arvense",
+     "stability",
+     "spleen"
+    ],
+    [
+     "Sunday",
+     "Sun",
+     "eyebright",
+     "Euphrasia officinalis",
+     "self-awareness",
+     "heart"
+    ],
+    [
+     "Monday",
+     "Moon",
+     "watercress",
+     "Nasturtium officinale",
+     "psychic development",
+     "brain/brain stem"
+    ],
+    [
+     "Tuesday",
+     "Mars",
+     "basil",
+     "Ocimum basilicum",
+     "energy",
+     "gall"
+    ],
+    [
+     "Wednesday",
+     "Mercury",
+     "fennel",
+     "Foeniculum vulgare",
+     "initiation/communication",
+     "throat/thyroid"
+    ],
+    [
+     "Thursday",
+     "Jupiter",
+     "lemon balm",
+     "Melissa officinalis",
+     "assimilation",
+     "lungs/stomach"
+    ],
+    [
+     "Friday",
+     "Venus",
+     "lady's mantle",
+     "Alchemilla vulgaris",
+     "harmony",
+     "kidneys"
+    ]
+   ],
+   "extra": "sundew claimed to contain all 7 planets (pdfp.49) [speculative]",
+   "conflict_note": "compare Cunningham planet assignments Cluster F (e.g. basil Mars/Fire agrees); preserve per-source"
+  }
+ },
+ "twelve_keys_basil_valentine": {
+  "epistemic": "historical/symbolic",
+  "source": "Basil Valentine - The Twelve Keys.md",
+  "keys": [
+   {
+    "key": 1,
+    "page": 24,
+    "theme_schema": "purification / reject impure matter"
+   },
+   {
+    "key": 2,
+    "page": 28,
+    "theme_schema": "dissolution / waters"
+   },
+   {
+    "key": 3,
+    "page": 32,
+    "theme_schema": "fiery sulphur overcome by water"
+   },
+   {
+    "key": 4,
+    "page": 35,
+    "theme_schema": "decomposition to earth; earthy salt; regeneration"
+   },
+   {
+    "key": 5,
+    "page": 39,
+    "theme_schema": "life of earth"
+   },
+   {
+    "key": 6,
+    "page": 44,
+    "theme_schema": "male-female conjunction"
+   },
+   {
+    "key": 7,
+    "page": 47,
+    "theme_schema": "natural/moderate heat; proportion of elements"
+   },
+   {
+    "key": 8,
+    "page": 51,
+    "theme_schema": "putrefaction before multiplication"
+   },
+   {
+    "key": 9,
+    "page": 59,
+    "theme_schema": "Saturn as chief key, lowest place"
+   },
+   {
+    "key": 10,
+    "page": 64,
+    "theme_schema": "stone contains all elements/metallic forms"
+   },
+   {
+    "key": 11,
+    "page": 67,
+    "theme_schema": "augmentation (parable form)"
+   },
+   {
+    "key": 12,
+    "page": 70,
+    "theme_schema": "skilled use / application"
+   }
+  ],
+  "safety": "antimony tradition (Triumphal Chariot); themes only, no process detail"
+ },
+ "french_distillation_1651": {
+  "epistemic": "historical",
+  "source": "John French, Art of Distillation epub",
+  "books": [
+   "1 kinds of distillation",
+   "2 compound waters and spirits",
+   "3 minerals",
+   "4 animals",
+   "5 miscellany of spagyrical experiments",
+   "6 spagyrical anatomy of gold and silver"
+  ],
+  "menstruum_taxonomy_counts": {
+   "spirit of wine": 90,
+   "spirit of salt": 28,
+   "spirit of vinegar": 11,
+   "spirit of nitre": 5,
+   "spirit of vitriol": 5,
+   "oil of tartar": 13,
+   "aqua vitae": 17
+  },
+  "safety": "mineral acids (vitriol/nitre/salt spirits) corrosive - taxonomy only"
+ },
+ "metal_planet_mordant": {
+  "epistemic": "historical correspondence + empirical modern mordant inference (NOT in mined sources: 'mordant' 0 hits in all 18)",
+  "rows": [
+   {
+    "planet": "Saturn",
+    "metal": "lead",
+    "mordant_use": "NONE - toxic, banned",
+    "safety": "lead compounds neurotoxic"
+   },
+   {
+    "planet": "Jupiter",
+    "metal": "tin",
+    "mordant_use": "tin salts brighten reds (historical textile)",
+    "safety": "irritant, controlled use only"
+   },
+   {
+    "planet": "Mars",
+    "metal": "iron",
+    "mordant_use": "iron saddens/darkens, black with tannin",
+    "safety": "fiber damage if excess; gloves"
+   },
+   {
+    "planet": "Sun",
+    "metal": "gold",
+    "mordant_use": "none practical",
+    "safety": "-"
+   },
+   {
+    "planet": "Venus",
+    "metal": "copper",
+    "mordant_use": "copper greens/blues, lightfastness aid",
+    "safety": "aquatic toxin, dispose properly; source anchor Book of Symbols p.475 copper-Venus"
+   },
+   {
+    "planet": "Mercury",
+    "metal": "quicksilver/mercury",
+    "mordant_use": "NONE - toxic, banned",
+    "safety": "mercury neurotoxic; cinnabar/vermilion pigment banned"
+   },
+   {
+    "planet": "Moon",
+    "metal": "silver",
+    "mordant_use": "none practical",
+    "safety": "silver nitrate caustic/staining"
+   }
+  ],
+  "alum_note": "alum appears 4-7x in AlchemyKey/French/Symbols/Turba; alum as primary natural-dye mordant is modern empirical knowledge, flag as app inference pending dye-book ingestion"
+ },
+ "safety_blocklist": [
+  {
+   "substance": "antimony / antimony trichloride / regulus",
+   "where": "AlchemyKey (70 hits), Stavish GD (25), Twelve Keys tradition",
+   "rule": "flag only, never instructions"
+  },
+  {
+   "substance": "mercury/quicksilver, cinnabar",
+   "where": "all texts (mercury 26-208 hits each)",
+   "rule": "symbolic principle vs literal metal must be disambiguated in UI"
+  },
+  {
+   "substance": "lead / white lead",
+   "where": "Turba lead x50, AlchemyKey x37",
+   "rule": "banned pigment/mordant"
+  },
+  {
+   "substance": "mineral acids: vitriol, spirit of salt/nitre",
+   "where": "French 1651",
+   "rule": "corrosive, taxonomy only"
+  },
+  {
+   "substance": "high-proof alcohol + open flame calcination",
+   "where": "Stavish, Emerald spagyric",
+   "rule": "fire/ventilation/legal gate"
+  }
+ ],
+ "gaps": [
+  "citrinitas unattested in sample",
+  "Dubuis Mineral Alchemy Vol 2 scanned/no text (Cluster C) - OCR still needed",
+  "not yet mined: Fulcanelli Dwellings, Waite Pictorial Symbols/What Is Alchemy, Warnock Treasure of Alexander, Angels of Alchemy (Brand), Taoist Alchemy Wang Liping x3, Alchemy Unveiled, Powell, Cockren Rediscovered, Ayurveda metallic medicines, Indian alchemy minerals/gems",
+  "Al-Kimia 7-color planet assignment table not cleanly extracted",
+  "Case/Esoteric Keys are spiritual-alchemy lesson courses - low textile yield, operations vocabulary only",
+  "no mordant/dye recipe data in alchemy cluster - confirms Cluster C gap"
+ ],
+ "tool_implications": [
+  "Alchemical Dye Sequence designer: nigredo->peacock->albedo->green lion->citrine/azure/grey->rubedo as overdye/resist stage palette with rival-scheme toggle (3-stage vs planetary-rules vs Sufi semantics)",
+  "Spagyric Dye Extraction planner: tria-prima schema mapped to plant dye (pigment=mercury fraction, ash alkali=salt/pH modifier, volatile aromatics=sulfur) with ratio 1:4-1:8 and 7-14/40-day timers, safety gates",
+  "Metal-Mordant Correspondence card: planet-metal table with banned lead/mercury hard flags, iron/copper/tin/alum empirical layer separate",
+  "Twelve Keys as 12-step project journal/checklist schema for a piece (purify->dissolve->...->apply)",
+  "Peacock's Tail iridescence simulator target: oil-slick spectral gradient between black and white stages"
+ ]
+}

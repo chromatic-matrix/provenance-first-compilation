@@ -1,0 +1,498 @@
+{
+  "cluster": "I sound/music/chant + movement/mudra",
+  "generated": "2026-12-18",
+  "rule": "Structured facts only; no verbatim prose. Empirical Hz (measured/computed) never collapsed with symbolic attributions.",
+  "corpus_counts": {
+    "sound_filename_hits": 46,
+    "movement_filename_hits": 86,
+    "mantra_hits": 19,
+    "chant_hits_incl_enchant_false_positives": 61
+  },
+  "sources_accessed": [
+    {
+      "title": "Opsopaus, Esoteric Doctrine of Elements & Greek Esoteric Music Theory (md conversion)",
+      "chars": 182496,
+      "pages_markers": true
+    },
+    {
+      "title": "Goldman et al., Sound Healing for Beginners (md)",
+      "chars": 453062
+    },
+    {
+      "title": "Baalkadmon, Chakra Mantra Magick (md)",
+      "chars": 30150
+    },
+    {
+      "title": "Carroll, Mudras of India (md)",
+      "chars": 354690,
+      "page_markers": 422
+    },
+    {
+      "title": "Hirschi, Mudras Yoga in Your Hand (PDF text layer)",
+      "chars": 343458,
+      "pages": 233
+    },
+    {
+      "title": "Mind Your Breathing / 37 Pranayama Exercises (md)",
+      "chars": 175917
+    },
+    {
+      "title": "Sharma Acharya, Eternity of Sounds & Science of Mantras (md, OCR-degraded Sanskrit)",
+      "chars": 322281
+    },
+    {
+      "title": "Galdr Verbal Rune Magic (md)",
+      "chars": 34116
+    },
+    {
+      "title": "Tony engines: cosmicOctaveEngine.ts, pranic_chakra_mudra_engine.py, tantric_chakra_kundalini_engine.py, chakra_114_engine.py, chakraMeridianEngine.ts, yantra_mantra_generator_engine.py",
+      "chars": "structure+tables inspected"
+    }
+  ],
+  "sources_blocked": [
+    {
+      "title": "Godwin, Mystery of the Seven Vowels",
+      "pages": 107,
+      "blocker": "scanned PDF, pdftotext yielded 107 bytes (form feeds only); needs OCR"
+    },
+    {
+      "title": "Buckland, Magick of Chant-O-Matics",
+      "pages": 116,
+      "blocker": "scanned PDF, no text layer; needs OCR"
+    },
+    {
+      "title": "Frawley, Mantra Yoga and Primal Sound",
+      "pages": 200,
+      "blocker": "scanned PDF, no text layer; needs OCR"
+    },
+    {
+      "title": "Runic Yoga manual (md)",
+      "blocker": "conversion garbled control characters, unreadable"
+    },
+    {
+      "title": "Harmonics.csv",
+      "blocker": "astrological harmonic longitudes, not acoustics; excluded"
+    }
+  ],
+  "cosmic_octave_tones": [
+    {
+      "body": "Sun_rotation",
+      "period_days": 25.38,
+      "audible_hz": 244.83,
+      "octave_doublings": 29,
+      "nearest_note_A440": "B3",
+      "cents_from_note": -15,
+      "epistemic": "[EMPIRICAL period] + [COMPUTATIONAL octave transposition] + [SYMBOLIC/INTERPRETIVE planetary-tone attribution]",
+      "source": "Tony cosmicOctaveEngine.ts ORBITAL_PERIODS + calculateProfile (Cousto formula f=(1/period_s)*2^n, target >=128Hz); values computed 2026-12-18, not hand-copied"
+    },
+    {
+      "body": "Mercury",
+      "period_days": 87.9691,
+      "audible_hz": 141.27,
+      "octave_doublings": 30,
+      "nearest_note_A440": "C#3",
+      "cents_from_note": 33,
+      "epistemic": "[EMPIRICAL period] + [COMPUTATIONAL octave transposition] + [SYMBOLIC/INTERPRETIVE planetary-tone attribution]",
+      "source": "Tony cosmicOctaveEngine.ts ORBITAL_PERIODS + calculateProfile (Cousto formula f=(1/period_s)*2^n, target >=128Hz); values computed 2026-12-18, not hand-copied"
+    },
+    {
+      "body": "Venus",
+      "period_days": 224.701,
+      "audible_hz": 221.23,
+      "octave_doublings": 32,
+      "nearest_note_A440": "A3",
+      "cents_from_note": 10,
+      "epistemic": "[EMPIRICAL period] + [COMPUTATIONAL octave transposition] + [SYMBOLIC/INTERPRETIVE planetary-tone attribution]",
+      "source": "Tony cosmicOctaveEngine.ts ORBITAL_PERIODS + calculateProfile (Cousto formula f=(1/period_s)*2^n, target >=128Hz); values computed 2026-12-18, not hand-copied"
+    },
+    {
+      "body": "Earth",
+      "period_days": 365.256363,
+      "audible_hz": 136.1,
+      "octave_doublings": 32,
+      "nearest_note_A440": "C#3",
+      "cents_from_note": -31,
+      "epistemic": "[EMPIRICAL period] + [COMPUTATIONAL octave transposition] + [SYMBOLIC/INTERPRETIVE planetary-tone attribution]",
+      "source": "Tony cosmicOctaveEngine.ts ORBITAL_PERIODS + calculateProfile (Cousto formula f=(1/period_s)*2^n, target >=128Hz); values computed 2026-12-18, not hand-copied"
+    },
+    {
+      "body": "Moon_sidereal",
+      "period_days": 27.321661,
+      "audible_hz": 227.43,
+      "octave_doublings": 29,
+      "nearest_note_A440": "A#3",
+      "cents_from_note": -42,
+      "epistemic": "[EMPIRICAL period] + [COMPUTATIONAL octave transposition] + [SYMBOLIC/INTERPRETIVE planetary-tone attribution]",
+      "source": "Tony cosmicOctaveEngine.ts ORBITAL_PERIODS + calculateProfile (Cousto formula f=(1/period_s)*2^n, target >=128Hz); values computed 2026-12-18, not hand-copied"
+    },
+    {
+      "body": "Mars",
+      "period_days": 686.98,
+      "audible_hz": 144.72,
+      "octave_doublings": 33,
+      "nearest_note_A440": "D3",
+      "cents_from_note": -25,
+      "epistemic": "[EMPIRICAL period] + [COMPUTATIONAL octave transposition] + [SYMBOLIC/INTERPRETIVE planetary-tone attribution]",
+      "source": "Tony cosmicOctaveEngine.ts ORBITAL_PERIODS + calculateProfile (Cousto formula f=(1/period_s)*2^n, target >=128Hz); values computed 2026-12-18, not hand-copied"
+    },
+    {
+      "body": "Jupiter",
+      "period_days": 4332.589,
+      "audible_hz": 183.58,
+      "octave_doublings": 36,
+      "nearest_note_A440": "F#3",
+      "cents_from_note": -13,
+      "epistemic": "[EMPIRICAL period] + [COMPUTATIONAL octave transposition] + [SYMBOLIC/INTERPRETIVE planetary-tone attribution]",
+      "source": "Tony cosmicOctaveEngine.ts ORBITAL_PERIODS + calculateProfile (Cousto formula f=(1/period_s)*2^n, target >=128Hz); values computed 2026-12-18, not hand-copied"
+    },
+    {
+      "body": "Saturn",
+      "period_days": 10759.22,
+      "audible_hz": 147.85,
+      "octave_doublings": 37,
+      "nearest_note_A440": "D3",
+      "cents_from_note": 12,
+      "epistemic": "[EMPIRICAL period] + [COMPUTATIONAL octave transposition] + [SYMBOLIC/INTERPRETIVE planetary-tone attribution]",
+      "source": "Tony cosmicOctaveEngine.ts ORBITAL_PERIODS + calculateProfile (Cousto formula f=(1/period_s)*2^n, target >=128Hz); values computed 2026-12-18, not hand-copied"
+    },
+    {
+      "body": "Uranus",
+      "period_days": 30685.4,
+      "audible_hz": 207.36,
+      "octave_doublings": 39,
+      "nearest_note_A440": "G#3",
+      "cents_from_note": -2,
+      "epistemic": "[EMPIRICAL period] + [COMPUTATIONAL octave transposition] + [SYMBOLIC/INTERPRETIVE planetary-tone attribution]",
+      "source": "Tony cosmicOctaveEngine.ts ORBITAL_PERIODS + calculateProfile (Cousto formula f=(1/period_s)*2^n, target >=128Hz); values computed 2026-12-18, not hand-copied"
+    },
+    {
+      "body": "Neptune",
+      "period_days": 60189.0,
+      "audible_hz": 211.43,
+      "octave_doublings": 40,
+      "nearest_note_A440": "G#3",
+      "cents_from_note": 31,
+      "epistemic": "[EMPIRICAL period] + [COMPUTATIONAL octave transposition] + [SYMBOLIC/INTERPRETIVE planetary-tone attribution]",
+      "source": "Tony cosmicOctaveEngine.ts ORBITAL_PERIODS + calculateProfile (Cousto formula f=(1/period_s)*2^n, target >=128Hz); values computed 2026-12-18, not hand-copied"
+    },
+    {
+      "body": "Pluto",
+      "period_days": 90560.0,
+      "audible_hz": 140.52,
+      "octave_doublings": 40,
+      "nearest_note_A440": "C#3",
+      "cents_from_note": 24,
+      "epistemic": "[EMPIRICAL period] + [COMPUTATIONAL octave transposition] + [SYMBOLIC/INTERPRETIVE planetary-tone attribution]",
+      "source": "Tony cosmicOctaveEngine.ts ORBITAL_PERIODS + calculateProfile (Cousto formula f=(1/period_s)*2^n, target >=128Hz); values computed 2026-12-18, not hand-copied"
+    }
+  ],
+  "greek_seven_vowels_omega_high": [
+    {
+      "planet": "Moon",
+      "vowel": "Alpha (A)",
+      "modern_note": "E",
+      "day": "Monday",
+      "source": "Opsopaus Planetary Spheres chart, pp.19-21 (md Page 24-26)"
+    },
+    {
+      "planet": "Mercury",
+      "vowel": "Epsilon (E)",
+      "modern_note": "F",
+      "day": "Wednesday",
+      "source": "Opsopaus pp.19-21"
+    },
+    {
+      "planet": "Venus",
+      "vowel": "Eta (Ê)",
+      "modern_note": "G",
+      "day": "Friday",
+      "source": "Opsopaus pp.19-21"
+    },
+    {
+      "planet": "Sun",
+      "vowel": "Iota (I)",
+      "modern_note": "a",
+      "day": "Sunday",
+      "source": "Opsopaus pp.19-21"
+    },
+    {
+      "planet": "Mars",
+      "vowel": "Omicron (O)",
+      "modern_note": "b",
+      "day": "Tuesday",
+      "source": "Opsopaus pp.19-21"
+    },
+    {
+      "planet": "Jupiter",
+      "vowel": "Upsilon (U)",
+      "modern_note": "c",
+      "day": "Thursday",
+      "source": "Opsopaus pp.19-21"
+    },
+    {
+      "planet": "Saturn",
+      "vowel": "Omega (Ô)",
+      "modern_note": "d",
+      "day": "Saturday",
+      "source": "Opsopaus pp.19-21"
+    }
+  ],
+  "greek_vowel_notes": {
+    "epistemic": "[HISTORICAL / PRIMARY LINEAGE] attribution via Aristides Quintilianus II.13/III.25 as cited by Opsopaus; [SYMBOLIC] planet mapping. Relative pitch, not absolute Hz - modern notes conventional (Opsopaus p.20 n.1). Alpha-high rival arrangement exists (p.21 n.15-16), preserved not collapsed. Pythagorean ratios: octave 2:1, fifth 3:2, fourth 4:3, tone 9:8, semitone remainder 256:243 (p.22)."
+  },
+  "elemental_tetrachord": [
+    {
+      "vowel": "Epsilon",
+      "pitch": "A",
+      "element": "Earth",
+      "quality": "Dry",
+      "season": "Autumn",
+      "direction": "West"
+    },
+    {
+      "vowel": "Alpha",
+      "pitch": "B",
+      "element": "Water",
+      "quality": "Cool",
+      "season": "Winter",
+      "direction": "North"
+    },
+    {
+      "vowel": "Eta",
+      "pitch": "C",
+      "element": "Air",
+      "quality": "Moist",
+      "season": "Spring",
+      "direction": "East"
+    },
+    {
+      "vowel": "Omega",
+      "pitch": "D",
+      "element": "Fire",
+      "quality": "Warm",
+      "season": "Summer",
+      "direction": "South"
+    }
+  ],
+  "elemental_tetrachord_source": "Opsopaus Elemental Tetrachord table p.9 (md Page 14); semitone between Water and Air",
+  "goldman_elemental_tones": [
+    {
+      "element": "Earth",
+      "tone": "Uh (as in up)"
+    },
+    {
+      "element": "Water",
+      "tone": "Ooo (as in you)"
+    },
+    {
+      "element": "Fire",
+      "tone": "Rah (as in raw)"
+    },
+    {
+      "element": "Air",
+      "tone": "Ah (as in father)"
+    },
+    {
+      "element": "Ether",
+      "tone": "whispered breath, no pronounced tone"
+    }
+  ],
+  "goldman_source": "Sound Healing for Beginners pp.180-181; authors' own system, labelled as such [RITUAL/PRACTICE], conflicts with Greek tetrachord preserved",
+  "chakra_bija_solfeggio": [
+    {
+      "chakra": "Muladhara",
+      "element": "Earth",
+      "bija": "LAM",
+      "color": "red",
+      "solfeggio_hz_symbolic": 396,
+      "planet_tony_engine": "Saturn",
+      "vowel_tony_engine": "U",
+      "mudra_pranic_engine": "Prithvi",
+      "mudra_chakra114_engine": "Prithvi"
+    },
+    {
+      "chakra": "Svadhisthana",
+      "element": "Water",
+      "bija": "VAM",
+      "color": "orange",
+      "solfeggio_hz_symbolic": 417,
+      "planet_tony_engine": "Moon",
+      "vowel_tony_engine": "O",
+      "mudra_pranic_engine": "Shakti",
+      "mudra_chakra114_engine": "Varuna"
+    },
+    {
+      "chakra": "Manipura",
+      "element": "Fire",
+      "bija": "RAM",
+      "color": "yellow",
+      "solfeggio_hz_symbolic": 528,
+      "planet_tony_engine": "Sun",
+      "vowel_tony_engine": "A",
+      "mudra_pranic_engine": "Matangi",
+      "mudra_chakra114_engine": "Agni"
+    },
+    {
+      "chakra": "Anahata",
+      "element": "Air",
+      "bija": "YAM",
+      "color": "green (pink variant noted)",
+      "solfeggio_hz_symbolic": 639,
+      "planet_tony_engine": "Venus",
+      "vowel_tony_engine": "E",
+      "mudra_pranic_engine": "Padma",
+      "mudra_chakra114_engine": "Lotus"
+    },
+    {
+      "chakra": "Vishuddha",
+      "element": "Ether",
+      "bija": "HAM",
+      "color": "blue",
+      "solfeggio_hz_symbolic": 741,
+      "planet_tony_engine": "Mercury",
+      "vowel_tony_engine": "I",
+      "mudra_pranic_engine": "Akash",
+      "mudra_chakra114_engine": "Akash"
+    },
+    {
+      "chakra": "Ajna",
+      "element": "Light/Mind",
+      "bija": "OM",
+      "color": "indigo",
+      "solfeggio_hz_symbolic": 852,
+      "planet_tony_engine": "Jupiter",
+      "vowel_tony_engine": "MM nasal hum",
+      "mudra_pranic_engine": "Hakini",
+      "mudra_chakra114_engine": "Hakini"
+    },
+    {
+      "chakra": "Sahasrara",
+      "element": "Beyond elements",
+      "bija": "OM (Baalkadmon) / Silence-Visarga (tantric engine) / AH-OM (chakra114)",
+      "color": "violet",
+      "solfeggio_hz_symbolic": 963,
+      "planet_tony_engine": "Kether/Primum Mobile",
+      "vowel_tony_engine": "NG",
+      "mudra_pranic_engine": "Uttarabodhi",
+      "mudra_chakra114_engine": "Mahamayuri"
+    }
+  ],
+  "chakra_sources": "Bija/element/color: Baalkadmon Chakra Mantra Magick pp.7-15 + Tony tantric_chakra_kundalini_engine CHAKRA_MATRIX (agree except crown). Solfeggio Hz/planet/vowel/mudra: Tony chakra_114_engine MAJOR_CHAKRA_MATRIX + chakraMeridianEngine (Hz agree). EPISTEMIC WARNING: solfeggio Hz are [SYMBOLIC/INTERPRETIVE] modern attributions, not empirical chakra measurements; do not present as physics. Mudra conflicts pranic vs chakra114 preserved.",
+  "mantra_counts": [
+    {
+      "count": 108,
+      "meaning": "one mala round; minimum daily recommendation",
+      "source": "Baalkadmon p.32-ish (md lines 447-450); Tony tantric engine step_3: repeat bija 108 cycles"
+    },
+    {
+      "count": 1080,
+      "meaning": "10 rounds of 108, siddhi threshold claim",
+      "source": "Baalkadmon md line 450 [RITUAL claim]"
+    },
+    {
+      "count": "1000-10000",
+      "meaning": "single-sitting intensification range; 10000 = mastery claim",
+      "source": "Baalkadmon md lines 441-447 [RITUAL claim, not empirical]"
+    },
+    {
+      "count": 9,
+      "meaning": "galdr/rune work in multiples of nine (example Wynn nine days)",
+      "source": "Galdr Verbal Rune Magic md line 230"
+    },
+    {
+      "count": "9/27/108",
+      "meaning": "app Mantra/Galdr counter presets already live",
+      "source": "existing studio"
+    }
+  ],
+  "finger_element_indian": [
+    {
+      "finger": "Thumb (Angushtha)",
+      "element": "Fire (Agni)"
+    },
+    {
+      "finger": "Index (Tarjani)",
+      "element": "Air (Vayu)"
+    },
+    {
+      "finger": "Middle (Madhya)",
+      "element": "Ether/Space (Akasha)"
+    },
+    {
+      "finger": "Ring (Anamika)",
+      "element": "Earth (Prithivi)"
+    },
+    {
+      "finger": "Little (Kanishthika)",
+      "element": "Water (Apas)"
+    }
+  ],
+  "finger_element_chinese_rival": [
+    {
+      "finger": "Thumb",
+      "element": "Earth"
+    },
+    {
+      "finger": "Index",
+      "element": "Metal"
+    },
+    {
+      "finger": "Middle",
+      "element": "Fire"
+    },
+    {
+      "finger": "Ring",
+      "element": "Wood"
+    },
+    {
+      "finger": "Little",
+      "element": "Water"
+    }
+  ],
+  "finger_sources": "Indian: Carroll Mudras of India appendix table (md end) + Yoga Tattva Mudra Vijnana ch.1. Chinese Wu-xing rival: Carroll ch.1 (Earth/thumb, Metal/index, Water/little, Wood/ring, Fire/middle). CONFLICT on thumb/index/middle/ring preserved; only little=Water agrees. Mudra operations (Carroll ch.1): thumb-to-finger-base strengthens element, covering finger sedates, tip-to-tip balances [RITUAL/PRACTICE]. ~250 mudra headings / 422 page markers in Carroll - full catalogue extraction queued.",
+  "breath_ratios": [
+    {
+      "name": "Box / square 8-4-8-4 example",
+      "pattern": "exhale 8, hold-out 4, inhale 8, hold-in 4 counts",
+      "source": "Pranayama handbook md lines 1741-1748"
+    },
+    {
+      "name": "Vishama Vritti",
+      "pattern": "1:2 inhale:exhale",
+      "source": "Pranayama handbook TOC + md line 1803"
+    },
+    {
+      "name": "Equal 3-3-3 example",
+      "pattern": "inhale 3, hold 3, exhale 3 Om-counts, 5-15 min",
+      "source": "Pranayama handbook md lines 2584-2597"
+    },
+    {
+      "name": "Safety",
+      "pattern": "moderation, stop on lightheadedness, avoid counts beyond comfort; acid-base caution",
+      "source": "Pranayama handbook md lines 620,1823,2319 [EMPIRICAL safety]"
+    }
+  ],
+  "empirical_acoustics": [
+    {
+      "fact": "Human hearing approx 20-20000 Hz; below 16Hz / above 20000Hz inaudible",
+      "source": "Goldman md lines 976-992 [EMPIRICAL]"
+    },
+    {
+      "fact": "Octave = frequency doubling; overtones integer multiples of fundamental",
+      "source": "Goldman md lines 1095,1195-1198 [EMPIRICAL/COMPUTATIONAL]"
+    },
+    {
+      "fact": "Binaural beat = carrier +/- beat/2 per ear (Tony engine implementation)",
+      "source": "cosmicOctaveEngine.ts startBinauralBeat [COMPUTATIONAL]; therapeutic claims [SPECULATIVE]"
+    }
+  ],
+  "tools_fed": [
+    "Planetary Tone Player (cosmic octave, computed Hz + Greek vowel + note, epistemic split)",
+    "Seven Vowels Chant Sequencer (Omega-high vs Alpha-high toggle)",
+    "Elemental Tone Pad (Greek tetrachord vs Goldman rival)",
+    "Chakra Sonic Session v2 (bija+mudra conflict picker+108 counter, solfeggio labelled symbolic)",
+    "Finger-Element Mudra Builder (Indian vs Chinese toggle, strengthen/sedate/balance ops)",
+    "Breath Pacer ratios (box, 1:2, equal) with safety",
+    "Galdr nine-count counter"
+  ]
+}

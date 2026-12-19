@@ -1,0 +1,1565 @@
+{
+ "cluster": "O geomancy deep-dive",
+ "date": "2026-12-19",
+ "sources": [
+  {
+   "name": "Agrippa, Of Geomancy (Turner 1655)",
+   "drive_id": "1fjIziCK_PLUzWjqLKq9HunA9SxfAOHfL",
+   "format": "md",
+   "chars": 60888,
+   "epistemic": [
+    "HISTORICAL"
+   ]
+  },
+  {
+   "name": "Farrell, Notes on Geomancy (2009)",
+   "drive_id": "1IGK30eg7DvzcvrTUcq8AlcuCEEWV7VV3",
+   "format": "md",
+   "chars": 160696,
+   "note": "geomancy final_nick farrell.md (158628 chars) is same text minus back-matter ads; counted once",
+   "epistemic": [
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "name": "Webster, Geomancy for Beginners",
+   "drive_id": "1_VZGWh3dCRsLAm-F5VJlTZN8Ium8WTr6",
+   "format": "md",
+   "chars": 280314,
+   "note": "OCR systematically renders Carcer as 'Career'",
+   "epistemic": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "name": "Gerald Cremonensis, Astronomical Geomancy",
+   "drive_id": "1RgCF4n-7lK6MljgbZX8Vh6wnWJb9c3md",
+   "format": "md",
+   "chars": 39884,
+   "epistemic": [
+    "HISTORICAL"
+   ]
+  },
+  {
+   "name": "Greer, Art and Practice of Geomancy (2009)",
+   "drive_id": "1A2ZhPee8HvdMCFaoHccHgYzTLVXJ-7-9",
+   "format": "pdf 258pp 4181881B, pdftotext OCR",
+   "chars": 429985,
+   "epistemic": [
+    "HISTORICAL",
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "name": "Greer, Geomancer's Handbook (1999-2006)",
+   "drive_id": "18mZy0yMXXx_v33YlkWJEHwNCQ7fpB6lI",
+   "format": "pdf 123pp 2249023B, pdftotext OCR",
+   "chars": 205272,
+   "note": "earlier same-author version; figure scheme corroborates Art, not counted as independent witness",
+   "epistemic": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "name": "Hartmann, Principles of Astrological Geomancy",
+   "drive_id": "1zUASe47Yv_7-EmWYycvnE3rbua6D_Gun",
+   "format": "pdf 150pp 2061891B",
+   "chars": 3178,
+   "status": "BLOCKER OCR-queue: scanned, no text layer; both .md editions are 2992-char Google Books front page only",
+   "epistemic": [
+    "HISTORICAL"
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "figure": "Puer",
+   "dots_fire_air_water_earth": [
+    1,
+    1,
+    2,
+    1
+   ],
+   "dot_total": 5,
+   "parity": "odd",
+   "greer_art": {
+    "keyword": "Energy",
+    "quality": "Mobile",
+    "planet": "Mars",
+    "sign": "Aries",
+    "outer_element": "Fire",
+    "inner_element": "Air",
+    "strengthened_house": 1,
+    "weakened_house": 7,
+    "anatomy": "head",
+    "provenance": "Greer Art and Practice of Geomancy, figure entries pp.39-63 (PDF OCR)",
+    "epistemic": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   "webster": {
+    "element": "Fire",
+    "sign": "Aries",
+    "planet": "Mars",
+    "month": "March",
+    "day": "Monday",
+    "valence": "positive",
+    "provenance": "Webster Geomancy for Beginners, figure entries (md pp.30-47); valence tags ch.4",
+    "epistemic": [
+     "SYMBOLIC"
+    ]
+   },
+   "farrell": {
+    "planet": "Mars",
+    "element": "Fire",
+    "sign": "Aries",
+    "tarot_trump": "Emperor",
+    "provenance": "Farrell Notes on Geomancy, attributions pp.22-46",
+    "epistemic": [
+     "SYMBOLIC",
+     "SPECULATIVE"
+    ]
+   },
+   "agrippa": {
+    "planet": "Mars (benevolent)",
+    "sign_planetary_house": "Aries*",
+    "sign_alternate_distribution": "Scorpio",
+    "triplicity_sign_derived": "Fire",
+    "triplicity_planet_nature_preferred": "Fire",
+    "triplicity_vulgar": "Air",
+    "provenance": "Agrippa Of Geomancy (Turner 1655) pp.2-4",
+    "epistemic": [
+     "HISTORICAL",
+     "SYMBOLIC"
+    ]
+   },
+   "cremonensis_ascendant_sign": "Gemini",
+   "cluster_J": {
+    "planet": "Mars",
+    "element": "Air",
+    "planet_verdict": "CONFIRMED",
+    "element_verdict": "= Greer inner element"
+   },
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "figure": "Amissio",
+   "dots_fire_air_water_earth": [
+    1,
+    2,
+    1,
+    2
+   ],
+   "dot_total": 6,
+   "parity": "even",
+   "greer_art": {
+    "keyword": "Loss",
+    "quality": "Mobile",
+    "planet": "Venus",
+    "sign": "Taurus",
+    "outer_element": "Earth",
+    "inner_element": "Fire",
+    "strengthened_house": 2,
+    "weakened_house": 8,
+    "anatomy": "neck/throat",
+    "provenance": "Greer Art and Practice of Geomancy, figure entries pp.39-63 (PDF OCR)",
+    "epistemic": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   "webster": {
+    "element": "Earth",
+    "sign": "Taurus",
+    "planet": "Venus",
+    "month": "September",
+    "day": "Friday",
+    "valence": "negative",
+    "provenance": "Webster Geomancy for Beginners, figure entries (md pp.30-47); valence tags ch.4",
+    "epistemic": [
+     "SYMBOLIC"
+    ]
+   },
+   "farrell": {
+    "planet": "Venus",
+    "element": "Earth",
+    "sign": "Taurus",
+    "tarot_trump": null,
+    "provenance": "Farrell Notes on Geomancy, attributions pp.22-46",
+    "epistemic": [
+     "SYMBOLIC",
+     "SPECULATIVE"
+    ]
+   },
+   "agrippa": {
+    "planet": "Venus (retrograde/combust)",
+    "sign_planetary_house": "Libra",
+    "sign_alternate_distribution": "Sagittarius",
+    "triplicity_sign_derived": "Air",
+    "triplicity_planet_nature_preferred": "Fire",
+    "triplicity_vulgar": "Fire",
+    "provenance": "Agrippa Of Geomancy (Turner 1655) pp.2-4",
+    "epistemic": [
+     "HISTORICAL",
+     "SYMBOLIC"
+    ]
+   },
+   "cremonensis_ascendant_sign": "Scorpio",
+   "cluster_J": {
+    "planet": "Venus",
+    "element": "Fire",
+    "planet_verdict": "CONFIRMED",
+    "element_verdict": "= Greer inner element"
+   },
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "figure": "Albus",
+   "dots_fire_air_water_earth": [
+    2,
+    2,
+    1,
+    2
+   ],
+   "dot_total": 7,
+   "parity": "odd",
+   "greer_art": {
+    "keyword": "Peace",
+    "quality": "Stable",
+    "planet": "Mercury",
+    "sign": "Gemini",
+    "outer_element": "Air",
+    "inner_element": "Water",
+    "strengthened_house": 3,
+    "weakened_house": 9,
+    "anatomy": "shoulders/lungs",
+    "provenance": "Greer Art and Practice of Geomancy, figure entries pp.39-63 (PDF OCR)",
+    "epistemic": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   "webster": {
+    "element": "Air",
+    "sign": "Gemini",
+    "planet": "Mercury",
+    "month": "June",
+    "day": "Wednesday",
+    "valence": "neutral",
+    "provenance": "Webster Geomancy for Beginners, figure entries (md pp.30-47); valence tags ch.4",
+    "epistemic": [
+     "SYMBOLIC"
+    ]
+   },
+   "farrell": {
+    "planet": "Mercury",
+    "element": "Air",
+    "sign": "Gemini",
+    "tarot_trump": "Lovers",
+    "provenance": "Farrell Notes on Geomancy, attributions pp.22-46",
+    "epistemic": [
+     "SYMBOLIC",
+     "SPECULATIVE"
+    ]
+   },
+   "agrippa": {
+    "planet": "Mercury",
+    "sign_planetary_house": "Gemini",
+    "sign_alternate_distribution": "Leo",
+    "triplicity_sign_derived": "Air",
+    "triplicity_planet_nature_preferred": "Earth",
+    "triplicity_vulgar": "Water",
+    "provenance": "Agrippa Of Geomancy (Turner 1655) pp.2-4",
+    "epistemic": [
+     "HISTORICAL",
+     "SYMBOLIC"
+    ]
+   },
+   "cremonensis_ascendant_sign": "Cancer",
+   "cluster_J": {
+    "planet": "Mercury",
+    "element": "Water",
+    "planet_verdict": "CONFIRMED",
+    "element_verdict": "= Greer inner element"
+   },
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "figure": "Populus",
+   "dots_fire_air_water_earth": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "dot_total": 8,
+   "parity": "even",
+   "greer_art": {
+    "keyword": "Stability",
+    "quality": "Stable",
+    "planet": "Moon",
+    "sign": "Cancer",
+    "outer_element": "Water",
+    "inner_element": "Water",
+    "strengthened_house": 4,
+    "weakened_house": 10,
+    "anatomy": "breasts/midriff",
+    "provenance": "Greer Art and Practice of Geomancy, figure entries pp.39-63 (PDF OCR)",
+    "epistemic": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   "webster": {
+    "element": "Water",
+    "sign": "Cancer",
+    "planet": "Moon",
+    "month": "December",
+    "day": "Monday",
+    "valence": "neutral",
+    "provenance": "Webster Geomancy for Beginners, figure entries (md pp.30-47); valence tags ch.4",
+    "epistemic": [
+     "SYMBOLIC"
+    ]
+   },
+   "farrell": {
+    "planet": "Moon",
+    "element": "Water",
+    "sign": "Cancer",
+    "tarot_trump": "Chariot",
+    "provenance": "Farrell Notes on Geomancy, attributions pp.22-46",
+    "epistemic": [
+     "SYMBOLIC",
+     "SPECULATIVE"
+    ]
+   },
+   "agrippa": {
+    "planet": "Moon (full/waning)",
+    "sign_planetary_house": "Cancer",
+    "sign_alternate_distribution": "Aquarius",
+    "triplicity_sign_derived": "Water",
+    "triplicity_planet_nature_preferred": "Water",
+    "triplicity_vulgar": "Water",
+    "provenance": "Agrippa Of Geomancy (Turner 1655) pp.2-4",
+    "epistemic": [
+     "HISTORICAL",
+     "SYMBOLIC"
+    ]
+   },
+   "cremonensis_ascendant_sign": "Capricorn",
+   "cluster_J": {
+    "planet": "Moon",
+    "element": "Water",
+    "planet_verdict": "CONFIRMED",
+    "element_verdict": "= Greer inner element"
+   },
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "figure": "Fortuna Major",
+   "dots_fire_air_water_earth": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "dot_total": 6,
+   "parity": "even",
+   "greer_art": {
+    "keyword": "Power",
+    "quality": "Stable",
+    "planet": "Sun",
+    "sign": "Leo",
+    "outer_element": "Fire",
+    "inner_element": "Earth",
+    "strengthened_house": 5,
+    "weakened_house": 11,
+    "anatomy": "heart/chest",
+    "provenance": "Greer Art and Practice of Geomancy, figure entries pp.39-63 (PDF OCR)",
+    "epistemic": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   "webster": {
+    "element": "Fire",
+    "sign": "Leo",
+    "planet": "Sun",
+    "month": "January",
+    "day": "Sunday",
+    "valence": "positive",
+    "provenance": "Webster Geomancy for Beginners, figure entries (md pp.30-47); valence tags ch.4",
+    "epistemic": [
+     "SYMBOLIC"
+    ]
+   },
+   "farrell": {
+    "planet": "Sun",
+    "element": "Fire",
+    "sign": "Leo",
+    "tarot_trump": "Sun",
+    "provenance": "Farrell Notes on Geomancy, attributions pp.22-46",
+    "epistemic": [
+     "SYMBOLIC",
+     "SPECULATIVE"
+    ]
+   },
+   "agrippa": {
+    "planet": "Sun (diurnal/in dignities)",
+    "sign_planetary_house": "Leo",
+    "sign_alternate_distribution": "Taurus",
+    "triplicity_sign_derived": "Fire",
+    "triplicity_planet_nature_preferred": "Fire",
+    "triplicity_vulgar": "Earth",
+    "provenance": "Agrippa Of Geomancy (Turner 1655) pp.2-4",
+    "epistemic": [
+     "HISTORICAL",
+     "SYMBOLIC"
+    ]
+   },
+   "cremonensis_ascendant_sign": "Aquarius",
+   "cluster_J": {
+    "planet": "Sun",
+    "element": "Earth",
+    "planet_verdict": "CONFIRMED",
+    "element_verdict": "= Greer inner element"
+   },
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "figure": "Conjunctio",
+   "dots_fire_air_water_earth": [
+    2,
+    1,
+    1,
+    2
+   ],
+   "dot_total": 6,
+   "parity": "even",
+   "greer_art": {
+    "keyword": "Interaction",
+    "quality": "Mobile",
+    "planet": "Mercury",
+    "sign": "Virgo",
+    "outer_element": "Earth",
+    "inner_element": "Air",
+    "strengthened_house": 6,
+    "weakened_house": 12,
+    "anatomy": "intestines/belly",
+    "provenance": "Greer Art and Practice of Geomancy, figure entries pp.39-63 (PDF OCR)",
+    "epistemic": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   "webster": {
+    "element": "Earth",
+    "sign": "Virgo",
+    "planet": "Mercury",
+    "month": "August",
+    "day": "Wednesday",
+    "valence": "neutral",
+    "provenance": "Webster Geomancy for Beginners, figure entries (md pp.30-47); valence tags ch.4",
+    "epistemic": [
+     "SYMBOLIC"
+    ]
+   },
+   "farrell": {
+    "planet": "Mercury",
+    "element": "Earth",
+    "sign": "Virgo",
+    "tarot_trump": "Hermit",
+    "provenance": "Farrell Notes on Geomancy, attributions pp.22-46",
+    "epistemic": [
+     "SYMBOLIC",
+     "SPECULATIVE"
+    ]
+   },
+   "agrippa": {
+    "planet": "Mercury (more fortunate)",
+    "sign_planetary_house": "Virgo",
+    "sign_alternate_distribution": "Libra",
+    "triplicity_sign_derived": "Earth",
+    "triplicity_planet_nature_preferred": "Air",
+    "triplicity_vulgar": "Air",
+    "provenance": "Agrippa Of Geomancy (Turner 1655) pp.2-4",
+    "epistemic": [
+     "HISTORICAL",
+     "SYMBOLIC"
+    ]
+   },
+   "cremonensis_ascendant_sign": "Virgo",
+   "cluster_J": {
+    "planet": "Mercury",
+    "element": "Air",
+    "planet_verdict": "CONFIRMED",
+    "element_verdict": "= Greer inner element"
+   },
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "figure": "Puella",
+   "dots_fire_air_water_earth": [
+    1,
+    2,
+    1,
+    1
+   ],
+   "dot_total": 5,
+   "parity": "odd",
+   "greer_art": {
+    "keyword": "Harmony",
+    "quality": "Stable",
+    "planet": "Venus",
+    "sign": "Libra",
+    "outer_element": "Air",
+    "inner_element": "Water",
+    "strengthened_house": 7,
+    "weakened_house": 1,
+    "anatomy": "kidneys/lower back",
+    "provenance": "Greer Art and Practice of Geomancy, figure entries pp.39-63 (PDF OCR)",
+    "epistemic": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   "webster": {
+    "element": "Air",
+    "sign": "Libra",
+    "planet": "Venus",
+    "month": "September",
+    "day": "Wednesday",
+    "valence": "positive",
+    "provenance": "Webster Geomancy for Beginners, figure entries (md pp.30-47); valence tags ch.4",
+    "epistemic": [
+     "SYMBOLIC"
+    ]
+   },
+   "farrell": {
+    "planet": "Venus",
+    "element": "Earth+Air",
+    "sign": "Libra",
+    "tarot_trump": "Justice",
+    "provenance": "Farrell Notes on Geomancy, attributions pp.22-46",
+    "epistemic": [
+     "SYMBOLIC",
+     "SPECULATIVE"
+    ]
+   },
+   "agrippa": {
+    "planet": "Venus (fortunate)",
+    "sign_planetary_house": "Taurus",
+    "sign_alternate_distribution": "Cancer",
+    "triplicity_sign_derived": "Earth",
+    "triplicity_planet_nature_preferred": "Air",
+    "triplicity_vulgar": "Water",
+    "provenance": "Agrippa Of Geomancy (Turner 1655) pp.2-4",
+    "epistemic": [
+     "HISTORICAL",
+     "SYMBOLIC"
+    ]
+   },
+   "cremonensis_ascendant_sign": "Libra",
+   "cluster_J": {
+    "planet": "Venus",
+    "element": "Water",
+    "planet_verdict": "CONFIRMED",
+    "element_verdict": "= Greer inner element"
+   },
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "figure": "Rubeus",
+   "dots_fire_air_water_earth": [
+    2,
+    1,
+    2,
+    2
+   ],
+   "dot_total": 7,
+   "parity": "odd",
+   "greer_art": {
+    "keyword": "Passion",
+    "quality": "Mobile",
+    "planet": "Mars",
+    "sign": "Scorpio",
+    "outer_element": "Water",
+    "inner_element": "Air",
+    "strengthened_house": 8,
+    "weakened_house": 2,
+    "anatomy": "genitals/reproductive",
+    "provenance": "Greer Art and Practice of Geomancy, figure entries pp.39-63 (PDF OCR)",
+    "epistemic": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   "webster": {
+    "element": "Water",
+    "sign": "Scorpio",
+    "planet": "Mars",
+    "month": "March",
+    "day": "Tuesday",
+    "valence": "negative",
+    "provenance": "Webster Geomancy for Beginners, figure entries (md pp.30-47); valence tags ch.4",
+    "epistemic": [
+     "SYMBOLIC"
+    ]
+   },
+   "farrell": {
+    "planet": "Mars",
+    "element": "Fire",
+    "sign": "Scorpio",
+    "tarot_trump": "Death",
+    "provenance": "Farrell Notes on Geomancy, attributions pp.22-46",
+    "epistemic": [
+     "SYMBOLIC",
+     "SPECULATIVE"
+    ]
+   },
+   "agrippa": {
+    "planet": "Mars (malevolent)",
+    "sign_planetary_house": "Scorpio",
+    "sign_alternate_distribution": "Cancer",
+    "triplicity_sign_derived": "Water",
+    "triplicity_planet_nature_preferred": "Fire",
+    "triplicity_vulgar": "Fire",
+    "provenance": "Agrippa Of Geomancy (Turner 1655) pp.2-4",
+    "epistemic": [
+     "HISTORICAL",
+     "SYMBOLIC"
+    ]
+   },
+   "cremonensis_ascendant_sign": "Gemini",
+   "cluster_J": {
+    "planet": "Mars",
+    "element": "Air",
+    "planet_verdict": "CONFIRMED",
+    "element_verdict": "= Greer inner element"
+   },
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "figure": "Acquisitio",
+   "dots_fire_air_water_earth": [
+    2,
+    1,
+    2,
+    1
+   ],
+   "dot_total": 6,
+   "parity": "even",
+   "greer_art": {
+    "keyword": "Gain",
+    "quality": "Stable",
+    "planet": "Jupiter",
+    "sign": "Sagittarius",
+    "outer_element": "Fire",
+    "inner_element": "Air",
+    "strengthened_house": 9,
+    "weakened_house": 3,
+    "anatomy": "hips/thighs",
+    "provenance": "Greer Art and Practice of Geomancy, figure entries pp.39-63 (PDF OCR)",
+    "epistemic": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   "webster": {
+    "element": "Fire",
+    "sign": "Sagittarius",
+    "planet": "Jupiter",
+    "month": "March",
+    "day": "Thursday",
+    "valence": "positive",
+    "provenance": "Webster Geomancy for Beginners, figure entries (md pp.30-47); valence tags ch.4",
+    "epistemic": [
+     "SYMBOLIC"
+    ]
+   },
+   "farrell": {
+    "planet": "Jupiter",
+    "element": "Fire",
+    "sign": "Sagittarius",
+    "tarot_trump": "Temperance",
+    "provenance": "Farrell Notes on Geomancy, attributions pp.22-46",
+    "epistemic": [
+     "SYMBOLIC",
+     "SPECULATIVE"
+    ]
+   },
+   "agrippa": {
+    "planet": "Jupiter (greater)",
+    "sign_planetary_house": "Pisces",
+    "sign_alternate_distribution": "Aries",
+    "triplicity_sign_derived": "Water",
+    "triplicity_planet_nature_preferred": "Water",
+    "triplicity_vulgar": "Air",
+    "provenance": "Agrippa Of Geomancy (Turner 1655) pp.2-4",
+    "epistemic": [
+     "HISTORICAL",
+     "SYMBOLIC"
+    ]
+   },
+   "cremonensis_ascendant_sign": "Aries",
+   "cluster_J": {
+    "planet": "Jupiter",
+    "element": "Air",
+    "planet_verdict": "CONFIRMED",
+    "element_verdict": "= Greer inner element"
+   },
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "figure": "Carcer",
+   "dots_fire_air_water_earth": [
+    1,
+    2,
+    2,
+    1
+   ],
+   "dot_total": 6,
+   "parity": "even",
+   "greer_art": {
+    "keyword": "Isolation",
+    "quality": "Stable",
+    "planet": "Saturn",
+    "sign": "Capricorn",
+    "outer_element": "Earth",
+    "inner_element": "Earth",
+    "strengthened_house": 10,
+    "weakened_house": 4,
+    "anatomy": "knees/lower legs",
+    "provenance": "Greer Art and Practice of Geomancy, figure entries pp.39-63 (PDF OCR)",
+    "epistemic": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   "webster": {
+    "element": "Earth",
+    "sign": "Capricorn",
+    "planet": "Saturn",
+    "month": "February",
+    "day": "Saturday",
+    "valence": "negative",
+    "provenance": "Webster Geomancy for Beginners, figure entries (md pp.30-47); valence tags ch.4",
+    "epistemic": [
+     "SYMBOLIC"
+    ]
+   },
+   "farrell": {
+    "planet": "Saturn",
+    "element": "Earth",
+    "sign": "Capricorn",
+    "tarot_trump": "Devil",
+    "provenance": "Farrell Notes on Geomancy, attributions pp.22-46",
+    "epistemic": [
+     "SYMBOLIC",
+     "SPECULATIVE"
+    ]
+   },
+   "agrippa": {
+    "planet": "Saturn (greater detriment)",
+    "sign_planetary_house": "Capricorn",
+    "sign_alternate_distribution": "Pisces",
+    "triplicity_sign_derived": "Earth",
+    "triplicity_planet_nature_preferred": "Earth",
+    "triplicity_vulgar": "Earth",
+    "provenance": "Agrippa Of Geomancy (Turner 1655) pp.2-4",
+    "epistemic": [
+     "HISTORICAL",
+     "SYMBOLIC"
+    ]
+   },
+   "cremonensis_ascendant_sign": "Pisces",
+   "cluster_J": {
+    "planet": "Saturn",
+    "element": "Earth",
+    "planet_verdict": "CONFIRMED",
+    "element_verdict": "= Greer inner element"
+   },
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "figure": "Tristitia",
+   "dots_fire_air_water_earth": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "dot_total": 7,
+   "parity": "odd",
+   "greer_art": {
+    "keyword": "Sorrow",
+    "quality": "Stable",
+    "planet": "Saturn",
+    "sign": "Aquarius",
+    "outer_element": "Air",
+    "inner_element": "Earth",
+    "strengthened_house": 11,
+    "weakened_house": 5,
+    "anatomy": "ankles",
+    "provenance": "Greer Art and Practice of Geomancy, figure entries pp.39-63 (PDF OCR)",
+    "epistemic": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   "webster": {
+    "element": "Air",
+    "sign": "Aquarius",
+    "planet": "Saturn",
+    "month": "October",
+    "day": "Saturday",
+    "valence": "negative",
+    "provenance": "Webster Geomancy for Beginners, figure entries (md pp.30-47); valence tags ch.4",
+    "epistemic": [
+     "SYMBOLIC"
+    ]
+   },
+   "farrell": {
+    "planet": "Saturn",
+    "element": "Earth",
+    "sign": "Scorpio",
+    "tarot_trump": "Death",
+    "provenance": "Farrell Notes on Geomancy, attributions pp.22-46",
+    "epistemic": [
+     "SYMBOLIC",
+     "SPECULATIVE"
+    ]
+   },
+   "agrippa": {
+    "planet": "Saturn",
+    "sign_planetary_house": "Aquarius",
+    "sign_alternate_distribution": "Sagittarius",
+    "triplicity_sign_derived": "Air",
+    "triplicity_planet_nature_preferred": "Earth",
+    "triplicity_vulgar": "Earth",
+    "provenance": "Agrippa Of Geomancy (Turner 1655) pp.2-4",
+    "epistemic": [
+     "HISTORICAL",
+     "SYMBOLIC"
+    ]
+   },
+   "cremonensis_ascendant_sign": "Scorpio",
+   "cluster_J": {
+    "planet": "Saturn",
+    "element": "Earth",
+    "planet_verdict": "CONFIRMED",
+    "element_verdict": "= Greer inner element"
+   },
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "figure": "Laetitia",
+   "dots_fire_air_water_earth": [
+    1,
+    2,
+    2,
+    2
+   ],
+   "dot_total": 7,
+   "parity": "odd",
+   "greer_art": {
+    "keyword": "Joy",
+    "quality": "Mobile",
+    "planet": "Jupiter",
+    "sign": "Pisces",
+    "outer_element": "Water",
+    "inner_element": "Fire",
+    "strengthened_house": 12,
+    "weakened_house": 6,
+    "anatomy": "feet",
+    "provenance": "Greer Art and Practice of Geomancy, figure entries pp.39-63 (PDF OCR)",
+    "epistemic": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   "webster": {
+    "element": "Water",
+    "sign": "Pisces",
+    "planet": "Jupiter",
+    "month": "April",
+    "day": "Thursday",
+    "valence": "positive",
+    "provenance": "Webster Geomancy for Beginners, figure entries (md pp.30-47); valence tags ch.4",
+    "epistemic": [
+     "SYMBOLIC"
+    ]
+   },
+   "farrell": {
+    "planet": "Jupiter",
+    "element": "Water",
+    "sign": "Pisces",
+    "tarot_trump": "Moon",
+    "provenance": "Farrell Notes on Geomancy, attributions pp.22-46",
+    "epistemic": [
+     "SYMBOLIC",
+     "SPECULATIVE"
+    ]
+   },
+   "agrippa": {
+    "planet": "Jupiter (lesser)",
+    "sign_planetary_house": "Sagittarius",
+    "sign_alternate_distribution": "Gemini",
+    "triplicity_sign_derived": "Fire",
+    "triplicity_planet_nature_preferred": "Air",
+    "triplicity_vulgar": "Air",
+    "provenance": "Agrippa Of Geomancy (Turner 1655) pp.2-4",
+    "epistemic": [
+     "HISTORICAL",
+     "SYMBOLIC"
+    ]
+   },
+   "cremonensis_ascendant_sign": "Taurus",
+   "cluster_J": {
+    "planet": "Jupiter",
+    "element": "Air",
+    "planet_verdict": "CONFIRMED",
+    "element_verdict": "= Agrippa vulgar triplicity only; neither Greer inner nor outer"
+   },
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "figure": "Cauda Draconis",
+   "dots_fire_air_water_earth": [
+    1,
+    1,
+    1,
+    2
+   ],
+   "dot_total": 5,
+   "parity": "odd",
+   "greer_art": {
+    "keyword": "Ending",
+    "quality": "Mobile",
+    "planet": "South Node",
+    "sign": "Sagittarius",
+    "outer_element": "Fire",
+    "inner_element": "Fire",
+    "strengthened_house": 9,
+    "weakened_house": 3,
+    "anatomy": "left arm",
+    "provenance": "Greer Art and Practice of Geomancy, figure entries pp.39-63 (PDF OCR)",
+    "epistemic": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   "webster": {
+    "element": "Fire",
+    "sign": "Sagittarius",
+    "planet": "South Node",
+    "month": "November",
+    "day": "Saturday",
+    "valence": "negative",
+    "provenance": "Webster Geomancy for Beginners, figure entries (md pp.30-47); valence tags ch.4",
+    "epistemic": [
+     "SYMBOLIC"
+    ]
+   },
+   "farrell": {
+    "planet": "Saturn+Mars",
+    "element": "Fire",
+    "sign": "Scorpio",
+    "tarot_trump": "Tower+Death",
+    "provenance": "Farrell Notes on Geomancy, attributions pp.22-46",
+    "epistemic": [
+     "SYMBOLIC",
+     "SPECULATIVE"
+    ]
+   },
+   "agrippa": {
+    "planet": "own nature (Dragon tail)",
+    "sign_planetary_house": "Scorpio",
+    "sign_alternate_distribution": "Capricorn",
+    "triplicity_sign_derived": "Water",
+    "triplicity_planet_nature_preferred": "Water",
+    "triplicity_vulgar": "Fire",
+    "provenance": "Agrippa Of Geomancy (Turner 1655) pp.2-4",
+    "epistemic": [
+     "HISTORICAL",
+     "SYMBOLIC"
+    ]
+   },
+   "cremonensis_ascendant_sign": "Sagittarius",
+   "cluster_J": {
+    "planet": "South Node",
+    "element": "Fire",
+    "planet_verdict": "CONFIRMED",
+    "element_verdict": "= Greer inner element"
+   },
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "figure": "Caput Draconis",
+   "dots_fire_air_water_earth": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "dot_total": 5,
+   "parity": "odd",
+   "greer_art": {
+    "keyword": "Beginning",
+    "quality": "Stable",
+    "planet": "North Node",
+    "sign": "Virgo",
+    "outer_element": "Earth",
+    "inner_element": "Earth",
+    "strengthened_house": 6,
+    "weakened_house": 12,
+    "anatomy": "right arm",
+    "provenance": "Greer Art and Practice of Geomancy, figure entries pp.39-63 (PDF OCR)",
+    "epistemic": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   "webster": {
+    "element": "Earth",
+    "sign": "Virgo",
+    "planet": "Venus+Jupiter",
+    "month": "August",
+    "day": "Saturday",
+    "valence": "positive",
+    "provenance": "Webster Geomancy for Beginners, figure entries (md pp.30-47); valence tags ch.4",
+    "epistemic": [
+     "SYMBOLIC"
+    ]
+   },
+   "farrell": {
+    "planet": "Jupiter+Venus",
+    "element": "Earth",
+    "sign": null,
+    "tarot_trump": "Devil",
+    "provenance": "Farrell Notes on Geomancy, attributions pp.22-46",
+    "epistemic": [
+     "SYMBOLIC",
+     "SPECULATIVE"
+    ]
+   },
+   "agrippa": {
+    "planet": "own nature (Dragon head)",
+    "sign_planetary_house": "Capricorn",
+    "sign_alternate_distribution": "Libra",
+    "triplicity_sign_derived": "Earth",
+    "triplicity_planet_nature_preferred": "Earth",
+    "triplicity_vulgar": "Earth",
+    "provenance": "Agrippa Of Geomancy (Turner 1655) pp.2-4",
+    "epistemic": [
+     "HISTORICAL",
+     "SYMBOLIC"
+    ]
+   },
+   "cremonensis_ascendant_sign": "Virgo",
+   "cluster_J": {
+    "planet": "North Node",
+    "element": "Earth",
+    "planet_verdict": "CONFIRMED",
+    "element_verdict": "= Greer inner element"
+   },
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "figure": "Fortuna Minor",
+   "dots_fire_air_water_earth": [
+    1,
+    1,
+    2,
+    2
+   ],
+   "dot_total": 6,
+   "parity": "even",
+   "greer_art": {
+    "keyword": "Swiftness",
+    "quality": "Mobile",
+    "planet": "Sun",
+    "sign": "Leo",
+    "outer_element": "Air",
+    "inner_element": "Fire",
+    "strengthened_house": 5,
+    "weakened_house": 11,
+    "anatomy": "spine",
+    "provenance": "Greer Art and Practice of Geomancy, figure entries pp.39-63 (PDF OCR)",
+    "epistemic": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   "webster": {
+    "element": "Fire",
+    "sign": "Leo",
+    "planet": "Sun",
+    "month": "April",
+    "day": "Sunday",
+    "valence": "positive",
+    "provenance": "Webster Geomancy for Beginners, figure entries (md pp.30-47); valence tags ch.4",
+    "epistemic": [
+     "SYMBOLIC"
+    ]
+   },
+   "farrell": {
+    "planet": "Sun",
+    "element": "Fire",
+    "sign": "Leo",
+    "tarot_trump": "Strength",
+    "provenance": "Farrell Notes on Geomancy, attributions pp.22-46",
+    "epistemic": [
+     "SYMBOLIC",
+     "SPECULATIVE"
+    ]
+   },
+   "agrippa": {
+    "planet": "Sun (nocturnal/lesser dignities)",
+    "sign_planetary_house": "Leo",
+    "sign_alternate_distribution": "Taurus",
+    "triplicity_sign_derived": "Fire",
+    "triplicity_planet_nature_preferred": "Air",
+    "triplicity_vulgar": "Fire",
+    "provenance": "Agrippa Of Geomancy (Turner 1655) pp.2-4",
+    "epistemic": [
+     "HISTORICAL",
+     "SYMBOLIC"
+    ]
+   },
+   "cremonensis_ascendant_sign": "Taurus",
+   "cluster_J": {
+    "planet": "Sun",
+    "element": "Air",
+    "planet_verdict": "CONFIRMED",
+    "element_verdict": "= Greer outer element, NOT inner"
+   },
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "figure": "Via",
+   "dots_fire_air_water_earth": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "dot_total": 4,
+   "parity": "even",
+   "greer_art": {
+    "keyword": "Change",
+    "quality": "Mobile",
+    "planet": "Moon",
+    "sign": "Cancer",
+    "outer_element": "Water",
+    "inner_element": "Water",
+    "strengthened_house": 4,
+    "weakened_house": 10,
+    "anatomy": "stomach",
+    "provenance": "Greer Art and Practice of Geomancy, figure entries pp.39-63 (PDF OCR)",
+    "epistemic": [
+     "SYMBOLIC",
+     "HISTORICAL"
+    ]
+   },
+   "webster": {
+    "element": "Water",
+    "sign": "Cancer",
+    "planet": "Moon",
+    "month": "July",
+    "day": "Monday",
+    "valence": "neutral",
+    "provenance": "Webster Geomancy for Beginners, figure entries (md pp.30-47); valence tags ch.4",
+    "epistemic": [
+     "SYMBOLIC"
+    ]
+   },
+   "farrell": {
+    "planet": "Moon",
+    "element": "Water",
+    "sign": "Cancer",
+    "tarot_trump": "Moon",
+    "provenance": "Farrell Notes on Geomancy, attributions pp.22-46",
+    "epistemic": [
+     "SYMBOLIC",
+     "SPECULATIVE"
+    ]
+   },
+   "agrippa": {
+    "planet": "Moon (waxing)",
+    "sign_planetary_house": "Cancer",
+    "sign_alternate_distribution": "Virgo",
+    "triplicity_sign_derived": "Water",
+    "triplicity_planet_nature_preferred": "Water",
+    "triplicity_vulgar": "Water",
+    "provenance": "Agrippa Of Geomancy (Turner 1655) pp.2-4",
+    "epistemic": [
+     "HISTORICAL",
+     "SYMBOLIC"
+    ]
+   },
+   "cremonensis_ascendant_sign": "Leo",
+   "cluster_J": {
+    "planet": "Moon",
+    "element": "Water",
+    "planet_verdict": "CONFIRMED",
+    "element_verdict": "= Greer inner element"
+   },
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  }
+ ],
+ "agrippa_triplicity_schemes": {
+  "sign_derived_uneven_4_4_3_5": {
+   "Fire": [
+    "Puer",
+    "Fortuna Major",
+    "Fortuna Minor",
+    "Laetitia"
+   ],
+   "Earth": [
+    "Puella",
+    "Conjunctio",
+    "Carcer",
+    "Caput Draconis"
+   ],
+   "Air": [
+    "Albus",
+    "Amissio",
+    "Tristitia"
+   ],
+   "Water": [
+    "Via",
+    "Populus",
+    "Rubeus",
+    "Cauda Draconis",
+    "Acquisitio"
+   ]
+  },
+  "planet_nature_preferred_by_agrippa": {
+   "Fire": [
+    "Fortuna Major",
+    "Rubeus",
+    "Puer",
+    "Amissio"
+   ],
+   "Air": [
+    "Fortuna Minor",
+    "Puella",
+    "Laetitia",
+    "Conjunctio"
+   ],
+   "Water": [
+    "Acquisitio",
+    "Cauda Draconis",
+    "Via",
+    "Populus"
+   ],
+   "Earth": [
+    "Carcer",
+    "Tristitia",
+    "Albus",
+    "Caput Draconis"
+   ]
+  },
+  "vulgar": {
+   "Fire": [
+    "Cauda Draconis",
+    "Fortuna Minor",
+    "Amissio",
+    "Rubeus"
+   ],
+   "Air": [
+    "Acquisitio",
+    "Laetitia",
+    "Puer",
+    "Conjunctio"
+   ],
+   "Water": [
+    "Populus",
+    "Via",
+    "Albus",
+    "Puella"
+   ],
+   "Earth": [
+    "Caput Draconis",
+    "Fortuna Major",
+    "Carcer",
+    "Tristitia"
+   ]
+  },
+  "provenance": "Agrippa pp.3-4",
+  "epistemic": [
+   "HISTORICAL",
+   "SYMBOLIC"
+  ]
+ },
+ "houses_greer_art": [
+  [
+   1,
+   "querent/personality"
+  ],
+  [
+   2,
+   "money, movable property, theft (not real estate=4, speculation=5)"
+  ],
+  [
+   3,
+   "siblings, neighbors, journeys <200mi, school, news/rumors"
+  ],
+  [
+   4,
+   "land, building, relocation, underground/hidden, father, end of matter"
+  ],
+  [
+   5,
+   "children/pregnancy, sexuality (not marriage=7), parties, food/clothing, letters/books, rain/fishing"
+  ],
+  [
+   6,
+   "employees/service, other practitioners, pets/small livestock, illness/injury"
+  ],
+  [
+   7,
+   "spouse/love/marriage, partnerships, conflict/competition, known enemies, thieves, physician (medical)"
+  ],
+  [
+   8,
+   "death, spirits, querent's magic, absent persons, loans owed to querent"
+  ],
+  [
+   9,
+   "long journeys >200mi/voyages, religion, higher ed, arts, dreams, divination/occult philosophy"
+  ],
+  [
+   10,
+   "career, reputation, authority, mother, politics, weather, medical treatment"
+  ],
+  [
+   11,
+   "friends, help, hopes/wishes, annual crops, undisclosed question"
+  ],
+  [
+   12,
+   "restrictions, debts, imprisonment, secrets, unknown enemies, harmful magic by others, large/wild animals"
+  ]
+ ],
+ "houses_variants": [
+  {
+   "source": "Webster pp.102-105",
+   "diffs": "2=self-esteem/values; 4=home/family/ancestry + conclusion; 5=love/romance/speculation/creativity; 6=employment/health; 8=support/insurance/sex/surgery/death/occult; 11=friends/groups/hopes; 12=subconscious/secrets/secret enemies",
+   "epistemic": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "source": "Cremonensis, Questions of houses 2-12",
+   "topics": {
+    "2": "substance/riches",
+    "3": "brethren count",
+    "4": "stay vs leave land/city/house",
+    "6": "sick recover or die (+sign body-part table)",
+    "7": "theft recovery",
+    "8": "manner of death",
+    "9": "long journeys",
+    "10": "honour/benefit from king/bishop/lord",
+    "11": "when to set ship to sea (+wind signs)",
+    "12": "imprisonment"
+   },
+   "epistemic": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ]
+  }
+ ],
+ "shield_rules": [
+  {
+   "rule": "4 Mothers from 16 parity rows; Daughters = transpose (heads/necks/bodies/feet of Mothers); Nieces = XOR/addition pairs (M1+M2,M3+M4,D1+D2,D3+D4); Witnesses = N1+N2,N3+N4; Judge = W+W; optional 16th Reconciler = Judge+First Mother (Greer/Webster/Farrell)",
+   "epistemic": [
+    "COMPUTATIONAL",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "rule": "Judge parity: even dot total always; only 8 possible Judges = Acquisitio,Amissio,Carcer,Conjunctio,Fortuna Major,Fortuna Minor,Populus,Via (Webster explicit; matches cluster J engine 2^16 test)",
+   "epistemic": [
+    "COMPUTATIONAL"
+   ]
+  },
+  {
+   "rule": "House placement A sequential: M1-4,D1-4,N1-4 -> houses 1-12 in creation order (Greer both, Webster basic, Agrippa main text)",
+   "epistemic": [
+    "HISTORICAL"
+   ]
+  },
+  {
+   "rule": "House placement B Farrell/GD angular: figures 1-12 -> houses 10,1,4,7,11,2,5,8,12,3,6,9 (Farrell p.48)",
+   "epistemic": [
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "rule": "House placement C Webster 'Agrippa' triplicity: M->1,10,7,4; D->2,11,8,5; Nieces in 3,6,9,12 each derived from Mother+Daughter in same elemental triangle (1-5-9 Fire,2-6-10 Earth,3-7-11 Air,4-8-12 Water); Agrippa footnote alternate cadent method 9=1+5 etc. corroborates family",
+   "epistemic": [
+    "HISTORICAL",
+    "COMPUTATIONAL"
+   ]
+  },
+  {
+   "rule": "Cremonensis rival engine: no Witnesses/Judge; 1 figure -> Ascendant sign; then 4 point-lines per planet+nodes, count mod 12 -> planet's house; judge as horary astrology (lords, aspects, dignity)",
+   "epistemic": [
+    "HISTORICAL",
+    "COMPUTATIONAL"
+   ]
+  },
+  {
+   "rule": "Stop rule: Rubeus or Cauda Draconis in 1st house -> abort/destroy chart, wait >=2h (Greer, as tradition to discuss); Farrell GD: Carcer in 1st (4th figure) or Cauda in 1st -> destroy/stop",
+   "epistemic": [
+    "RITUAL",
+    "SYMBOLIC"
+   ]
+  }
+ ],
+ "interpretation_rules": [
+  {
+   "rule": "Modes of perfection (Greer): occupation=same figure in querent+quesited houses; conjunction=significators in adjacent houses; mutation=both significators pass to neighbouring houses; translation=third figure adjacent to both significator houses",
+   "epistemic": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "rule": "Company (Greer/Webster): paired houses (1-2,3-4,5-6,7-8,9-10,11-12): simple=same figure, demi-simple=same planet, compound=opposite figures, capitular=same Fire line",
+   "epistemic": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "rule": "Opposite pairs (Webster/Greer): FMaj/FMin, Via/Populus, Puella/Puer, Acquisitio/Amissio, Conjunctio/Carcer, Tristitia/Laetitia, Albus/Rubeus, Caput/Cauda (= bitwise complement)",
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "rule": "Projection of points/Index (Greer): count single dots in first 12 figures, subtract 12 repeatedly (0->12) = hidden-factor house",
+   "epistemic": [
+    "COMPUTATIONAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "rule": "Witness/Judge valence (Webster): positive Judges Acquisitio/FMaj/FMin, negative Amissio/Carcer, neutral Populus/Via/Conjunctio; full 64 Witness-pair combination table ch.4 (not transcribed: prose)",
+   "epistemic": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "rule": "Figure-in-12-houses tables exist in Webster (16x12) and Farrell appendix (Agrippa-derived, 16x12) - schema recorded, prose not copied",
+   "epistemic": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  }
+ ],
+ "timing_rules": [
+  {
+   "rule": "Greer: geomantic hours - act/work magic in hour of favourable figure, ideally on ruling planet's day; no numeric when-formula in sources read",
+   "epistemic": [
+    "RITUAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "rule": "Webster: per-figure month+day table (in figures[].webster) as timing correspondences; no duration formula",
+   "epistemic": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "rule": "Farrell/Agrippa/Cremonensis: no timing/duration formula found (Cremonensis 11th-house ship/wind signs only)",
+   "epistemic": [
+    "HISTORICAL"
+   ]
+  }
+ ],
+ "conflicts": [
+  "Sign scheme: Greer/Farrell/Webster-entry = zodiac-order (Amissio Taurus,Puella Libra,Acquisitio Sagittarius,Laetitia Pisces,Caput Virgo,Cauda Sagittarius) vs Agrippa planetary-house (Puella Taurus,Amissio Libra,Acquisitio Pisces,Laetitia Sagittarius,Caput Capricorn,Cauda Scorpio) vs Agrippa alternate distribution vs Cremonensis Ascendant table - 4 rival schemes, all preserved",
+  "Element: Greer inner vs Greer outer (=Webster element except Fortuna Minor Fire) vs Farrell (=Webster except Rubeus Fire, Puella Earth+Air) vs Agrippa 3 triplicities - no single element field is safe; app must store scheme-tagged elements",
+  "Caput/Cauda planet: North/South Node (Greer, cluster J) vs Jupiter+Venus / Saturn+Mars (Farrell, Webster Caput; GD genii Hismael/Kedemel, Zazel/Bartzabel in Webster)",
+  "Farrell Tristitia sign Scorpio (vs Aquarius everywhere else) - likely Farrell/GD idiosyncrasy or error; his own p.49 conversion table says Aquarius, internal conflict",
+  "Farrell p.49 conversion table omits signs for Fortuna Major/Populus in OCR layout; entries pp.25/33 give Leo/Cancer",
+  "House placement: sequential vs Farrell GD angular vs Webster-Agrippa triplicity (3 schemes)",
+  "Stop-rule trigger figure: Rubeus/Cauda (Greer) vs Carcer/Cauda (Farrell GD)",
+  "Webster month/day anomalies: Puer Monday (Mars), Puella Wednesday, Populus December vs Via July (both Cancer/Moon) - recorded as-is, do not normalize",
+  "Agrippa p.3 text 'Puella and Rubeus...Scorpio' with editor footnote correcting to Puer/Rubeus, Puer=Aries"
+ ],
+ "cluster_J_verdict": "Planet column CONFIRMED 14/16 outright, Caput/Cauda confirmed in Greer scheme with GD rival preserved. Element column = Greer INNER element for 14/16; Fortuna Minor listed Air = outer (inner Fire), Laetitia listed Air = Agrippa vulgar triplicity only (inner Fire, outer Water). Recommend app relabel J element as inner_element and correct those two, keeping vulgar/outer as rival fields."
+}
