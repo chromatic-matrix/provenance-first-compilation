@@ -1,0 +1,1725 @@
+{
+ "corpus_scan": {
+  "cluster": "Z I Ching / Tao",
+  "date": "2026-12-19",
+  "index_items": 117706,
+  "keyword_hits": {
+   "i ching": 2,
+   "yijing": 3,
+   "yi king": 2,
+   "taoist": 12,
+   "taoism": 4,
+   "feng shui": 4,
+   "neidan": 5,
+   "hexagram": 7,
+   "trigram": 2,
+   "dao": 26,
+   "chinese": 34,
+   "tao (word)": 26,
+   "legge": 2,
+   "komjathy": 13,
+   "wang liping": 5,
+   "bagua": 0,
+   "pa kua": 0,
+   "wuxing": 0,
+   "five phase": 0,
+   "five element": 0,
+   "tao te": 0,
+   "laozi/lao tzu/zhuangzi": 0,
+   "book of changes": 0
+  },
+  "union_items": 129,
+  "book_format_items": 85,
+  "unique_titles_deduped": 47,
+  "sources_read": [
+   "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "CHINESE MAGIC - The Pristine Yi King_ The Pure Wisdom Of Ancient China -- by Louis T_ Culling.md",
+   "Bernardo - YiJing Dictionary.md",
+   "Crowley - Tao.md",
+   "(Taoism) Chia, Mantak - Healing Light of the Tao.md",
+   "Lu K'uan Yu - Taoist Yoga - Alchemy and Immortality_text.md",
+   "Daoist Meditation - Louis Komjathy.md",
+   "Daoist Internal Mastery by Wang Liping.md",
+   "FOR BEGINNERS - Feng Shui For Beginners_ Successful Living by Design.md",
+   "FENG SHUI - Classical feng shui for health, beauty & longevity.md",
+   "The Tao of Craft Fu Talismans and Casting Sigils in the  Benebell Wen.md",
+   "Daoist Alchemy in the West The Esoteric Paradigms.md",
+   "A Comprehensive Guide to Chinese Medicine by Ping-Chung Leung.md",
+   "ASTROLOGY - Chinese Astrology - Donna Stellhorn.md",
+   "Tao Magic.md",
+   "Daoist-Magical-Incantations-Hand-Seals-And-Star-Stepping.md",
+   "NUMEROLODY - Chinese numerology _ the way to prosperity & fulfillment -- Webster, Richard.md"
+  ],
+  "sources_read_count": 17,
+  "extends": "Pass 8 i_ching_hexagram_engine.py structure note (yarrow probabilities, trigram decomposition) and cluster W qigong schemas — Z adds book-content tables (trigram attributes, bagua/wuxing/feng-shui schemas, casting math, neidan stage labels, Tao Te Ching 81-chapter structure); qigong schemas not duplicated",
+  "remainder": "~30 unique titles unmined incl. Legge Texts of Taoism epub x2, Komjathy scripture PDFs x10, Wang Liping Alchemy vols 1-3 PDF, Tao of Celestial Foxes vols 1-3, Opening the Dragon Gate, Taoist Shaman, Daoist Dietetics, Chia Tao Yin, Barefoot Doctor Tao of Manifestation, Giles Musings epub, Wu Cosmic Orbit Qigong epub (W queue), Enochian hexagram docx x2 (false-positive keyword), Crowley Liber Trigrammaton (not I Ching), Root of Chinese Qigong (mined in W). Figure-tracing queue: Wen tables 1.5-1.11 + bagua figs, Earlier Heaven direction table, Lo Shu numeric grid, Culling Table 1, Crowley trigram plate, McElroy coin/card glyph tables.",
+  "rules": "Structured facts only; no copyrighted prose; hexagram/chapter names as structured data; private/signing files skipped (none in hit set opened)"
+ },
+ "records": [
+  {
+   "type": "trigram",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "md pp.26-29 (book pp.263-266)",
+   "tags": [
+    "MATHEMATICAL",
+    "SYMBOLIC"
+   ],
+   "name": "Qian",
+   "natural_symbol": "Heaven",
+   "lines_bottom_to_top": "111",
+   "line_count_yang": 3,
+   "family_member": "father",
+   "body_part": "head",
+   "season": "autumn (Bernardo) / late autumn (Classical glossary)",
+   "color_bernardo": "deep red",
+   "later_heaven_direction": "NW",
+   "action_keyword": "rules; strength",
+   "complement_note": "Complement (all lines flipped) is the opposite trigram in Earlier Heaven pairing (Wen md p.59: Heaven across from Earth)."
+  },
+  {
+   "type": "trigram",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "md pp.26-29 (book pp.263-266)",
+   "tags": [
+    "MATHEMATICAL",
+    "SYMBOLIC"
+   ],
+   "name": "Kun",
+   "natural_symbol": "Earth",
+   "lines_bottom_to_top": "000",
+   "line_count_yang": 0,
+   "family_member": "mother",
+   "body_part": "belly",
+   "season": "summer (Bernardo) / late summer (Classical)",
+   "color_bernardo": "yellow",
+   "later_heaven_direction": "SW",
+   "action_keyword": "serves, nourishes",
+   "complement_note": "Complement (all lines flipped) is the opposite trigram in Earlier Heaven pairing (Wen md p.59: Heaven across from Earth)."
+  },
+  {
+   "type": "trigram",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "md pp.26-29 (book pp.263-266)",
+   "tags": [
+    "MATHEMATICAL",
+    "SYMBOLIC"
+   ],
+   "name": "Zhen",
+   "natural_symbol": "Thunder",
+   "lines_bottom_to_top": "100",
+   "line_count_yang": 1,
+   "family_member": "eldest son",
+   "body_part": "feet",
+   "season": "spring, dawn",
+   "color_bernardo": "dark yellow; violet-blue and yellow; dark and pale (multiple, Bernardo)",
+   "later_heaven_direction": "E",
+   "action_keyword": "arouses, shakes",
+   "complement_note": "Complement (all lines flipped) is the opposite trigram in Earlier Heaven pairing (Wen md p.59: Heaven across from Earth)."
+  },
+  {
+   "type": "trigram",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "md pp.26-29 (book pp.263-266)",
+   "tags": [
+    "MATHEMATICAL",
+    "SYMBOLIC"
+   ],
+   "name": "Kan",
+   "natural_symbol": "Water",
+   "lines_bottom_to_top": "010",
+   "line_count_yang": 1,
+   "family_member": "middle son",
+   "body_part": "ears",
+   "season": "winter / mid-winter (Classical)",
+   "color_bernardo": "red (Bernardo p.28, as printed)",
+   "later_heaven_direction": "N",
+   "action_keyword": "moistens",
+   "complement_note": "Complement (all lines flipped) is the opposite trigram in Earlier Heaven pairing (Wen md p.59: Heaven across from Earth)."
+  },
+  {
+   "type": "trigram",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "md pp.26-29 (book pp.263-266)",
+   "tags": [
+    "MATHEMATICAL",
+    "SYMBOLIC"
+   ],
+   "name": "Gen",
+   "natural_symbol": "Mountain",
+   "lines_bottom_to_top": "001",
+   "line_count_yang": 1,
+   "family_member": "youngest son",
+   "body_part": "hands/fingers/nose",
+   "season": "winter (Bernardo) / early spring (Classical)",
+   "color_bernardo": "not stated in Bernardo entry",
+   "later_heaven_direction": "NE (Classical/Feng Shui Beginners) vs SE (Bernardo, as printed)",
+   "action_keyword": "stops, keeps in place",
+   "complement_note": "Complement (all lines flipped) is the opposite trigram in Earlier Heaven pairing (Wen md p.59: Heaven across from Earth)."
+  },
+  {
+   "type": "trigram",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "md pp.26-29 (book pp.263-266)",
+   "tags": [
+    "MATHEMATICAL",
+    "SYMBOLIC"
+   ],
+   "name": "Xun",
+   "natural_symbol": "Wind/Wood",
+   "lines_bottom_to_top": "011",
+   "line_count_yang": 2,
+   "family_member": "eldest daughter",
+   "body_part": "thighs",
+   "season": "spring",
+   "color_bernardo": "white",
+   "later_heaven_direction": "SE",
+   "action_keyword": "scatters (seed)",
+   "complement_note": "Complement (all lines flipped) is the opposite trigram in Earlier Heaven pairing (Wen md p.59: Heaven across from Earth)."
+  },
+  {
+   "type": "trigram",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "md pp.26-29 (book pp.263-266)",
+   "tags": [
+    "MATHEMATICAL",
+    "SYMBOLIC"
+   ],
+   "name": "Li",
+   "natural_symbol": "Fire",
+   "lines_bottom_to_top": "101",
+   "line_count_yang": 2,
+   "family_member": "middle daughter",
+   "body_part": "eyes",
+   "season": "summer / full summer (Classical)",
+   "color_bernardo": "not stated in Bernardo entry",
+   "later_heaven_direction": "S",
+   "action_keyword": "warms and dries",
+   "complement_note": "Complement (all lines flipped) is the opposite trigram in Earlier Heaven pairing (Wen md p.59: Heaven across from Earth)."
+  },
+  {
+   "type": "trigram",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "md pp.26-29 (book pp.263-266)",
+   "tags": [
+    "MATHEMATICAL",
+    "SYMBOLIC"
+   ],
+   "name": "Dui",
+   "natural_symbol": "Lake",
+   "lines_bottom_to_top": "110",
+   "line_count_yang": 2,
+   "family_member": "youngest daughter",
+   "body_part": "mouth/tongue",
+   "season": "mid-autumn, evening",
+   "color_bernardo": "not stated in Bernardo entry",
+   "later_heaven_direction": "W",
+   "action_keyword": "brings joy",
+   "complement_note": "Complement (all lines flipped) is the opposite trigram in Earlier Heaven pairing (Wen md p.59: Heaven across from Earth)."
+  },
+  {
+   "type": "trigram_system",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "md p.26",
+   "tags": [
+    "MATHEMATICAL",
+    "HISTORICAL"
+   ],
+   "rule": "8 trigrams = 2^3 broken/whole line combinations; hexagram = lower+upper trigram, 8x8=64",
+   "caveat": "Bernardo: no proof trigrams preceded hexagrams; may have been abstracted between ZhouYi text and Ten Wings."
+  },
+  {
+   "type": "trigram_system",
+   "source": "CHINESE MAGIC - The Pristine Yi King_ The Pure Wisdom Of Ancient China -- by Louis T_ Culling.md",
+   "page": "md pp.41-46 (book pp.23-28)",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "scheme": "Culling Fu-Hsi numbering: 1 Khien (Qian), 2 Air/Wind (Xun), 3 Sun (Li), 4 Mountain (Gen), 5 Water/Lake-pleasure (Dui), 6 Moon/Water-gorge (Kan), 7 Fire/Thunder (Zhen), 8 Khwan (Kun) — reconstructed from his numbered discussion; his Table 1 (md p.43) is figure/OCR-garbled, verify by figure tracing",
+   "claim": "King Wan presented trigrams opposite to Fu-Hsi pattern (Culling); upper trigram = controlling/superior factor, lower = carrying-out factor (md pp.48-50)",
+   "agreement_claim": "Culling claims trigram-pair deduction agrees with King Wan meanings in 35/64, <half in 12, diverges in 15 (md p.47) — his own count, SPECULATIVE, not independently verified"
+  },
+  {
+   "type": "trigram_system",
+   "source": "Crowley - Tao.md",
+   "page": "md p.8",
+   "tags": [
+    "SYMBOLIC"
+   ],
+   "scheme": "Crowley Tao Teh King frontispiece trigram plate labels (FIRE/Chen, HEAVEN/Ch'ien, WATER/Tui, AIR/Sun, SUN/Li, EARTH/Ken, MOON/K'an, EARTH/K'un) do not match standard name-symbol pairing as OCR'd — figure/OCR verification queued, do not ingest labels as-is"
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 1,
+   "modern_name": "Taking Action",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 2,
+   "modern_name": "Being Receptive",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 3,
+   "modern_name": "Getting Started",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 4,
+   "modern_name": "Acting Rashly",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 5,
+   "modern_name": "Planning Action",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 6,
+   "modern_name": "Resolving Conflict",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 7,
+   "modern_name": "Rallying Others",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 8,
+   "modern_name": "Coming Together",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 9,
+   "modern_name": "Taking Small Steps",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 10,
+   "modern_name": "Walking Softly",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 11,
+   "modern_name": "Working Together",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 12,
+   "modern_name": "Falling Apart",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 13,
+   "modern_name": "Getting Along",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 14,
+   "modern_name": "Having What It Takes",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 15,
+   "modern_name": "Being Modest",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 16,
+   "modern_name": "Building Enthusiasm",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 17,
+   "modern_name": "Adapting to the Times",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 18,
+   "modern_name": "Correcting Mistakes",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 19,
+   "modern_name": "Making Progress",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 20,
+   "modern_name": "Inspecting Progress",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 21,
+   "modern_name": "Enforcing the Rules",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 22,
+   "modern_name": "Seeing Beyond the Surface",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 23,
+   "modern_name": "Tumbling Down",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 24,
+   "modern_name": "Turning the Corner",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 25,
+   "modern_name": "Living with Purpose",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 26,
+   "modern_name": "Controlling Yourself",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 27,
+   "modern_name": "Nurturing Yourself and Others",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 28,
+   "modern_name": "Shifting the Burden",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 29,
+   "modern_name": "Responding to Challenges",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 30,
+   "modern_name": "Setting an Example",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 31,
+   "modern_name": "Taking Direction",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 32,
+   "modern_name": "Maintaining Progress",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 33,
+   "modern_name": "Stepping Back",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 34,
+   "modern_name": "Restraining Impulsiveness",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 35,
+   "modern_name": "Seizing the Moment",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 36,
+   "modern_name": "Surviving Dark Times",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 37,
+   "modern_name": "Establishing Order",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 38,
+   "modern_name": "Resolving Tensions",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 39,
+   "modern_name": "Encountering Obstacles",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 40,
+   "modern_name": "Maintaining Effort",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 41,
+   "modern_name": "Accepting Limits",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 42,
+   "modern_name": "Transcending Limits",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 43,
+   "modern_name": "Pursuing the Best Course",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 44,
+   "modern_name": "Resisting Weakness",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 45,
+   "modern_name": "Building Community",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 46,
+   "modern_name": "Pushing Upward",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 47,
+   "modern_name": "Dealing with Weariness",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 48,
+   "modern_name": "Tapping Potential",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 49,
+   "modern_name": "Transforming Yourself",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 50,
+   "modern_name": "Embracing Your Calling",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 51,
+   "modern_name": "Handling a Crisis",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 52,
+   "modern_name": "Being in the Moment",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 53,
+   "modern_name": "Taking Things Slowly",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 54,
+   "modern_name": "Managing Relationships",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 55,
+   "modern_name": "Having It All",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 56,
+   "modern_name": "Crossing Unfamiliar Territory",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 57,
+   "modern_name": "Exerting Subtle Influence",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 58,
+   "modern_name": "Interacting with Others",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 59,
+   "modern_name": "Achieving Unity",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 60,
+   "modern_name": "Setting Limits",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 61,
+   "modern_name": "Influencing Others",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 62,
+   "modern_name": "Dealing with Tradition",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 63,
+   "modern_name": "Coasting Along",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_name_mcelroy",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.9-12 (Contents)",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "king_wen_number": 64,
+   "modern_name": "Reaching the Goal",
+   "note": "McElroy modern renaming in King Wen chapter order; author states book is neither translation nor paraphrase (md p.13). Traditional Chinese names not extracted from this source."
+  },
+  {
+   "type": "hexagram_order",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "md pp.6-7, 26",
+   "tags": [
+    "HISTORICAL"
+   ],
+   "scheme": "King Wen / ZhouYi order: 64 chapters, ordering unchanged since Han Dynasty (Bernardo); Judgment attributed to King Wen, line texts to Duke of Zhou, Ten Wings added later by Confucian school",
+   "rival_orders": "Earlier Heaven (Fu Xi) trigram arrangement vs Later Heaven (King Wen) arrangement are rival trigram orders, not hexagram sequences; no Mawangdui hexagram sequence extracted in this wave (Mawangdui mentioned only in bibliography/Q&A); Culling argues King Wan names should be 'corrected' for 15+ hexagrams from trigram pairs (md pp.47-48) — rival naming scheme, SPECULATIVE"
+  },
+  {
+   "type": "hexagram_structure",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "md p.32 (book p.271)",
+   "tags": [
+    "HISTORICAL",
+    "MATHEMATICAL"
+   ],
+   "concordance_schema": "Location code = hexagram.line: .0 Judgment, .1-.6 lines, .7 all-lines-change comment (hexagrams 1 and 2 only), .X Image",
+   "four_virtues": "Yuan/Heng/Li/Zhen keywords; all four in Judgment of hexagrams 1,2(modified),3,17,19,25,49; one or more in 50 hexagrams (md p.30)"
+  },
+  {
+   "type": "casting_method",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.28-32",
+   "tags": [
+    "MATHEMATICAL",
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "method": "three coins, six tosses, build bottom line first",
+   "probabilities_derived": {
+    "old_yang_changing": {
+     "coin": "3 of one face",
+     "p": "1/8 = 2/16"
+    },
+    "young_yin_stable": {
+     "coin": "2+1 split (majority face A)",
+     "p": "3/8 = 6/16"
+    },
+    "young_yang_stable": {
+     "coin": "2+1 split (majority face B)",
+     "p": "3/8 = 6/16"
+    },
+    "old_yin_changing": {
+     "coin": "3 of other face",
+     "p": "1/8 = 2/16"
+    }
+   },
+   "derivation": "Binomial(3, 1/2): counts 1-3-3-1 over 8. Which face counts as yang varies by convention and McElroy's glyph table (md p.32) is OCR-garbled, so face-to-polarity assignment is NOT verified from this md; probabilities are symmetric under the swap.",
+   "history_claim": "Coin method popular from 12th-13th c. (McElroy md p.28); changing-line frequency differs from yarrow"
+  },
+  {
+   "type": "casting_method",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.27-30",
+   "tags": [
+    "MATHEMATICAL",
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "method": "yarrow sticks (50 sticks, foot-long bundles) and Karcher 16-token / McElroy 16-card equivalent",
+   "token_counts": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "probabilities_derived": {
+    "old_yin_changing": "1/16",
+    "old_yang_changing": "3/16",
+    "young_yang_stable": "5/16",
+    "young_yin_stable": "7/16"
+   },
+   "derivation": "Token counts 1+3+5+7=16 stated md p.29 as replicating yarrow odds; assignment of counts to line types follows the standard yarrow distribution (changing yang twice as likely as changing yin, opposite asymmetry to coins where both are 2/16). McElroy card-count table glyphs (md p.30) OCR-garbled — assignment flagged for figure verification.",
+   "contrast": "Coins: changing lines total 4/16, symmetric. Yarrow: changing lines total 4/16, asymmetric 3:1 yang:yin. Same total change rate, different polarity bias — MATH."
+  },
+  {
+   "type": "line_change_rule",
+   "source": "FOR BEGINNERS - I Ching for Beginners_ A Modern Interpretation of the -- McElroy, Mark.md",
+   "page": "md pp.22-25, 32-34",
+   "tags": [
+    "MATHEMATICAL",
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "rule": "Changing (old) lines flip polarity to form secondary hexagram; stable (young) lines carry over. Read primary, then changing-line commentaries (primary only), then secondary. No changing lines = no secondary hexagram.",
+   "example": "Hexagram 12 with lines 4,5,6 changing -> secondary Hexagram 2 (md pp.24-25)"
+  },
+  {
+   "type": "wuxing_phase",
+   "source": "ASTROLOGY - Chinese Astrology - Donna Stellhorn.md",
+   "page": "md pp.20-21; direction Feng Shui Beginners md pp.42-43; quality Leung md p.74",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "phase": "Wood",
+   "color": "green",
+   "season": "spring",
+   "direction": "E",
+   "planet": "Jupiter",
+   "shape": "tall/slender",
+   "emotion": "anger",
+   "quality_leung": "germination, growth, flourishing",
+   "yin_yang_variants": "Each phase splits yin/yang -> 10 Heavenly Stems (Stellhorn md pp.22-24, 44)"
+  },
+  {
+   "type": "wuxing_phase",
+   "source": "ASTROLOGY - Chinese Astrology - Donna Stellhorn.md",
+   "page": "md pp.20-21; direction Feng Shui Beginners md pp.42-43; quality Leung md p.74",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "phase": "Fire",
+   "color": "red",
+   "season": "summer",
+   "direction": "S",
+   "planet": "Mars",
+   "shape": "triangle/flame",
+   "emotion": "joy",
+   "quality_leung": "warm/hot, flaring, ascending",
+   "yin_yang_variants": "Each phase splits yin/yang -> 10 Heavenly Stems (Stellhorn md pp.22-24, 44)"
+  },
+  {
+   "type": "wuxing_phase",
+   "source": "ASTROLOGY - Chinese Astrology - Donna Stellhorn.md",
+   "page": "md pp.20-21; direction Feng Shui Beginners md pp.42-43; quality Leung md p.74",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "phase": "Earth",
+   "color": "yellow",
+   "season": "none specific (Stellhorn) / late-Indian summer (Wen) / center",
+   "direction": "center",
+   "planet": "Saturn",
+   "shape": "flat-topped mountain/square",
+   "emotion": "contemplation",
+   "quality_leung": "nourishing, growth-promoting",
+   "yin_yang_variants": "Each phase splits yin/yang -> 10 Heavenly Stems (Stellhorn md pp.22-24, 44)"
+  },
+  {
+   "type": "wuxing_phase",
+   "source": "ASTROLOGY - Chinese Astrology - Donna Stellhorn.md",
+   "page": "md pp.20-21; direction Feng Shui Beginners md pp.42-43; quality Leung md p.74",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "phase": "Metal",
+   "color": "white (also gold, Feng Shui Beginners)",
+   "season": "autumn",
+   "direction": "W",
+   "planet": "Venus",
+   "shape": "circle/coin",
+   "emotion": "sadness",
+   "quality_leung": "descending, clearing, astringing",
+   "yin_yang_variants": "Each phase splits yin/yang -> 10 Heavenly Stems (Stellhorn md pp.22-24, 44)"
+  },
+  {
+   "type": "wuxing_phase",
+   "source": "ASTROLOGY - Chinese Astrology - Donna Stellhorn.md",
+   "page": "md pp.20-21; direction Feng Shui Beginners md pp.42-43; quality Leung md p.74",
+   "tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "phase": "Water",
+   "color": "black",
+   "season": "winter",
+   "direction": "N",
+   "planet": "Mercury (also Moon, Wen md p.54)",
+   "shape": "undulating/organic",
+   "emotion": "fear",
+   "quality_leung": "cooling, flowing downward",
+   "yin_yang_variants": "Each phase splits yin/yang -> 10 Heavenly Stems (Stellhorn md pp.22-24, 44)"
+  },
+  {
+   "type": "wuxing_cycle",
+   "source": "ASTROLOGY - Chinese Astrology - Donna Stellhorn.md",
+   "page": "md pp.24-25; Feng Shui Beginners md pp.43-44",
+   "tags": [
+    "SYMBOLIC",
+    "MATHEMATICAL"
+   ],
+   "cycle": "generating / creative / production / birth (sheng)",
+   "order": [
+    "Wood->Fire",
+    "Fire->Earth",
+    "Earth->Metal",
+    "Metal->Water",
+    "Water->Wood"
+   ],
+   "note": "Feng Shui Beginners additionally labels this 'Early Heaven / Fu Hsi arrangement' (md p.44) — conflation with bagua arrangement, preserved as conflict"
+  },
+  {
+   "type": "wuxing_cycle",
+   "source": "FOR BEGINNERS - Feng Shui For Beginners_ Successful Living by Design.md",
+   "page": "md pp.44-45; Wen md pp.50-52; Tao Magic md pp.12-13",
+   "tags": [
+    "SYMBOLIC",
+    "MATHEMATICAL"
+   ],
+   "cycle": "controlling / destructive / overcoming (ke)",
+   "order": [
+    "Wood subdues Earth",
+    "Earth overpowers Water",
+    "Water quenches Fire",
+    "Fire melts Metal",
+    "Metal destroys Wood"
+   ],
+   "note": "Feng Shui Beginners labels this 'Latter Heaven / King Wen arrangement' (md p.45); Tao Magic maps creative order to Prior Heavens (He Tu) and destructive order to Posterior Heavens (Lo Shu) (md pp.12-13) — rival labelling schemes preserved"
+  },
+  {
+   "type": "wuxing_cycle",
+   "source": "FOR BEGINNERS - Feng Shui For Beginners_ Successful Living by Design.md",
+   "page": "md pp.45-47",
+   "tags": [
+    "SYMBOLIC"
+   ],
+   "cycle": "reducing / neutralizing (third cycle, Feng Shui Beginners only in sample)",
+   "rule": "Insert the phase that sits between destroyer and destroyed in generating order, e.g. Water between Metal and Wood; Earth between Fire and Metal; Wood between Water and Fire"
+  },
+  {
+   "type": "wuxing_schema",
+   "source": "The Tao of Craft Fu Talismans and Casting Sigils in the  Benebell Wen.md",
+   "page": "md pp.45-54",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "notes": "Wen: wu xing = phases/processes, not elements (md pp.48-49); tables 1.5-1.11 (manifestations, creation, destruction, concord, conflict, correspondences) are figure-only in md — OCR garbled, figure-tracing queue. Earth season = Indian/late summer, yin-yang neutral (md p.54). Water planet Mercury + Moon association (md p.54).",
+   "dating_claims": "Wen: concept 8th c. BCE, systemized c.350-270 BCE, Zou Yan 305-240 BCE (md p.50) vs Leung: Yin/Zhou dynasties origin (md p.73) — dating conflict preserved"
+  },
+  {
+   "type": "sexagenary_schema",
+   "source": "ASTROLOGY - Chinese Astrology - Donna Stellhorn.md",
+   "page": "md pp.14, 44-46",
+   "tags": [
+    "MATHEMATICAL",
+    "HISTORICAL"
+   ],
+   "rule": "12 animal signs x 5 phases = 60 combinations; 10 Heavenly Stems (5 phases x yin/yang) x 12 Earthly Branches; Four Pillars = year/month/day/hour stem-branch pairs"
+  },
+  {
+   "type": "bagua_arrangement",
+   "source": "The Tao of Craft Fu Talismans and Casting Sigils in the  Benebell Wen.md",
+   "page": "md pp.57-62",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "arrangement": "Earlier Heaven / Fu Xi (Xiantian, prenatal)",
+   "basis": "He Tu (River Pattern); law of opposites — complementary trigrams opposite each other (Heaven opposite Earth)",
+   "use": "cosmology/alignment; inscribed on feng shui mirrors to neutralize qi (Wen); prenatal system (Incantations md p.52)",
+   "direction_table": "FIGURE-ONLY in sampled md editions (Wen fig.1.11 md p.57; Classical fig.7 md p.72) — direction assignment not text-extracted this wave, figure-tracing queue. Do not ship direction table from memory."
+  },
+  {
+   "type": "bagua_arrangement",
+   "source": "The Tao of Craft Fu Talismans and Casting Sigils in the  Benebell Wen.md",
+   "page": "md pp.57-62; Bernardo md pp.4,26; Classical md pp.71-73",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "arrangement": "Later Heaven / King Wen (Houtian, postnatal)",
+   "basis": "Lo Shu magic square; cyclical/environmental change; divination and active craft (Wen); south at top in traditional orientation (Bernardo cover note md p.4; Feng Shui Beginners md p.40)",
+   "direction_table_text_sourced": {
+    "Qian": "NW",
+    "Kun": "SW",
+    "Zhen": "E",
+    "Xun": "SE",
+    "Kan": "N",
+    "Li": "S",
+    "Gen": "NE",
+    "Dui": "W"
+   },
+   "sources_for_table": "Bernardo md pp.26-29 (except Gen, see conflict); Feng Shui Beginners sitting-direction table md p.81; Classical glossary md pp.286-303"
+  },
+  {
+   "type": "lo_shu",
+   "source": "FOR BEGINNERS - Feng Shui For Beginners_ Successful Living by Design.md",
+   "page": "md pp.41, 92-94",
+   "tags": [
+    "MATHEMATICAL",
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "rule": "3x3 magic square, every row/column/diagonal sums to 15; 8 trigrams around center 5; odd/yin trigrams cardinal, even/yang sub-cardinal (as stated md p.41)",
+   "grid_note": "Numeric grid itself is figure-only in sampled md; sum-15 property and trigram placement rule are text-sourced. Webster Chinese Numerology Lo Shu material not deep-extracted this wave.",
+   "rival_claim": "Feng Shui Beginners calls Lo Shu 'Square of Saturn, used by the Hebrews' (md p.92) — SPECULATIVE diffusion claim, label as such"
+  },
+  {
+   "type": "he_tu",
+   "source": "The Tao of Craft Fu Talismans and Casting Sigils in the  Benebell Wen.md",
+   "page": "md pp.58-59; Tao Magic md p.12",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "rule": "He Tu (River Pattern) = numerical basis of Earlier Heaven bagua and generating-order five phases (Tao Magic: Prior Heavens life-giving yang order)"
+  },
+  {
+   "type": "feng_shui_schema",
+   "source": "FOR BEGINNERS - Feng Shui For Beginners_ Successful Living by Design.md",
+   "page": "md pp.80-82",
+   "tags": [
+    "SYMBOLIC",
+    "MATHEMATICAL",
+    "RITUAL"
+   ],
+   "schema": "Personal trigram (ming gua) formula",
+   "rule": "Man: (100 - last two birth-year digits) mod 9; Woman: (last two digits - 4) mod 9; remainder map 1 Kan,2 Kun,3 Zhen,4 Xun,5 Kun(male)/Gen(female),6 Qian,7 Dui,8 Gen,0 Li. Formula as printed; century handling not specified in excerpt — verify before implementing."
+  },
+  {
+   "type": "feng_shui_schema",
+   "source": "FOR BEGINNERS - Feng Shui For Beginners_ Successful Living by Design.md",
+   "page": "md pp.81-87",
+   "tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "schema": "East Four Houses (Li,Kan,Zhen,Xun; fire/water/wood) vs West Four Houses (Qian,Kun,Gen,Dui; earth/metal); 8 locations per home: 4 favorable (Prime/Fu Wei, Health/Tien Yi, Longevity/Nien Yi, Prosperity/Sheng Chi) and 4 unfavorable (Death/Chueh Ming, Disaster/Ho Hai, Six Shar/Lui Shar, Five Ghosts/Wu Kuei), direction assignment depends on sitting trigram"
+  },
+  {
+   "type": "feng_shui_schema",
+   "source": "FENG SHUI - Classical feng shui for health, beauty & longevity.md",
+   "page": "md pp.68-75",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "schema": "Classical compass: Luo Pan rings — Later Heaven bagua first ring; San Yuan (Flying Star/Xuan Kong) identified by 64-hexagram ring + one 24-mountain ring; San He by three 24-mountain rings. Efficacy claims not extracted; schema only."
+  },
+  {
+   "type": "neidan_schema",
+   "source": "Daoist Meditation - Louis Komjathy.md",
+   "page": "md pp.9-11, 22-24",
+   "tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "schema": "Five Daoist meditation types: apophatic, visualization (cunxiang), ingestion (fuqi), inner observation (neiguan), internal alchemy (neidan, incl. nudan female alchemy)",
+   "history": "Neidan systematized late Tang / 10th-12th c.; Zhong-Lu, Nanzong, Quanzhen movements; uses Yijing hexagram/trigram symbology + external-alchemy terminology (md p.11)"
+  },
+  {
+   "type": "neidan_schema",
+   "source": "Daoist Meditation - Louis Komjathy.md",
+   "page": "md pp.23-24",
+   "tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "schema": "Huiming jing (Wu-Liu lineage) 8-stage diagram sequence, label-level only",
+   "stages": [
+    "1 Dissipation",
+    "2 Six Phases",
+    "3 Governing and Conception Channels",
+    "4 Embryo of the Dao",
+    "5 Emergence of the Embryo",
+    "6 Transformation Body",
+    "7 Wall Gazing",
+    "8 Disappearance into the Empty Void"
+   ],
+   "note": "Lower elixir field (xia dantian) as qi store; Microcosmic Orbit = Governing (back) + Conception (front) vessels. Health/immortality claims SPECULATIVE, not extracted as fact. Extends W qigong schemas without duplicating them: this is the neidan stage sequence W did not extract."
+  },
+  {
+   "type": "neidan_schema",
+   "source": "Lu K'uan Yu - Taoist Yoga - Alchemy and Immortality_text.md",
+   "page": "md p.8 (Contents)",
+   "tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "schema": "Lu K'uan Yu Taoist Yoga 16-chapter stage sequence, label-level only",
+   "stages": [
+    "Fixing spirit in original cavity",
+    "Microcosmic cauldron and stove",
+    "Clearing eight psychic channels",
+    "Gathering microcosmic outer agent",
+    "Quick and slow fires",
+    "Gathering microcosmic inner agent",
+    "Holding centre / oneness of heaven and earth",
+    "Plunging spirit into lower tan t'ien",
+    "Immortal breathing",
+    "Gathering vitality",
+    "Driving elixir into cauldron",
+    "Preparing elixir",
+    "Gathering macrocosmic agent",
+    "Formation of immortal foetus",
+    "Egress",
+    "Appearing in space"
+   ]
+  },
+  {
+   "type": "neidan_schema",
+   "source": "Daoist Internal Mastery by Wang Liping.md",
+   "page": "md pp.18-21",
+   "tags": [
+    "HISTORICAL"
+   ],
+   "schema": "Internal-alchemy lineages: Northern, Southern, Eastern, Western, Central (Prenatal/Xiantian) schools; Dragon Gate (Longmen) under Quanzhen; ritual (talisman/chant) vs cultivation (neidan) as two major systems, merged since Yuan/Ming"
+  },
+  {
+   "type": "neidan_schema",
+   "source": "(Taoism) Chia, Mantak - Healing Light of the Tao.md",
+   "page": "md pp.13, 25-26, 33, 156, 245",
+   "tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "schema": "Chia Universal Tao levels label-level: Iron Shirt (earth force rooting), Fusion of Five Elements I-III (1-2 years stated), Healing Love, Kan and Li (water/fire) meditations; five processes direction table metal/W water/N wood/E fire/S earth/center (md pp.156,245) — agrees with wuxing direction table",
+   "note": "Sexual-practice and health-efficacy detail not extracted; label-level only per scope"
+  },
+  {
+   "type": "tao_te_ching_structure",
+   "source": "Crowley - Tao.md",
+   "page": "md pp.1, 6- end; chapter headings throughout",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "edition": "Crowley (Ko Yuen) Tao Teh King, Liber CLVII, paraphrase of Legge (author's own account md p.5) with Qabalistic commentary — not a scholarly translation",
+   "chapter_count": 81,
+   "chapter_titles_crowley": [
+    "I THE NATURE OF THE TAO.",
+    "II THE ENERGY-SOURCE OF THE SELF.",
+    "III QUIETING FOLK.",
+    "IV THE SPRING WITHOUT SOURCE.",
+    "V THE FORMULA OF THE VACUUM.",
+    "VI THE PERFECTING OF FORM.",
+    "VII THE CONCEALMENT OF THE LIGHT.",
+    "VIII THE NATURE OF PEACE.",
+    "IX THE WAY OF RETICENCE.",
+    "X THINGS ATTAINABLE.",
+    "XI THE VALUE OF THE UNEXPRESSED.",
+    "XII THE WITHDRAWAL FROM THE EXTERNAL.",
+    "XIII THE CONTEMPT FOR CIRCUMSTANCE.",
+    "XIV THE SHEWING-FORTH OF THE MYSTERY.",
+    "XV THE APPEARANCE OF THE TRUE NATURE.",
+    "XVI THE WITHDRAWAL TO THE ROOT.",
+    "XVII THE PURITY OF THE CURRENT.",
+    "XVIII THE DECAY OF MANNERS.",
+    "XIX RETURNING TO THE PURITY OF THE CURRENT.",
+    "XX THE WITHDRAWAL FROM THE COMMON WAY.",
+    "XXI THE INFINITE WOMB.",
+    "XXII THE GUERDON OF MODESTY.",
+    "XXIII THE VOID OF NAUGHT.",
+    "XXIV EVIL MANNERS.",
+    "XXV IMAGES OF THE MYSTERY.",
+    "XXVI THE NATURE OF MASS.",
+    "XXVII SKILL IN THE METHOD.",
+    "XXVIII THE RETURN TO SIMPLICITY.",
+    "XXIX REFRAINING FROM ACTION.",
+    "XXX A WARNING AGAINST WAR.",
+    "XXXI COMPOSING QUARREL.",
+    "XXXII THE WISDOM OF TEH.",
+    "XXXIII THE DISCRIMINATION",
+    "XXXIV THE METHOD OF ATTAINMENT.",
+    "XXXV THE GOOD WILL OF THE TEH.",
+    "XXXVI THE HIDING OF THE LIGHT.",
+    "XXXVII THE RIGHT USE OF GOVERNMENT.",
+    "XXXVIII CONCERNING THE TEH.",
+    "XXXIX THE LAW OF THE BEGINNING.",
+    "XL OMITTING UTILITY.",
+    "XLI THE IDENTITY OF THE DIFFERENTIAL.",
+    "XLII THE VEILS OF THE TAO.",
+    "XLIII THE COSMIC METHOD.",
+    "XLIV MONITORIAL.",
+    "XLV THE OVERFLOWING OF TEH.",
+    "XLVI THE WITHDRAWAL FROM AMBITION.",
+    "XLVII THE VISION OF THE DISTANT.",
+    "XLVIII OBLIVION OVERCOMING KNOWLEDGE.",
+    "XLIX THE ADAPTABILITY OF THE TEH.",
+    "L THE ESTIMATION OF LIFE.",
+    "LI THE TEH AS THE NURSE.",
+    "LII THE WITHDRAWAL INTO THE SILENCE.",
+    "LIII THE WITNESS OF GREED.",
+    "LIV THE WITNESS OF WISDOM.",
+    "LV THE SPELL OF THE MYSTERY.",
+    "LVI THE EXCELLENCE OF THE MYSTERY.",
+    "LVII THE TRUE INFLUENCE.",
+    "LVIII ADAPTATION TO ENVIRONMENT.",
+    "LIX WARDING THE TAO.",
+    "LX THE DUTY OF GOVERNMENT.",
+    "LXI THE MODESTY OF THE TEH.",
+    "LXII THE WORKINGS OF THE TAO.",
+    "LXIII FORETHOUGHT AT THE OUTSET.",
+    "LXIV ATTENDING TO DETAILS.",
+    "LXV THE PURITY OF THE TEH.",
+    "LXVI PUTTING ONE",
+    "LXVII THE THREE JEWELS.",
+    "LXVIII ASSIMILATING ONE",
+    "LXIX THE USE OF THE MYSTERIOUS WAY.",
+    "LXX THE DIFFICULTY OF RIGHT APPREHENSION.",
+    "LXXI THE DISTEMPER OF KNOWLEDGE.",
+    "LXXII CONCERNING LOVE OF SELF.",
+    "LXXIII ESTABLISHING THE LAW OF FREEDOM.",
+    "LXXIV A RESTRAINT OF MISUNDERSTANDING.",
+    "LXXV THE INJURY OF GREED.",
+    "LXXVI A WARNING AGAINST RIGIDITY.",
+    "LXXVII THE WAY OF HEAVEN.",
+    "LXXVIII A CREED.",
+    "LXXIX TRUTH IN COVENANT.",
+    "LXXX ISOLATION.",
+    "LXXXI THE SHEWING-FORTH OF SIMPLICITY."
+   ],
+   "note": "81-chapter structure confirmed in this edition by heading count. Legge Texts of Taoism parts 1-2 exist in Drive as epub only (not downloaded this wave)."
+  },
+  {
+   "type": "conflict",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "see detail",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "title": "Gen direction/season",
+   "detail": "Bernardo: Gen SE, winter (md p.29) vs Classical glossary: Gen NE, early spring (md p.293) and Feng Shui Beginners sitting table NE (md p.81). Bernardo entry treated as outlier/error, preserved."
+  },
+  {
+   "type": "conflict",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "see detail",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "title": "Kun/Li/Qian season granularity",
+   "detail": "Bernardo Kun summer, Li summer, Qian autumn vs Classical Kun late summer, Li full summer, Qian late autumn — compatible refinement, not identical; keep both."
+  },
+  {
+   "type": "conflict",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "see detail",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "title": "Trigram colors incomplete/rival",
+   "detail": "Bernardo gives colors for Qian (deep red), Kun (yellow), Zhen (three rival colors in one entry), Xun (white), Kan (red); none for Li, Dui, Gen. Do not fill gaps from wuxing colors (Li/fire red, Dui/metal white) without labelling the inference."
+  },
+  {
+   "type": "conflict",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "see detail",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "title": "Bagua naming swap in Classical glossary",
+   "detail": "Classical md p.297 glossary calls Later Heaven 'Wen Wang or Xien Tien' while its own md p.71 correctly gives Early=Fu Xi/Xien Tien, Later=Ho Tien/Wen Wang. Internal inconsistency preserved."
+  },
+  {
+   "type": "conflict",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "see detail",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "title": "Cycle = bagua conflation",
+   "detail": "Feng Shui Beginners equates generating cycle with Early Heaven and destructive cycle with Latter Heaven (md pp.44-45); Tao Magic maps He Tu/Prior=creative, Lo Shu/Posterior=destructive (md pp.12-13); Wen/Classical treat bagua arrangements and wuxing cycles as distinct systems. Three labelling schemes preserved, none collapsed."
+  },
+  {
+   "type": "conflict",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "see detail",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "title": "Trigram origin",
+   "detail": "Tradition (Culling, Feng Shui Beginners): Fu Hsi/Wu of Hsia originates trigrams, dates 3322/2953-2838/2500 BCE rival claims vs Bernardo: no proof trigrams preceded hexagrams (md p.26). HISTORICAL vs SPECULATIVE tagging must differ."
+  },
+  {
+   "type": "conflict",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "see detail",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "title": "Hexagram naming authority",
+   "detail": "King Wen names/order (Bernardo, McElroy chapter order) vs Culling's proposed trigram-derived corrections to 15+ names vs McElroy's modern renamings (explicitly not translation). Three naming layers, keep separate in app data model."
+  },
+  {
+   "type": "conflict",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "see detail",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "title": "Earth season",
+   "detail": "Stellhorn: no specific season, center (md p.21) vs Wen: Indian/late summer (md p.54) vs Leung seasonal cycle implied. Palette-by-season feature must pick a labelled scheme, not merge."
+  },
+  {
+   "type": "conflict",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "see detail",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "title": "Wuxing dating",
+   "detail": "Wen: 8th c. BCE concept, systemized 350-270 BCE (md p.50) vs Leung: Yin/Zhou dynasties (md p.73) vs Chia/others undated. Preserve."
+  },
+  {
+   "type": "conflict",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "see detail",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "title": "Crowley trigram plate",
+   "detail": "Crowley md p.8 labels (FIRE/Chen, WATER/Tui, EARTH/Ken...) conflict with standard pairings in Bernardo/Wen; likely OCR/figure disorder — verification queue, not ingested."
+  },
+  {
+   "type": "conflict",
+   "source": "Bernardo - YiJing Dictionary.md",
+   "page": "see detail",
+   "tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "title": "Feng shui trigram count claim",
+   "detail": "Feng Shui Beginners: 'in feng shui we use only the sixteen trigrams' (md p.38) — unexplained vs 8-trigram system used elsewhere in same book; flagged, not ingested."
+  },
+  {
+   "type": "textile_application",
+   "source": "The Tao of Craft Fu Talismans and Casting Sigils in the  Benebell Wen.md",
+   "page": "synthesis from records above",
+   "tags": [
+    "SPECULATIVE",
+    "SYMBOLIC"
+   ],
+   "title": "Bagua-zoned cloth",
+   "detail": "Later Heaven direction table (text-sourced) as 8-sector radial layout: sector color from trigram/wuxing, center = earth/yellow or taiji. Earlier Heaven variant blocked on figure tracing.",
+   "note": "Design synthesis by this mining wave, not a claim from source books."
+  },
+  {
+   "type": "textile_application",
+   "source": "The Tao of Craft Fu Talismans and Casting Sigils in the  Benebell Wen.md",
+   "page": "synthesis from records above",
+   "tags": [
+    "SPECULATIVE",
+    "SYMBOLIC"
+   ],
+   "title": "Five-phase palette cycles",
+   "detail": "Generating order as harmonious gradient sequence (Wood green->Fire red->Earth yellow->Metal white/gold->Water black->Wood); controlling order as high-contrast pairing rule; reducing cycle as mediator-color insertion rule.",
+   "note": "Design synthesis by this mining wave, not a claim from source books."
+  },
+  {
+   "type": "textile_application",
+   "source": "The Tao of Craft Fu Talismans and Casting Sigils in the  Benebell Wen.md",
+   "page": "synthesis from records above",
+   "tags": [
+    "SPECULATIVE",
+    "SYMBOLIC"
+   ],
+   "title": "Hexagram stripe schema",
+   "detail": "6 horizontal bands bottom-to-top, solid=full dye band, broken=resist gap at center; changing lines = discharge/overdye marker; primary->secondary pair as two-panel before/after cloth. Extends pass-8 hexagram fold concept with book-sourced line rules.",
+   "note": "Design synthesis by this mining wave, not a claim from source books."
+  },
+  {
+   "type": "textile_application",
+   "source": "The Tao of Craft Fu Talismans and Casting Sigils in the  Benebell Wen.md",
+   "page": "synthesis from records above",
+   "tags": [
+    "SPECULATIVE",
+    "SYMBOLIC"
+   ],
+   "title": "Trigram fold blocks",
+   "detail": "Upper/lower trigram color blocks (Culling upper=controlling, lower=carrying-out as design hierarchy label); 8 trigram motifs as 3-band units, complement pairs as opposite sectors.",
+   "note": "Design synthesis by this mining wave, not a claim from source books."
+  },
+  {
+   "type": "textile_application",
+   "source": "The Tao of Craft Fu Talismans and Casting Sigils in the  Benebell Wen.md",
+   "page": "synthesis from records above",
+   "tags": [
+    "SPECULATIVE",
+    "SYMBOLIC"
+   ],
+   "title": "Casting-mode selector math",
+   "detail": "Coin vs yarrow toggle with exact probabilities (coins symmetric 2/16 changing each polarity; yarrow 3/16 yang-changing, 1/16 yin-changing) — implementable pure math, seed-reproducible.",
+   "note": "Design synthesis by this mining wave, not a claim from source books."
+  },
+  {
+   "type": "textile_application",
+   "source": "The Tao of Craft Fu Talismans and Casting Sigils in the  Benebell Wen.md",
+   "page": "synthesis from records above",
+   "tags": [
+    "SPECULATIVE",
+    "SYMBOLIC"
+   ],
+   "title": "81-chapter / 64-hexagram series",
+   "detail": "Chapter/hexagram numbered series cloths using McElroy modern names only with attribution label, or King Wen numbers alone to avoid copyrighted naming layer.",
+   "note": "Design synthesis by this mining wave, not a claim from source books."
+  }
+ ]
+}

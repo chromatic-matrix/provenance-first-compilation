@@ -1,0 +1,1412 @@
+{
+ "cluster": "Y",
+ "title": "Sigil / Chaos Magick / Ceremonial deepening",
+ "date": "2026-12-19",
+ "corpus_scan": {
+  "index_items": 117706,
+  "keyword_hits": {
+   "sigil": 91,
+   "chaos": 94,
+   "ceremonial": 19,
+   "spare": 8,
+   "carroll": 44,
+   "hine": 108,
+   "servitor": 11,
+   "egregore": 5,
+   "banishing": 7,
+   "evocation": 43,
+   "invocation": 28,
+   "zakroff": 9,
+   "chaos_magic": 31,
+   "chaos_magick": 17,
+   "prime_chaos": 4,
+   "liber_null": 4,
+   "psychonaut": 7
+  },
+  "union_raw": 397,
+  "unique_titles_approx": 206,
+  "md_unique_approx": 100,
+  "sources_read": 16,
+  "note": "hine/carroll counts include false positives (Chinese/mudra etc.); dedupe by normalized title preferring .md"
+ },
+ "extends": "B (pentacles/777/sigil method list) and R (Goetia/Shem/grimoires) — Y adds construction schemas, paradigm/belief models, servitor/egregore lifecycle, temple/tool/robe schemas; pentacle/Goetia/Shem tables NOT re-extracted",
+ "records": [
+  {
+   "id": "Y001",
+   "type": "sigil_method",
+   "name": "Spare word method (letter elimination)",
+   "source": "SIGIL - Practical Sigil Magic - Frater U._D._.md.md",
+   "page": "PDF pp.16-18, ch.1",
+   "epistemic": "HISTORICAL/RITUAL",
+   "data": {
+    "steps": [
+     "formulate sentence of desire",
+     "write in capitals",
+     "delete repeated letters, keep one of each",
+     "fuse/stylize remaining letters into one glyph (rotation/reflection equivalences allowed, e.g. M/W/E)",
+     "simplify while letters remain recognizable with effort",
+     "fixate/internalize",
+     "destroy carrier after internalization in Spare's instruction"
+    ]
+   }
+  },
+  {
+   "id": "Y002",
+   "type": "sigil_method",
+   "name": "Word method, later chaos variant",
+   "source": "SIGIL - Practical Sigil Magic - Frater U._D._.md.md",
+   "page": "PDF p.22, ch.2",
+   "epistemic": "RITUAL",
+   "data": {
+    "note": "English chaos/IOT divergence from Spare noted explicitly; method family, not single canon",
+    "steps": [
+     "sentence of desire",
+     "letter reduction",
+     "glyph fusion",
+     "activation",
+     "forgetting"
+    ]
+   }
+  },
+  {
+   "id": "Y003",
+   "type": "sigil_method",
+   "name": "First-letter variant",
+   "source": "Phillip Cooper - Basic Sigil Magic.md.md",
+   "page": "PDF p.58 (book p.45)",
+   "epistemic": "RITUAL",
+   "data": {
+    "steps": [
+     "simple capital statement",
+     "take first letter of each word",
+     "remove repeated initials",
+     "overlay letterforms until aesthetically coherent"
+    ],
+    "conflicts_with": "full-sentence letter elimination (ud_sigil PDF p.16)"
+   }
+  },
+  {
+   "id": "Y004",
+   "type": "sigil_method",
+   "name": "Pictorial method",
+   "source": "SIGIL - Practical Sigil Magic - Frater U._D._.md.md",
+   "page": "PDF pp.49-56, ch.4",
+   "epistemic": "RITUAL",
+   "data": {
+    "steps": [
+     "no verbal sentence required",
+     "translate intent/target into image symbols (e.g. figure + initials)",
+     "combine into composite glyph",
+     "develop personal symbol vocabulary over repeated use"
+    ]
+   }
+  },
+  {
+   "id": "Y005",
+   "type": "sigil_method",
+   "name": "Mantrical/acoustic sigil",
+   "source": "SIGIL - Practical Sigil Magic - Frater U._D._.md.md",
+   "page": "PDF p.62, ch.5",
+   "epistemic": "RITUAL",
+   "data": {
+    "steps": [
+     "sentence of desire",
+     "quasi-phonetic respelling",
+     "eliminate repeated letters",
+     "rearrange/alienate remainder into chantable nonsense mantra"
+    ]
+   }
+  },
+  {
+   "id": "Y006",
+   "type": "sigil_method",
+   "name": "Mantric sigil, vowel-augmented variant",
+   "source": "Phillip Cooper - Basic Sigil Magic.md.md",
+   "page": "PDF p.60 (book p.47)",
+   "epistemic": "RITUAL",
+   "data": {
+    "steps": [
+     "phonetic spelling or scrambling",
+     "delete repeats",
+     "add vowels for vocalization if needed",
+     "chant in ritual"
+    ],
+    "variant_of": "mantrical method"
+   }
+  },
+  {
+   "id": "Y007",
+   "type": "sigil_method",
+   "name": "Alphabet of Desire (incomplete source)",
+   "source": "SIGIL - Practical Sigil Magic - Frater U._D._.md.md",
+   "page": "PDF p.68, ch.6",
+   "epistemic": "HISTORICAL/SYMBOLIC",
+   "data": {
+    "glyph_count_claimed": 22,
+    "completeness": "no published list of all 22 in sources surveyed by author; mediated via Kenneth Grant",
+    "app_rule": "do not fabricate a 22-glyph table; user-built alphabet only"
+   }
+  },
+  {
+   "id": "Y008",
+   "type": "sigil_method",
+   "name": "Atavistic nostalgia / dictionary of sigils",
+   "source": "SIGIL - Practical Sigil Magic - Frater U._D._.md.md",
+   "page": "PDF pp.88-96, ch.7",
+   "epistemic": "RITUAL/SYMBOLIC",
+   "data": {
+    "steps": [
+     "generate sigils ad hoc without fixed scheme",
+     "log glyph + meaning in personal dictionary",
+     "review longitudinally as psyche mirror"
+    ]
+   }
+  },
+  {
+   "id": "Y009",
+   "type": "sigil_variant",
+   "name": "Kamea/camea tracing — variant note only",
+   "source": "SIGIL - Practical Sigil Magic - Frater U._D._.md.md",
+   "page": "PDF p.106, ch.9",
+   "epistemic": "HISTORICAL/RITUAL",
+   "data": {
+    "note": "planetary magic-square tracing already covered in B/K/math labs; Y records only that U∴D∴ sources it via Regardie/GD lineage and requires prior qabalistic/planetary knowledge; no square tables re-extracted"
+   }
+  },
+  {
+   "id": "Y010",
+   "type": "sigil_method",
+   "name": "S.P.L.I.F.F. sigilisation schema",
+   "source": "Hine, Phil - Oven Ready Chaos.md.md",
+   "page": "PDF pp.31-34",
+   "epistemic": "RITUAL",
+   "data": {
+    "steps": [
+     "Specify Intent",
+     "Pathways available?",
+     "Link intent to symbolic carrier",
+     "Intense Gnosis / Indifferent Vacuity",
+     "Fire",
+     "Forget"
+    ]
+   }
+  },
+  {
+   "id": "Y011",
+   "type": "sigil_method",
+   "name": "Carrier-linking (non-letter) sigils",
+   "source": "SIGIL - Sigil Witchery - Laura Tempest Zakroff.md.md",
+   "page": "PDF pp.81-83, 90-91",
+   "epistemic": "RITUAL/SYMBOLIC",
+   "data": {
+    "inputs": [
+     "initials/monograms",
+     "zodiac/planet glyphs",
+     "direction/compass placement",
+     "element glyphs",
+     "color per element of design"
+    ],
+    "stance": "author explicitly rejects vowel-removal/dissociation as necessary; words retained to build image associations"
+   }
+  },
+  {
+   "id": "Y012",
+   "type": "sigil_variant",
+   "name": "Element glyph orientation variant",
+   "source": "SIGIL - Sigil Witchery - Laura Tempest Zakroff.md.md",
+   "page": "PDF p.78",
+   "epistemic": "SYMBOLIC",
+   "data": {
+    "variant": "modified scheme swaps earth/water vs traditional, justified by line-orientation reasoning",
+    "rule": "preserve both, label modified"
+   }
+  },
+  {
+   "id": "Y013",
+   "type": "activation_schema",
+   "name": "Gnosis two-mode model",
+   "source": "Liber Null and Psychonaut by Peter J. Carroll 2022 ed (wizardforums.com).md.md",
+   "page": "PDF p.47 (book p.22)",
+   "epistemic": "RITUAL/SPECULATIVE",
+   "data": {
+    "modes": [
+     "inhibitory: progressive silencing to single object",
+     "excitatory: high excitation with maintained concentration, reflex inhibition"
+    ],
+    "claim_status": "practitioner model, not empirical"
+   }
+  },
+  {
+   "id": "Y014",
+   "type": "activation_schema",
+   "name": "Sigil charging + forgetting",
+   "source": "Liber Null and Psychonaut by Peter J. Carroll 2022 ed (wizardforums.com).md.md",
+   "page": "PDF pp.37-38 (book pp.12-13)",
+   "epistemic": "RITUAL",
+   "data": {
+    "steps": [
+     "construct (word/pictorial/mantrical)",
+     "charge in gnosis",
+     "banish form + desire from waking consciousness",
+     "optional carrier disposal: burn/bury/water",
+     "word-spell analogue: repetition to semantic emptying"
+    ]
+   }
+  },
+  {
+   "id": "Y015",
+   "type": "activation_schema",
+   "name": "Indifferent vacuity route",
+   "source": "Hine, Phil - Oven Ready Chaos.md.md",
+   "page": "PDF p.33",
+   "epistemic": "RITUAL",
+   "data": {
+    "definition": "low-arousal not-bothered state as alternative to intense gnosis",
+    "example_type": "doodling during boring talk"
+   }
+  },
+  {
+   "id": "Y016",
+   "type": "activation_schema",
+   "name": "Trance activation categories (label only)",
+   "source": "SIGIL - Practical Sigil Magic - Frater U._D._.md.md",
+   "page": "PDF pp.37-45, ch.3",
+   "epistemic": "RITUAL",
+   "data": {
+    "categories": [
+     "sexual",
+     "exhaustion/sleep-adjacent",
+     "sensory overload/deprivation",
+     "rhythmic movement/chant"
+    ],
+    "safety": "see safety_label records; no procedural detail extracted"
+   }
+  },
+  {
+   "id": "Y017",
+   "type": "gnosis_schema",
+   "name": "Eight Steps outline",
+   "source": "The Eight Steps_ An Outline of Chaos Magic (Vol 1-2).md.md",
+   "page": "PDF pp.7,9,11,15,20,24,27,32",
+   "epistemic": "RITUAL/SYMBOLIC",
+   "data": {
+    "steps": [
+     "recognizing opportunity",
+     "free belief",
+     "gnosis (passive/active)",
+     "extension of vision",
+     "divination",
+     "sigils",
+     "servitors",
+     "evocation/summoning"
+    ]
+   }
+  },
+  {
+   "id": "Y018",
+   "type": "paradigm_model",
+   "name": "Spiritual paradigm",
+   "source": "Chaos Magic for Skeptics.md.md",
+   "page": "PDF p.14",
+   "epistemic": "SYMBOLIC/SPECULATIVE",
+   "data": {
+    "definition_schema": "deities/spirits ordered via invocation/evocation"
+   }
+  },
+  {
+   "id": "Y019",
+   "type": "paradigm_model",
+   "name": "Energy paradigm",
+   "source": "Chaos Magic for Skeptics.md.md",
+   "page": "PDF p.15",
+   "epistemic": "SYMBOLIC/SPECULATIVE",
+   "data": {
+    "definition_schema": "manipulable non-physical energies (animal magnetism/orgone/astral light lineage)"
+   }
+  },
+  {
+   "id": "Y020",
+   "type": "paradigm_model",
+   "name": "Psychological paradigm",
+   "source": "Chaos Magic for Skeptics.md.md",
+   "page": "PDF p.16",
+   "epistemic": "SYMBOLIC/SPECULATIVE",
+   "data": {
+    "definition_schema": "entities/energies as psychic products acquiring autonomy"
+   }
+  },
+  {
+   "id": "Y021",
+   "type": "paradigm_model",
+   "name": "Informational/cybernetic paradigm",
+   "source": "Chaos Magic for Skeptics.md.md",
+   "page": "PDF p.17",
+   "epistemic": "SYMBOLIC/SPECULATIVE",
+   "data": {
+    "definition_schema": "reality as semiotic web; symbol manipulation = software change (Hine/Dunn attribution)"
+   }
+  },
+  {
+   "id": "Y022",
+   "type": "paradigm_model",
+   "name": "Skeptics axioms + sub-models",
+   "source": "Chaos Magic for Skeptics.md.md",
+   "page": "PDF p.4 (TOC), pp.18-23",
+   "epistemic": "SPECULATIVE",
+   "data": {
+    "axioms": [
+     "reality is not such",
+     "consciousness is a brake",
+     "apparent reality alterable via shortcut"
+    ],
+    "submodels": [
+     "chao-etheric",
+     "probability manipulation",
+     "morphic field",
+     "observer-created universe",
+     "holographic universe",
+     "higher dimensionality"
+    ]
+   }
+  },
+  {
+   "id": "Y023",
+   "type": "belief_schema",
+   "name": "Chaos core principles (Hine)",
+   "source": "Hine, Phil - Oven Ready Chaos.md.md",
+   "page": "PDF pp.14-17",
+   "epistemic": "RITUAL/SYMBOLIC",
+   "data": {
+    "principles": [
+     "avoidance of dogmatism",
+     "belief as tool / paradigm shifting",
+     "technical excellence + rigorous self-assessment"
+    ],
+    "note": "author: not universal axioms, swappable"
+   }
+  },
+  {
+   "id": "Y024",
+   "type": "belief_schema",
+   "name": "Belief-as-tool / fictional-source working",
+   "source": "Hine, Phil - Oven Ready Chaos.md.md",
+   "page": "PDF pp.35-40",
+   "epistemic": "RITUAL/SYMBOLIC",
+   "data": {
+    "schema": "efficacy claimed independent of historical/fictional provenance of symbol set; adopt belief for working, drop after"
+   }
+  },
+  {
+   "id": "Y025",
+   "type": "belief_schema",
+   "name": "Free belief (Eight Steps)",
+   "source": "The Eight Steps_ An Outline of Chaos Magic (Vol 1-2).md.md",
+   "page": "PDF p.9",
+   "epistemic": "RITUAL/SYMBOLIC",
+   "data": {
+    "schema": "belief fluid, in service of desire; certainty required during casting, not as permanent assent"
+   }
+  },
+  {
+   "id": "Y026",
+   "type": "belief_schema",
+   "name": "Experiments in belief / paradigm adoption",
+   "source": "Hine, Phil - Prime Chaos.md.md",
+   "page": "PDF pp.10-20 (Part I)",
+   "epistemic": "RITUAL/SYMBOLIC",
+   "data": {
+    "schema": "temporary adoption of a paradigm's symbols/attitudes as experimental frame; group and solo variants"
+   }
+  },
+  {
+   "id": "Y027",
+   "type": "paradigm_model",
+   "name": "Sleight of mind",
+   "source": "Peter_Carroll_-_Liber_Kaos_cd7_id1204686520_size226.md.md",
+   "page": "PDF pp.6-7 (summary ed.)",
+   "epistemic": "SPECULATIVE",
+   "data": {
+    "schema": "subconscious strata launch/receive patterns; conscious deliberation said to disable effect; divination by ideomotor/hallucinatory channels"
+   }
+  },
+  {
+   "id": "Y028",
+   "type": "source_structure",
+   "name": "Liber Kaos file is summary, not full text",
+   "source": "Peter_Carroll_-_Liber_Kaos_cd7_id1204686520_size226.md.md",
+   "page": "PDF p.1 TOC vs 38 PDF pages",
+   "epistemic": "HISTORICAL",
+   "data": {
+    "finding": "TOC lists pp.1-153+ but file is 38-page condensed/summary edition; eight-magics table itself not present in full — do not cite as primary table source"
+   }
+  },
+  {
+   "id": "Y029",
+   "type": "color_magic",
+   "name": "White magick (Cooper/Carroll eight-color scheme)",
+   "source": "Phillip Cooper - Basic Sigil Magic.md.md",
+   "page": "PDF p.82",
+   "epistemic": "SYMBOLIC/RITUAL",
+   "data": {
+    "planet": "Uranus",
+    "domain_schema": "sudden change, magick itself, beginnings; prism to personal Octarine",
+    "textile": "altar cloth/candle/robe color matched to working color (PDF p.76)"
+   }
+  },
+  {
+   "id": "Y030",
+   "type": "color_magic",
+   "name": "Black magick (Cooper/Carroll eight-color scheme)",
+   "source": "Phillip Cooper - Basic Sigil Magic.md.md",
+   "page": "PDF p.86",
+   "epistemic": "SYMBOLIC/RITUAL",
+   "data": {
+    "planet": "Saturn (implied by stability/business/limitation; verify)",
+    "domain_schema": "stability, limitation, form, silence",
+    "textile": "altar cloth/candle/robe color matched to working color (PDF p.76)"
+   }
+  },
+  {
+   "id": "Y031",
+   "type": "color_magic",
+   "name": "Blue magick (Cooper/Carroll eight-color scheme)",
+   "source": "Phillip Cooper - Basic Sigil Magic.md.md",
+   "page": "PDF p.90",
+   "epistemic": "SYMBOLIC/RITUAL",
+   "data": {
+    "planet": "Jupiter",
+    "domain_schema": "abundance, opportunity, expansion, wealth",
+    "textile": "altar cloth/candle/robe color matched to working color (PDF p.76)"
+   }
+  },
+  {
+   "id": "Y032",
+   "type": "color_magic",
+   "name": "Red magick (Cooper/Carroll eight-color scheme)",
+   "source": "Phillip Cooper - Basic Sigil Magic.md.md",
+   "page": "PDF p.94",
+   "epistemic": "SYMBOLIC/RITUAL",
+   "data": {
+    "planet": "Mars (war/energy attribution)",
+    "domain_schema": "energy, action, drive",
+    "textile": "altar cloth/candle/robe color matched to working color (PDF p.76)"
+   }
+  },
+  {
+   "id": "Y033",
+   "type": "color_magic",
+   "name": "Yellow magick (Cooper/Carroll eight-color scheme)",
+   "source": "Phillip Cooper - Basic Sigil Magic.md.md",
+   "page": "PDF p.98",
+   "epistemic": "SYMBOLIC/RITUAL",
+   "data": {
+    "planet": "Sun",
+    "domain_schema": "balance, vitality, confidence; hexagram symbol",
+    "textile": "altar cloth/candle/robe color matched to working color (PDF p.76)"
+   }
+  },
+  {
+   "id": "Y034",
+   "type": "color_magic",
+   "name": "Green magick (Cooper/Carroll eight-color scheme)",
+   "source": "Phillip Cooper - Basic Sigil Magic.md.md",
+   "page": "PDF p.100",
+   "epistemic": "SYMBOLIC/RITUAL",
+   "data": {
+    "planet": "Venus",
+    "domain_schema": "attraction, harmony, love, money",
+    "textile": "altar cloth/candle/robe color matched to working color (PDF p.76)"
+   }
+  },
+  {
+   "id": "Y035",
+   "type": "color_magic",
+   "name": "Orange magick (Cooper/Carroll eight-color scheme)",
+   "source": "Phillip Cooper - Basic Sigil Magic.md.md",
+   "page": "PDF p.104",
+   "epistemic": "SYMBOLIC/RITUAL",
+   "data": {
+    "planet": "Mercury",
+    "domain_schema": "communication, mind, speech",
+    "textile": "altar cloth/candle/robe color matched to working color (PDF p.76)"
+   }
+  },
+  {
+   "id": "Y036",
+   "type": "color_magic",
+   "name": "Silver magick (Cooper/Carroll eight-color scheme)",
+   "source": "Phillip Cooper - Basic Sigil Magic.md.md",
+   "page": "PDF p.108",
+   "epistemic": "SYMBOLIC/RITUAL",
+   "data": {
+    "planet": "Moon",
+    "domain_schema": "response, imagination, dreams, home",
+    "textile": "altar cloth/candle/robe color matched to working color (PDF p.76)"
+   }
+  },
+  {
+   "id": "Y037",
+   "type": "color_magic",
+   "name": "Octarine",
+   "source": "Phillip Cooper - Basic Sigil Magic.md.md",
+   "page": "PDF pp.82,128",
+   "epistemic": "SYMBOLIC",
+   "data": {
+    "definition": "personal magical color; in Carroll scheme the 8th, Uranus-attributed (kaos PDF p.10)",
+    "conflict": "Cooper: white/Uranus is route to Octarine; Carroll summary: Octarine itself = Uranus slot — preserve both"
+   }
+  },
+  {
+   "id": "Y038",
+   "type": "color_magic",
+   "name": "Zakroff sigil color suggestions",
+   "source": "SIGIL - Sigil Witchery - Laura Tempest Zakroff.md.md",
+   "page": "PDF p.83",
+   "epistemic": "SYMBOLIC",
+   "data": {
+    "colors": {
+     "red": "blood/fire/passion/luck",
+     "orange": "devotion/warmth",
+     "yellow": "light/air/warning",
+     "green": "life/growth/money",
+     "blue": "water/calm/wisdom",
+     "purple": "loyalty/wealth/royalty",
+     "pink": "love/tenderness",
+     "brown": "earth/humility",
+     "white": "purity/spirit/full moon",
+     "black": "underworld/mystery/new moon",
+     "silver": "lunar/psychic",
+     "gold": "solar/divinity (truncated in extraction)"
+    },
+    "rule": "author: suggestions only, personal response overrides"
+   }
+  },
+  {
+   "id": "Y039",
+   "type": "servitor_schema",
+   "name": "Hine construction checklist (10)",
+   "source": "Phil Hine - Chaos Servitors A Users Guide 1e.md.md",
+   "page": "PDF p.16",
+   "epistemic": "RITUAL/SYMBOLIC",
+   "data": {
+    "steps": [
+     "general intent",
+     "specific intent",
+     "sigilise desire",
+     "forces appropriate",
+     "time factor?",
+     "material link?",
+     "name?",
+     "shape?",
+     "completion condition",
+     "arrange instructions"
+    ]
+   }
+  },
+  {
+   "id": "Y040",
+   "type": "servitor_schema",
+   "name": "Hine launch phase",
+   "source": "Phil Hine - Chaos Servitors A Users Guide 1e.md.md",
+   "page": "PDF p.18",
+   "epistemic": "RITUAL",
+   "data": {
+    "steps": [
+     "banishing",
+     "energising exercise",
+     "airburst launching",
+     "closing"
+    ],
+    "alternatives": [
+     "group/solo ritual",
+     "pathworking/virtual"
+    ]
+   }
+  },
+  {
+   "id": "Y041",
+   "type": "servitor_schema",
+   "name": "Servitor time programming",
+   "source": "Phil Hine - Chaos Servitors A Users Guide 1e.md.md",
+   "page": "PDF p.13",
+   "epistemic": "RITUAL/SYMBOLIC",
+   "data": {
+    "parameters": [
+     "duration",
+     "duty cycle (continuous vs intervals)",
+     "lunar phase",
+     "astrological timing",
+     "planetary hours"
+    ],
+    "example_schema": "7 days / 7 min / 7-hour intervals (number symbolism)"
+   }
+  },
+  {
+   "id": "Y042",
+   "type": "servitor_schema",
+   "name": "Servitor name/material link/shape options",
+   "source": "Phil Hine - Chaos Servitors A Users Guide 1e.md.md",
+   "page": "PDF pp.14-16",
+   "epistemic": "RITUAL",
+   "data": {
+    "name": "optional; from mantric sigil or task-descriptive; used to recall/control",
+    "material_link": "optional",
+    "shape": "any; common default = colored sphere impressed with sigil"
+   }
+  },
+  {
+   "id": "Y043",
+   "type": "servitor_schema",
+   "name": "Servitor completion: reabsorption vs alternatives",
+   "source": "Phil Hine - Chaos Servitors A Users Guide 1e.md.md",
+   "page": "PDF p.15",
+   "epistemic": "RITUAL",
+   "data": {
+    "default": "reabsorb/disperse + destroy material base/sigil",
+    "note": "resistance claimed; intensity scales with creation rite"
+   }
+  },
+  {
+   "id": "Y044",
+   "type": "servitor_schema",
+   "name": "Kreiter construction schema",
+   "source": "Kreiter, John - Create a Servitor - Harness the Power of Thought Forms - 2014, Independently Published.md.md",
+   "page": "PDF pp.12-17, TOC p.3",
+   "epistemic": "RITUAL/SYMBOLIC",
+   "data": {
+    "steps": [
+     "statement of intent",
+     "appearance/purpose/powers paragraph + point list",
+     "drawing",
+     "secret name (never reveal)",
+     "optional logo/sigil simplification",
+     "charging",
+     "casting (5-step, PDF p.22)",
+     "control/maintenance"
+    ]
+   }
+  },
+  {
+   "id": "Y045",
+   "type": "servitor_schema",
+   "name": "Kreiter control/dissipation stance",
+   "source": "Kreiter, John - Create a Servitor - Harness the Power of Thought Forms - 2014, Independently Published.md.md",
+   "page": "PDF pp.24,35",
+   "epistemic": "RITUAL/SPECULATIVE",
+   "data": {
+    "stance": "dominance/maintenance model; properly maintained servitor needs no dissipation — conflicts with Hine reabsorption default"
+   }
+  },
+  {
+   "id": "Y046",
+   "type": "servitor_schema",
+   "name": "Eight Steps servitor definition",
+   "source": "The Eight Steps_ An Outline of Chaos Magic (Vol 1-2).md.md",
+   "page": "PDF p.27",
+   "epistemic": "SYMBOLIC/SPECULATIVE",
+   "data": {
+    "definition": "sigil energy increased to temporary quasi-sentient dependent entity",
+    "phases": [
+     "insentient matter",
+     "insentient energy",
+     "dependent sentience",
+     "independent sentience"
+    ]
+   }
+  },
+  {
+   "id": "Y047",
+   "type": "servitor_schema",
+   "name": "Carroll entity sources (evocation triad)",
+   "source": "Liber Null and Psychonaut by Peter J. Carroll 2022 ed (wizardforums.com).md.md",
+   "page": "PDF pp.51-52 (book pp.26-27)",
+   "epistemic": "RITUAL/SYMBOLIC",
+   "data": {
+    "sources": [
+     "clairvoyantly discovered",
+     "grimoire-given",
+     "magician-created via composite sigil of attributes"
+    ],
+    "binding_targets": [
+     "talisman",
+     "place",
+     "animal",
+     "object",
+     "person",
+     "incense smoke",
+     "mobile"
+    ]
+   }
+  },
+  {
+   "id": "Y048",
+   "type": "servitor_schema",
+   "name": "Vitimus artificial entities / weaving",
+   "source": "CHAOS MAGIC - Hands-On Chaos Magic_ Reality M - Andrieh Vitimus.md.md",
+   "page": "PDF pp.320,364",
+   "epistemic": "RITUAL/SPECULATIVE",
+   "data": {
+    "schemas": [
+     "budding-off",
+     "puppet/entity gradations by lifespan/purpose width",
+     "weaving/interlaced-thread model (astral temple construction)"
+    ],
+    "textile_note": "weaving metaphor is directly portable to cloth design layering — label metaphor, not mechanism"
+   }
+  },
+  {
+   "id": "Y049",
+   "type": "egregore_concept",
+   "name": "Egregore dual definition (Stavish)",
+   "source": "Egregores - The Occul... by Mark Stavish (wizardforums.com).md.md",
+   "page": "PDF p.21",
+   "epistemic": "HISTORICAL/SYMBOLIC",
+   "data": {
+    "definition_a": "autonomous psychic entity composed of/influencing group thoughts",
+    "definition_b": "conduit/home for nonhuman intelligence linking invisible/material (older/technical)"
+   }
+  },
+  {
+   "id": "Y050",
+   "type": "egregore_concept",
+   "name": "Tulpa/tulku distinction",
+   "source": "Egregores - The Occul... by Mark Stavish (wizardforums.com).md.md",
+   "page": "PDF p.28",
+   "epistemic": "HISTORICAL/SYMBOLIC",
+   "data": {
+    "schema": "tulpa = less lasting/materialized formation; tulku = longer-lived; autonomy/freedom from maker claimed (David-Néel lineage)"
+   }
+  },
+  {
+   "id": "Y051",
+   "type": "egregore_concept",
+   "name": "Egregore lifecycle schema",
+   "source": "Egregores - The Occul... by Mark Stavish (wizardforums.com).md.md",
+   "page": "PDF pp.88,102",
+   "epistemic": "SYMBOLIC/SPECULATIVE",
+   "data": {
+    "elements": [
+     "body/mind/purpose",
+     "feeds on participant emotion",
+     "fulfills creator/follower expectations",
+     "acts material/psychic/mental"
+    ],
+    "escape_question": "collective-attitude definition makes avoidance near-impossible; ritual-fed definition makes it bounded — preserve both"
+   }
+  },
+  {
+   "id": "Y052",
+   "type": "egregore_concept",
+   "name": "Group effects / group temple",
+   "source": "Hine, Phil - Prime Chaos.md.md",
+   "page": "PDF pp.91-93, Part III TOC p.1",
+   "epistemic": "RITUAL/SYMBOLIC",
+   "data": {
+    "schemas": [
+     "group development stages",
+     "magical-group issues",
+     "group astral temple as shared spatial construct",
+     "chaosphere + color-coded group working (octarine→orange example, PDF p.92)"
+    ]
+   }
+  },
+  {
+   "id": "Y053",
+   "type": "ceremonial_structure",
+   "name": "DuQuette/Shoemaker 11-book map",
+   "source": "COMPLETE BOOK - DuQuette, Lon Milo, Shoemaker, David  - Llewellyn's Complete Book of Ceremonial Magick - Comprehensive Guide to the Western Mystery Tradition - 2020.md.md",
+   "page": "PDF pp.6-7,12",
+   "epistemic": "HISTORICAL",
+   "data": {
+    "books": [
+     "Foundations",
+     "Qabalah",
+     "Planetary",
+     "Alchemy",
+     "Demonology/Evocation",
+     "Abra-Melin",
+     "Enochian",
+     "Golden Dawn",
+     "Thelema",
+     "(Book Ten) pentagram/hexagram/altar sample",
+     "(Book Eleven) Tree/paths"
+    ]
+   }
+  },
+  {
+   "id": "Y054",
+   "type": "grade_schema",
+   "name": "Golden Dawn grade structure table",
+   "source": "COMPLETE BOOK - DuQuette, Lon Milo, Shoemaker, David  - Llewellyn's Complete Book of Ceremonial Magick - Comprehensive Guide to the Western Mystery Tradition - 2020.md.md",
+   "page": "PDF p.387, Table 2",
+   "epistemic": "HISTORICAL",
+   "data": {
+    "first_order": [
+     [
+      "Neophyte",
+      "-",
+      "-"
+     ],
+     [
+      "Zelator",
+      "Malkuth",
+      "Earth"
+     ],
+     [
+      "Theoricus",
+      "Yesod",
+      "Luna"
+     ],
+     [
+      "Practicus",
+      "Hod",
+      "Mercury"
+     ],
+     [
+      "Philosophus",
+      "Netzach",
+      "Venus"
+     ]
+    ],
+    "portal": "Spirit",
+    "second_order": [
+     [
+      "Adeptus Minor",
+      "Tiphareth",
+      "Sol"
+     ],
+     [
+      "Adeptus Major",
+      "Geburah",
+      "Mars"
+     ],
+     [
+      "Adeptus Exemptus",
+      "Chesed",
+      "Jupiter"
+     ]
+    ],
+    "third_order": [
+     [
+      "Magister Templi",
+      "Binah",
+      "Saturn"
+     ],
+     [
+      "Magus",
+      "Chokmah",
+      "-"
+     ],
+     [
+      "Ipsissimus",
+      "Kether",
+      "-"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Y055",
+   "type": "banishing_invoking_type",
+   "name": "LBRP function schema",
+   "source": "Frater UD - High Magick.md.md",
+   "page": "PDF pp.30-31",
+   "epistemic": "HISTORICAL/RITUAL",
+   "data": {
+    "functions": [
+     "general protection",
+     "opening/closing of larger ceremony",
+     "centering"
+    ],
+    "structure_note": "pentagram=microcosm/elements vs hexagram=macrocosm/planets; many variants, small significant differences (author claim)",
+    "no_script_extracted": true
+   }
+  },
+  {
+   "id": "Y056",
+   "type": "banishing_invoking_type",
+   "name": "Banishing purpose triad (Hine)",
+   "source": "Phil Hine - Chaos Servitors A Users Guide 1e.md.md",
+   "page": "PDF p.19",
+   "epistemic": "RITUAL",
+   "data": {
+    "purposes": [
+     "prepare/enter altered state",
+     "symbolically order universe, operator at centre",
+     "dispel psychic debris"
+    ],
+    "placement": "prelude + ending; daily practice recommended"
+   }
+  },
+  {
+   "id": "Y057",
+   "type": "banishing_invoking_type",
+   "name": "Carroll barrier schema",
+   "source": "Liber Null and Psychonaut by Peter J. Carroll 2022 ed (wizardforums.com).md.md",
+   "page": "PDF pp.36-37 (book pp.11-12)",
+   "epistemic": "RITUAL",
+   "data": {
+    "steps": [
+     "talismanic weapon barrier (3D forms)",
+     "reinforce with power symbols (pentagram / 8-pointed chaos star / other)",
+     "words of power",
+     "aspiration to void / thought-stopping"
+    ]
+   }
+  },
+  {
+   "id": "Y058",
+   "type": "banishing_invoking_type",
+   "name": "Hine 8-direction banishing variant",
+   "source": "Hine, Phil - Prime Chaos.md.md",
+   "page": "PDF p.68",
+   "epistemic": "RITUAL",
+   "data": {
+    "schema": "8 directions demarcate space, operator centre; thunderbolt/chaosphere per direction, color per power; close by reabsorption"
+   }
+  },
+  {
+   "id": "Y059",
+   "type": "banishing_invoking_type",
+   "name": "Invocation vs evocation schema",
+   "source": "Liber Null and Psychonaut by Peter J. Carroll 2022 ed (wizardforums.com).md.md",
+   "page": "PDF pp.51,57 (book pp.26,32)",
+   "epistemic": "RITUAL/SYMBOLIC",
+   "data": {
+    "evocation": "deal with entity as other (create/contact/command/pact)",
+    "invocation": "identify with god/quality via sensory correspondence saturation + gnosis",
+    "maps": [
+     "7 planets",
+     "4 elements",
+     "3 alchemical",
+     "yin-yang",
+     "5 tatwas",
+     "11 sephiroth (sic)",
+     "8 trigrams",
+     "12 zodiac"
+    ]
+   }
+  },
+  {
+   "id": "Y060",
+   "type": "banishing_invoking_type",
+   "name": "Prime Chaos ritual components",
+   "source": "Hine, Phil - Prime Chaos.md.md",
+   "page": "PDF pp.49-60, Part II",
+   "epistemic": "RITUAL",
+   "data": {
+    "components": [
+     "preparation/briefing",
+     "boundary/circle demarcation",
+     "altar/focus",
+     "props",
+     "backdrop/drapes",
+     "lighting",
+     "incense/perfume",
+     "clothing/apparel",
+     "invocation/evocation/astral types"
+    ]
+   }
+  },
+  {
+   "id": "Y061",
+   "type": "temple_layout",
+   "name": "Circle demarcation options",
+   "source": "Hine, Phil - Prime Chaos.md.md",
+   "page": "PDF p.53",
+   "epistemic": "RITUAL",
+   "data": {
+    "physical": [
+     "rope/tape",
+     "sewn onto blankets/carpets",
+     "cut into floorboards",
+     "outdoor brush/turf"
+    ],
+    "symbolic": [
+     "visualization/dance/sequence",
+     "quarter markers: candles, banners, small altars, statuettes"
+    ],
+    "textile": "sewn circle on blanket/carpet = direct altar-cloth precedent"
+   }
+  },
+  {
+   "id": "Y062",
+   "type": "temple_layout",
+   "name": "Backdrop/drape temple conversion",
+   "source": "Hine, Phil - Prime Chaos.md.md",
+   "page": "PDF p.55",
+   "epistemic": "RITUAL",
+   "data": {
+    "schema": "colored drapes obscure domestic furnishings; backdrop painting/projection/collage as symbolic manifestation",
+    "textile": "drape color = room-scale color working"
+   }
+  },
+  {
+   "id": "Y063",
+   "type": "temple_layout",
+   "name": "U∴D∴ temple schema",
+   "source": "Frater UD - High Magick.md.md",
+   "page": "PDF pp.131-132",
+   "epistemic": "RITUAL",
+   "data": {
+    "schema": "dedicated room/corner or temporary conversion; avoid distracting patterns; black=protection/concentration, white=purity/permeability (author scheme, intuition overrides)",
+    "stores": "tools, candles, incense, parchment, string"
+   }
+  },
+  {
+   "id": "Y064",
+   "type": "temple_layout",
+   "name": "Waite grimoire circle/triangle schema",
+   "source": "Arthur_Edward_Waite_-_The_Book_Of_Ceremonial_Magic_cd2_id456245818_size4784.md.md",
+   "page": "PDF pp.73,121-122",
+   "epistemic": "HISTORICAL",
+   "data": {
+    "elements": [
+     "fortified circle + characters/pentacles",
+     "angular figure outside/within",
+     "lights/perfumes/unguents by planet/spirit nature",
+     "consecrated defensive items"
+    ],
+    "note": "historical description, not endorsed procedure"
+   }
+  },
+  {
+   "id": "Y065",
+   "type": "tool_schema",
+   "name": "U∴D∴ 24-tool inventory",
+   "source": "Frater UD - High Magick.md.md",
+   "page": "PDF p.128",
+   "epistemic": "HISTORICAL/RITUAL",
+   "data": {
+    "tools": [
+     "temple",
+     "robe",
+     "belt",
+     "headband",
+     "sandals",
+     "dagger",
+     "cup",
+     "wand (list continues)",
+     "pentacle",
+     "altar",
+     "crown",
+     "hat",
+     "bell",
+     "incense burner",
+     "lamp",
+     "phial",
+     "oil",
+     "chain",
+     "scourge",
+     "ring",
+     "mask",
+     "mirror"
+    ],
+    "note": "reference list; author: not required all at once, acquisition over years (p.129)"
+   }
+  },
+  {
+   "id": "Y066",
+   "type": "tool_schema",
+   "name": "Tool function model",
+   "source": "Frater UD - High Magick.md.md",
+   "page": "PDF pp.129-130",
+   "epistemic": "SYMBOLIC/SPECULATIVE",
+   "data": {
+    "models": [
+     "subconscious impression/reminder",
+     "energy storage medium",
+     "psychological vs energetic explanations preserved side by side"
+    ]
+   }
+  },
+  {
+   "id": "Y067",
+   "type": "tool_schema",
+   "name": "Robe schema",
+   "source": "Frater UD - High Magick.md.md",
+   "page": "PDF pp.152-155",
+   "epistemic": "RITUAL/SYMBOLIC",
+   "data": {
+    "form": "tau-shaped, widening sleeves, mid-calf or longer",
+    "colors": {
+     "black_silk": "concentration/repellence, insulation claim",
+     "white_linen": "theonic/mystic work"
+    },
+    "group_function": "uniform anonymity, social-contrast elimination",
+    "belt": "color by working (white/black polarity, red, planetary); symbolic knots e.g. 3=Saturn"
+   }
+  },
+  {
+   "id": "Y068",
+   "type": "tool_schema",
+   "name": "Vestment color-matching (Almadel/Waite)",
+   "source": "Arthur_Edward_Waite_-_The_Book_Of_Ceremonial_Magic_cd2_id456245818_size4784.md.md",
+   "page": "PDF p.70",
+   "epistemic": "HISTORICAL",
+   "data": {
+    "rule": "oratory furniture + operator vestments same colour as Almadel/talisman",
+    "textile": "full-ensemble monochrome zoning precedent"
+   }
+  },
+  {
+   "id": "Y069",
+   "type": "tool_schema",
+   "name": "White linen garment (pseudo-Agrippa via Waite)",
+   "source": "Arthur_Edward_Waite_-_The_Book_Of_Ceremonial_Magic_cd2_id456245818_size4784.md.md",
+   "page": "PDF p.122 footnotes",
+   "epistemic": "HISTORICAL",
+   "data": {
+    "garment": "long white linen, closed front/back, to feet, girdled",
+    "variants": "Key of Solomon names/characters differ — preserve, do not merge"
+   }
+  },
+  {
+   "id": "Y070",
+   "type": "ceremonial_structure",
+   "name": "Waite literature taxonomy",
+   "source": "Arthur_Edward_Waite_-_The_Book_Of_Ceremonial_Magic_cd2_id456245818_size4784.md.md",
+   "page": "PDF p.1 contents",
+   "epistemic": "HISTORICAL",
+   "data": {
+    "parts": [
+     "literature of ceremonial magic",
+     "antiquity of rituals",
+     "white/black distinction",
+     "unprinted literature",
+     "transcendental magic rituals"
+    ],
+    "edition": "1913 2nd ed. of 1898 Book of Black Magic"
+   }
+  },
+  {
+   "id": "Y071",
+   "type": "ceremonial_structure",
+   "name": "Cooper master ritual + inner temple",
+   "source": "Phillip Cooper - Basic Sigil Magic.md.md",
+   "page": "PDF pp.76,116",
+   "epistemic": "RITUAL/SYMBOLIC",
+   "data": {
+    "outer": "color-matched altar cloth/candle/incense, quarter addressing",
+    "inner": "square room, central pool, 4 doorways with weapons (E sword, S spear/wand...)"
+   }
+  },
+  {
+   "id": "Y072",
+   "type": "textile_application",
+   "name": "Sigil-to-cloth placements (Zakroff)",
+   "source": "SIGIL - Sigil Witchery - Laura Tempest Zakroff.md.md",
+   "page": "PDF pp.104-105,163",
+   "epistemic": "RITUAL",
+   "data": {
+    "placements": [
+     "painted socks (hidden by shoes)",
+     "reverse of tie",
+     "underwear (caution note)",
+     "embroidered patch from printed fabric sheet, sewn on",
+     "fabric banner for events",
+     "small fabric pieces hung",
+     "screened shirts"
+    ],
+    "methods": [
+     "paint",
+     "stitch/embroidery",
+     "print-and-patch"
+    ]
+   }
+  },
+  {
+   "id": "Y073",
+   "type": "textile_application",
+   "name": "Henna sigil on fiber/skin",
+   "source": "SIGIL - Sigil Witchery - Laura Tempest Zakroff.md.md",
+   "page": "PDF p.119",
+   "epistemic": "HISTORICAL/RITUAL",
+   "data": {
+    "medium": "Lawsonia inermis paste, cone/syringe fine lines; also drum skins/natural fibers",
+    "safety": "avoid 'black henna' chemical products — label only"
+   }
+  },
+  {
+   "id": "Y074",
+   "type": "textile_application",
+   "name": "Tattoo permanence checklist (contrast case)",
+   "source": "SIGIL - Sigil Witchery - Laura Tempest Zakroff.md.md",
+   "page": "PDF p.118",
+   "epistemic": "RITUAL",
+   "data": {
+    "questions": [
+     "purpose",
+     "permanence",
+     "placement/visibility",
+     "color"
+    ],
+    "use": "inverse design brief for temporary cloth sigils: reversibility as feature"
+   }
+  },
+  {
+   "id": "Y075",
+   "type": "textile_application",
+   "name": "Altar-cloth zoning synthesis",
+   "source": "Phillip Cooper - Basic Sigil Magic.md.md",
+   "page": "PDF p.76 + prime PDF p.53 + waite PDF p.70",
+   "epistemic": "SYMBOLIC/RITUAL",
+   "data": {
+    "zones": [
+     "center: altar cloth color = working color",
+     "perimeter: sewn circle/quarter banners",
+     "ensemble: robe/vestment color matched or contrasted (belt)"
+    ]
+   }
+  },
+  {
+   "id": "Y076",
+   "type": "conflict",
+   "name": "Forget vs remember sigil",
+   "source": "SIGIL - Sigil Witchery - Laura Tempest Zakroff.md.md",
+   "page": "PDF p.82",
+   "epistemic": "SYMBOLIC",
+   "data": {
+    "chaos": "charge then forget/banish desire (liber_null p.38, oven p.33)",
+    "zakroff": "retain words/images as reminder of goal (p.82)",
+    "resolution": "two modes in app: forget-mode (temporary/destroyable carrier) vs reminder-mode (durable cloth)"
+   }
+  },
+  {
+   "id": "Y077",
+   "type": "conflict",
+   "name": "Letter elimination scope",
+   "source": "Phillip Cooper - Basic Sigil Magic.md.md",
+   "page": "PDF p.58",
+   "epistemic": "SYMBOLIC",
+   "data": {
+    "full_sentence": "ud_sigil p.16",
+    "first_letters_only": "cooper p.58",
+    "no_elimination": "zakroff p.82"
+   }
+  },
+  {
+   "id": "Y078",
+   "type": "conflict",
+   "name": "Servitor end-of-life",
+   "source": "Phil Hine - Chaos Servitors A Users Guide 1e.md.md",
+   "page": "PDF p.15",
+   "epistemic": "SYMBOLIC",
+   "data": {
+    "reabsorb_destroy": "hine_serv p.15",
+    "maintain_no_dissipation": "kreiter p.35",
+    "autonomy_risk": "stavish p.28 tulpa"
+   }
+  },
+  {
+   "id": "Y079",
+   "type": "conflict",
+   "name": "Name secrecy",
+   "source": "Kreiter, John - Create a Servitor - Harness the Power of Thought Forms - 2014, Independently Published.md.md",
+   "page": "PDF p.16",
+   "epistemic": "SYMBOLIC",
+   "data": {
+    "secret_never_reveal": "kreiter p.16",
+    "optional_functional": "hine_serv p.14"
+   }
+  },
+  {
+   "id": "Y080",
+   "type": "conflict",
+   "name": "Egregore definition scope",
+   "source": "Egregores - The Occul... by Mark Stavish (wizardforums.com).md.md",
+   "page": "PDF p.88",
+   "epistemic": "SYMBOLIC",
+   "data": {
+    "any_group_attitude": "stavish p.88",
+    "ritual_fed_technical_only": "stavish p.88"
+   }
+  },
+  {
+   "id": "Y081",
+   "type": "conflict",
+   "name": "Entity ontology",
+   "source": "Chaos Magic for Skeptics.md.md",
+   "page": "PDF pp.14-17",
+   "epistemic": "SYMBOLIC",
+   "data": {
+    "spiritual_external": "skeptics p.14",
+    "psychological_internal": "skeptics p.16",
+    "informational_semiotic": "skeptics p.17",
+    "rule": "never collapse; tag per record"
+   }
+  },
+  {
+   "id": "Y082",
+   "type": "conflict",
+   "name": "Robe color canon",
+   "source": "Frater UD - High Magick.md.md",
+   "page": "PDF p.154",
+   "epistemic": "SYMBOLIC",
+   "data": {
+    "black_silk_default": "ud_high p.154",
+    "white_linen_theonic": "ud_high p.154 / waite p.122",
+    "color_matched_to_working": "waite p.70 / cooper p.76"
+   }
+  },
+  {
+   "id": "Y083",
+   "type": "safety_label",
+   "name": "Gnosis method hazards (label only)",
+   "source": "Liber Null and Psychonaut by Peter J. Carroll 2022 ed (wizardforums.com).md.md",
+   "page": "PDF pp.47-49",
+   "epistemic": "RITUAL",
+   "data": {
+    "labels": [
+     "sexual methods: consent/adult only",
+     "pain/fasting/sleep deprivation/exhaustion: health risk, not recommended",
+     "hyperventilation/blackout: injury risk",
+     "asphyxiation/bondage mentions in vitimus p.89: DO NOT implement as instruction"
+    ],
+    "app_rule": "category labels + safety notice only, no how-to"
+   }
+  },
+  {
+   "id": "Y084",
+   "type": "safety_label",
+   "name": "Substance mentions (label only)",
+   "source": "CHAOS MAGIC - Hands-On Chaos Magic_ Reality M - Andrieh Vitimus.md.md",
+   "page": "PDF p.107",
+   "epistemic": "RITUAL",
+   "data": {
+    "labels": [
+     "mugwort/wormwood tea, alcohol solutions (vitimus p.107)",
+     "drug-assisted servitor Q (kreiter TOC p.3)"
+    ],
+    "app_rule": "name-only, no recipes/doses in app"
+   }
+  },
+  {
+   "id": "Y085",
+   "type": "safety_label",
+   "name": "Consent/ethics in intent design",
+   "source": "Phil Hine - Chaos Servitors A Users Guide 1e.md.md",
+   "page": "PDF pp.27-28",
+   "epistemic": "RITUAL",
+   "data": {
+    "schema": "Hine SWOT/motivation analysis before workings affecting others (hine_serv pp.27-28); pathways-available check (oven p.32)",
+    "app_rule": "intent-design checklist, no targeting templates"
+   }
+  },
+  {
+   "id": "Y086",
+   "type": "safety_label",
+   "name": "Fire/carrier disposal",
+   "source": "SIGIL - Practical Sigil Magic - Frater U._D._.md.md",
+   "page": "PDF p.18",
+   "epistemic": "RITUAL",
+   "data": {
+    "labels": [
+     "burning parchment/sigil carriers: fire safety",
+     "black henna chemical risk (zakroff p.119)"
+    ],
+    "app_rule": "safety label on destroy-carrier step"
+   }
+  }
+ ]
+}

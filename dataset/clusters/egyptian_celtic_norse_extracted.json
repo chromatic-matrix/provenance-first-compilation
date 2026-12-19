@@ -1,0 +1,1947 @@
+{
+ "cluster": "X",
+ "title": "Egyptian / Celtic / Norse deepening",
+ "date": "2026-12-19",
+ "extends": "Cluster M mythology (1,118 figure records) — figure/kinship records NOT re-extracted; X adds colour/amulet/calendar/direction/clothing/ritual schemas. Runes/Ogham tables cluster K, not duplicated.",
+ "corpus_scan": {
+  "index_items": 117706,
+  "term_hits": {
+   "egypt": 103,
+   "book_of_the_dead": 6,
+   "isis_osiris_horus_anubis_etc": 29,
+   "celtic": 48,
+   "druid": 17,
+   "irish_welsh_mabinogion_etc": 18,
+   "norse_viking_asatru_etc": 159,
+   "amulet": 24,
+   "hieroglyph": 15
+  },
+  "combined_pattern": "egypt|book of the dead|celtic|druid|norse|viking|asatru|heathen|seidr|galdr|mabinogion|tuatha",
+  "combined_hits": 248,
+  "book_format": 223,
+  "unique_titles_deduped": 95,
+  "excluded": [
+   "Evans-Wentz Tibetan Book of the Dead (out of scope, counted in hits)",
+   "AnthonyCelticTreeZodiac.PDF (personal-named, not opened)"
+  ],
+  "sources_read": 16,
+  "unique_titles_remaining_approx": 77
+ },
+ "records": [
+  {
+   "type": "egyptian_color",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 89,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "color": "black",
+   "egyptian_term": "kem",
+   "meanings": [
+    "night",
+    "death",
+    "underworld",
+    "resurrection",
+    "life",
+    "fertility"
+   ],
+   "deities": [
+    "Anubis",
+    "Osiris"
+   ],
+   "pigment": "carbon: soot/charcoal/burnt bone",
+   "notes": "interchangeable with green (fertility) and blue (night sky); kemet = black land"
+  },
+  {
+   "type": "egyptian_color",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 90,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "color": "blue",
+   "egyptian_term": "irtiu/khesbedj",
+   "meanings": [
+    "heavens",
+    "waters",
+    "life",
+    "rebirth",
+    "fertility",
+    "primal flood"
+   ],
+   "deities": [
+    "Amun-Ra",
+    "Osiris (sometimes)",
+    "Ptah",
+    "Horus",
+    "Khnum",
+    "Re-Horakhty",
+    "Nuit"
+   ],
+   "pigment": "iron+copper oxides with silica and calcium (Egyptian blue frit)",
+   "notes": "Eye of Horus amulets most often blue; interchangeable with black for heavens/underworld"
+  },
+  {
+   "type": "egyptian_color",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 90,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "color": "green",
+   "egyptian_term": "wadj",
+   "meanings": [
+    "growth",
+    "life",
+    "good deeds ('green things')",
+    "resurrection"
+   ],
+   "deities": [
+    "Osiris (green skin)",
+    "Hathor"
+   ],
+   "pigment": "copper oxide or malachite",
+   "notes": "afterlife as Field of malachite in some early texts"
+  },
+  {
+   "type": "egyptian_color",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 90,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "color": "red",
+   "egyptian_term": "desher",
+   "meanings": [
+    "blood",
+    "fire",
+    "life/regeneration",
+    "chaos",
+    "dangerous uncontrolled power",
+    "desert",
+    "foreign lands"
+   ],
+   "deities": [
+    "Set (also red hair)",
+    "Re (solar radiance)"
+   ],
+   "pigment": "oxidized iron, red ochre",
+   "notes": "red ink for evil/demon/unlucky days; 'red things' = evil acts; Eye of Re serpent amulet red"
+  },
+  {
+   "type": "egyptian_color",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 91,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "color": "white",
+   "egyptian_term": "hedj/shesep",
+   "meanings": [
+    "cleanliness",
+    "sacredness",
+    "ritual purity"
+   ],
+   "deities": [
+    "Nefertem (white lotus, silver statues)"
+   ],
+   "pigment": "chalk, gypsum",
+   "notes": "priestly clothing usually white; white = silver/lunar; White Crown of Upper Egypt, heraldic south"
+  },
+  {
+   "type": "egyptian_color",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 91,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "color": "yellow/gold",
+   "egyptian_term": "khenet/kenit",
+   "meanings": [
+    "sun",
+    "eternity",
+    "constancy",
+    "divine flesh/bones of gold"
+   ],
+   "deities": [],
+   "pigment": "yellow ochre; imported orpiment (arsenic trisulphide) — TOXIC, label only",
+   "notes": "gold used for deity statues"
+  },
+  {
+   "type": "egyptian_color",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 91,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "color": "brown/grey/orange/pink",
+   "status": "secondary only, made by adding white/black to primaries or mixing"
+  },
+  {
+   "type": "color_principle",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 89,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "principle": "hieroglyph for colour also = being/character/disposition/nature/appearance; group depictions alternate light/dark shades of a colour for perspective"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 38,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Amun",
+   "amulets": "For eye ailments",
+   "animals": [
+    "Serpent",
+    "bull",
+    "ram (with curved horns)",
+    "Nile goose",
+    "lion",
+    "bee"
+   ],
+   "colors": "Blue, red",
+   "concepts": "Protector of the common man, protection from crocodiles, scorpions and other dangerous animals, fertility, invisibility, oracle, strength, wind"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 39,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Anubis",
+   "amulets": "Knotted threads called Anubis threads used to bind supernatural enemies",
+   "animals": [
+    "Jackal",
+    "Dog",
+    "Wolf",
+    "Cobra"
+   ],
+   "colors": "Black, gold",
+   "concepts": "Protection from negativity and when travelling, finding lost items, guardian, incense & perfume, judgement, magical power, protection from curses, psychopomp"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 41,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Apophis",
+   "amulets": "None, as he represented chaos.",
+   "animals": [
+    "Serpent"
+   ],
+   "colors": "",
+   "concepts": "Chaos, destruction, enemy, renewal"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 42,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Atum",
+   "amulets": "",
+   "animals": [
+    "Ram",
+    "serpent",
+    "eel",
+    "cat",
+    "mongoose",
+    "lion",
+    "bull",
+    "lizard",
+    "ape",
+    "scarab"
+   ],
+   "colors": "Gold",
+   "concepts": "Creation, journey of life, protection from serpents and negative forces, setting Sun, totality"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 43,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Bastet",
+   "amulets": "Menat",
+   "animals": [
+    "Cat",
+    "lioness"
+   ],
+   "colors": "Green",
+   "concepts": "Eye of the Sun, nursemaid, protection during pregnancy, avenging wrong, pleasure"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 44,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Bes",
+   "amulets": "Bes figurines for protection during pregnancy and childbirth. See also notes above.",
+   "animals": [
+    "Lion"
+   ],
+   "colors": "",
+   "concepts": "Protection during pregnancy and childbirth, protection when sleeping"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 46,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Geb",
+   "amulets": "",
+   "animals": [
+    "Goose",
+    "hare"
+   ],
+   "colors": "Green",
+   "concepts": "Fertile earth, earthquakes, vegetation, crops, healing, especially of scorpion stings, kingship"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 48,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Heka (concept entry)",
+   "amulets": "",
+   "animals": [
+    "Lion",
+    "serpent"
+   ],
+   "colors": "",
+   "concepts": "Magic, power, divinity"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 49,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Heket",
+   "amulets": "Heket figurines for pregnancy and childbirth protection",
+   "animals": [
+    "Frog"
+   ],
+   "colors": "",
+   "concepts": "Childbirth, fertility, joy, primeval creation, resurrection"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 50,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Horus",
+   "amulets": "Cippi amulets for protection from snakes and scorpions",
+   "animals": [
+    "Falcon",
+    "falcon-headed crocodile",
+    "hawk"
+   ],
+   "colors": "Gold, blue",
+   "concepts": "Sun, clear vision, kingship, planets (see above), protection, victory"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 52,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Isis",
+   "amulets": "Tyet",
+   "animals": [
+    "Kite",
+    "cow",
+    "scorpion",
+    "serpent",
+    "sow"
+   ],
+   "colors": "White",
+   "concepts": "Magic, cunning, determination, healing, loyalty, motherhood, protection especially of children"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 53,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Khephri",
+   "amulets": "Scarab beetle",
+   "animals": [
+    "Scarab beetle",
+    "beetle-headed hawk"
+   ],
+   "colors": "Black",
+   "concepts": "Regeneration, becoming, dawn Sun, overcoming corruption, transformation"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 54,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Khnum",
+   "amulets": "Engraved for childbirth protection or Nile inundation",
+   "animals": [
+    "Ram",
+    "crocodile"
+   ],
+   "colors": "Blue",
+   "concepts": "Creation, childbirth, creativity, inundation, pottery"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 56,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Maat",
+   "amulets": "",
+   "animals": [],
+   "colors": "White",
+   "concepts": "Truth, justice, cosmic balance, order, judgement"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 57,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Min",
+   "amulets": "Figurines for male sexual potency",
+   "animals": [
+    "White bull",
+    "falcon",
+    "bee"
+   ],
+   "colors": "Black",
+   "concepts": "Agricultural fecundity, fertility, male sexuality, protection when travelling"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 58,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Mut",
+   "amulets": "Depict Mut as protective mother",
+   "animals": [
+    "Vulture",
+    "lioness",
+    "cat"
+   ],
+   "colors": "Blue, red",
+   "concepts": "Motherhood, oracle, protection, punishment of traitors, sovereignty"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 59,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Nefertem",
+   "amulets": "Protective amulets for child at birth",
+   "animals": [
+    "Lion"
+   ],
+   "colors": "White",
+   "concepts": "Male beauty, perfumery, rising Sun"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 60,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Neith",
+   "amulets": "Child protection, shown nursing crocodiles at her breast or as a crocodile- headed woman.",
+   "animals": [
+    "Cow",
+    "crocodile",
+    "serpent",
+    "bee",
+    "beetle"
+   ],
+   "colors": "",
+   "concepts": "Creation, mother, power, victory, war"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 61,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Nephthys",
+   "amulets": "",
+   "animals": [
+    "Kite"
+   ],
+   "colors": "Black",
+   "concepts": "Invisibility, motherhood, protection"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 62,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Nuit",
+   "amulets": "Represented as a sow, as a fertility and rebirth figure",
+   "animals": [
+    "Cow",
+    "sow"
+   ],
+   "colors": "Blue and gold",
+   "concepts": "Nourishment, regeneration, the universe"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 63,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Nun",
+   "amulets": "",
+   "animals": [],
+   "colors": "Blue",
+   "concepts": "Primal waters"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 64,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Osiris",
+   "amulets": "Djed",
+   "animals": [
+    "Bull",
+    "wolf"
+   ],
+   "colors": "Black, green, blue",
+   "concepts": "Lord of the Underworld, divine judge, kingship"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 66,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Ptah",
+   "amulets": "As a dwarf on Cippi for healing, as a Djed pillar in the Old Kingdom.",
+   "animals": [
+    "Bull (the Apis bull was said to be the ba of Ptah)"
+   ],
+   "colors": "Blue",
+   "concepts": "Arts, crafts, hearing, metalwork, pottery, prayer, sculpting Plant Moringa tree"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 67,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Re",
+   "amulets": "For veneration, and to right wrongs",
+   "animals": [
+    "Bull",
+    "cat",
+    "child",
+    "falcon",
+    "hawk",
+    "heron",
+    "lion",
+    "phoenix",
+    "ram",
+    "scarab",
+    "serpent",
+    "vulture"
+   ],
+   "colors": "Gold, red",
+   "concepts": "Sun, creation, order, protection, regular travel, Regulus (the star)"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 68,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Sekhmet",
+   "amulets": "Figures of Sekhmet",
+   "animals": [
+    "Lioness",
+    "cobra"
+   ],
+   "colors": "Red",
+   "concepts": "Strength of the midday Sun, divine retribution, fighting the Evil Eye, fire, healing, misfortune, especially infectious diseases, setting bones, victory in battle"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 70,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Serket",
+   "amulets": "Scorpion amulets to protect from poisonous bites and stings",
+   "animals": [
+    "Scorpion",
+    "crocodile",
+    "lioness",
+    "serpent"
+   ],
+   "colors": "",
+   "concepts": "Childbirth, motherhood, protection, rebirth"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 71,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Seshat",
+   "amulets": "",
+   "animals": [
+    "Leopard"
+   ],
+   "colors": "",
+   "concepts": "Writing, astronomy, building, knowledge, mathematics, record-keeping"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 72,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Set",
+   "amulets": "Gems engraved with Set were used to prevent miscarriage and heavy bleeding",
+   "animals": [
+    "Set beast",
+    "fenekh fox",
+    "antelope",
+    "ass",
+    "bull",
+    "crocodile",
+    "hippopotamus",
+    "leopard",
+    "oryx",
+    "panther",
+    "pig"
+   ],
+   "colors": "Red",
+   "concepts": "Non-conceptual sex, including homosexual sex, dealing with negativity, desert, fighting demons and chaos, iron-working, sea, strength, untamed force of nature, violence"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 73,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Shu",
+   "amulets": "Shown supporting the sun disk, for protection from poison",
+   "animals": [
+    "Lion"
+   ],
+   "colors": "0",
+   "concepts": "Air, light, renewal, wind"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 75,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Sobek",
+   "amulets": "Depicting Sobek for fertility and protection",
+   "animals": [
+    "Crocodile"
+   ],
+   "colors": "Green",
+   "concepts": "Fertility, might, vegetation, water"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 76,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Sothis",
+   "amulets": "",
+   "animals": [
+    "Cow",
+    "dog"
+   ],
+   "colors": "Blue",
+   "concepts": "Inundation, guide, mother, nurse, Sirius"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 77,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Taweret",
+   "amulets": "Protective depictions for safe childbirth",
+   "animals": [
+    "Hippopotamus",
+    "cat"
+   ],
+   "colors": "",
+   "concepts": "Childbirth protection, protection, water"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 78,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Tefnut",
+   "amulets": "",
+   "animals": [
+    "Lioness",
+    "serpent"
+   ],
+   "colors": "",
+   "concepts": "Dew, moisture, saliva, water"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 79,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Thoth",
+   "amulets": "As Ibis or Baboon to aid in writing or magic",
+   "animals": [
+    "Ibis",
+    "baboon"
+   ],
+   "colors": "Green",
+   "concepts": "Magic, fate, messenger, writing, precognition, incorruptibility, truth"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 80,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Wepwawet",
+   "amulets": "",
+   "animals": [
+    "Jackal"
+   ],
+   "colors": "Grey",
+   "concepts": "Beginnings, psychopomp, punishment, strength, war"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 48,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Hathor",
+   "colors": "Green, blue, red",
+   "notes": "red dress; 'Mistress of the red cloth' (p47); Seven Hathors pronounce newborn fate; menat collar sacred to her (App. A p193)"
+  },
+  {
+   "type": "egyptian_deity_correspondence",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 68,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "deity": "Sekhmet (title)",
+   "notes": "'Lady of the Red Linen'; ruby sacred stone; Hathor/Sekhmet as two parts of same goddess in some views"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 190,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Ab/Ieb",
+   "form": "stylised heart",
+   "use": "truth/judgement; placed on mummies; commonly carnelian"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 190,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Ankh",
+   "form": "life hieroglyph",
+   "use": "health, longevity"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 190,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Anubis figure",
+   "form": "jackal god",
+   "use": "protection vs evil/restless ghosts"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 191,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Ba",
+   "form": "human-headed falcon",
+   "use": "soul ready to move on; placed on mummy"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 191,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Bastet figure",
+   "form": "cat goddess",
+   "use": "snakes; New Year gift vs misfortune"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 191,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Bes figure",
+   "form": "dwarf god",
+   "use": "pregnant mothers, newborns"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 191,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Shen/Shenu (cartouche)",
+   "form": "encircling ring",
+   "use": "eternity, protection, permanence; names written inside"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 192,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Cippus",
+   "form": "Horus stela",
+   "use": "venom/bites, snakes, scorpions; worn small or placed in house/grave"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 192,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Djed pillar",
+   "form": "stylised spine/Osiris",
+   "use": "stability, regeneration, protection"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 192,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Horus figure",
+   "form": "hawk god",
+   "use": "evil and chaos"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 193,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Isis figure",
+   "form": "goddess",
+   "use": "protection, family bonds"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 193,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Menat",
+   "form": "wide beaded collar",
+   "use": "Hathor; birth/fertility/life/potency/renewal; love charm"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 193,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Nefer",
+   "form": "heart+trachea sign",
+   "use": "happiness, youth, good fortune; bead strings"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 193,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Ren",
+   "form": "name in a shen",
+   "use": "personalised protection"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 193,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Sa",
+   "form": "protection sign",
+   "use": "magical potency; Bes/Taweret, newborns; carved on magic wands"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 194,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Scarab",
+   "form": "Khephri beetle",
+   "use": "safe transition life to death"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 194,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Sekhmet figure",
+   "form": "lioness goddess",
+   "use": "New Year gift vs misfortune"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 194,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Sema",
+   "form": "lungs+trachea",
+   "use": "breath after death; union of Upper/Lower Egypt; chest of mummy"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 194,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Shabti",
+   "form": "worker figure",
+   "use": "answers/performs tasks for deceased in underworld"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 194,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Taweret figure",
+   "form": "hippopotamus goddess",
+   "use": "pregnant mothers, newborns"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 194,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Tyet",
+   "form": "Knot/Girdle of Isis",
+   "use": "life/welfare, eternal life, renewal; neck of living and mummy"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 195,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Uat",
+   "form": "papyrus sceptre",
+   "use": "expansion, growth, energy"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 195,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Urs",
+   "form": "pillow/headrest",
+   "use": "protective headrest at back of mummy neck"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 195,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Usekh",
+   "form": "wide beaded collar",
+   "use": "chest/throat protection; other charms worn in it"
+  },
+  {
+   "type": "egyptian_amulet",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 195,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "name": "Utchat/Udjat Eye",
+   "form": "Eye of Horus",
+   "use": "protection vs evil; eye conditions in medical papyri"
+  },
+  {
+   "type": "amulet_system",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 189,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "system": "Sau = amuletic magic, dedicated professional makers; two main types: written on papyrus, carved crystal/faience; bead strings with several amulets; mummies with dozens placed strategically in wrappings"
+  },
+  {
+   "type": "magic_taxonomy",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 19,
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "terms": {
+    "heka": "magic as preventative/crisis management, intent+action+effect",
+    "akhu": "spells/enchantments practised by the dead",
+    "sau": "amuletic magic"
+   }
+  },
+  {
+   "type": "textile_rite",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 187,
+   "epistemic_tags": [
+    "RITUAL",
+    "HISTORICAL"
+   ],
+   "rite": "statue dressing cloth sequence",
+   "sequence": [
+    "remove red cloth left from previous day (purification)",
+    "purify statue water+incense",
+    "white cloth (safeguard from enemies)",
+    "blue cloth (hide the face)",
+    "green cloth (bodily health)",
+    "red cloth (protection)"
+   ],
+   "note": "~1 minute per cloth in modern reconstruction"
+  },
+  {
+   "type": "textile_rite",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 179,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "rite": "epagomenal linen amulet",
+   "details": "5 epagomenal deities (Osiris, Horus, Set, Isis, Nephthys) drawn on clean white linen on day 1, words spoken 4x, worn at neck 5 days"
+  },
+  {
+   "type": "textile_rite",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 176,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "rite": "knotted garment threads",
+   "details": "7 threads from garment edge made into 7 knots (migraine ligature spell; efficacy SPECULATIVE, not extracted as instruction)"
+  },
+  {
+   "type": "textile_rite",
+   "source": "Borghouts, J. F. - Ancient Egyptian Magical Texts (Nisaba) - 1978. E. J. Brill.md",
+   "page": 8,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "rite": "red linen wrappings",
+   "details": "seven Hathors described clothed in wrappings of red linen (text 1)"
+  },
+  {
+   "type": "textile_rite",
+   "source": "Borghouts, J. F. - Ancient Egyptian Magical Texts (Nisaba) - 1978. E. J. Brill.md",
+   "page": 9,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "rite": "fine linen figure",
+   "details": "drawn figure on fine linen applied to throat (text 6); also words over fine linen p14; deities drawn in myrrh on fine-linen bandage p16"
+  },
+  {
+   "type": "textile_rite",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 198,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "rite": "black cloth dream oracle",
+   "details": "Bes drawing on hand enveloped in black cloth consecrated to Isis, remainder wound round neck (BM Papyrus 122 via Rankine); ink ingredients include cinnabar — TOXIC label only, recipe not reproduced"
+  },
+  {
+   "type": "purity_rule",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 152,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "rule": "priest/magician purity: avoid leather and wool clothing (animal substances), cult-animal flesh, beans/fish/pork in some regimes; ritual bathing at least 2x day + 2x night"
+  },
+  {
+   "type": "afterlife_schema",
+   "source": "Allen - The Book of the Dead.md",
+   "page": 107,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "schema": "Spell 125 judgement",
+   "elements": [
+    "broad hall of the Two Truths",
+    "42 gods/jurors named",
+    "negative confession / declarations of innocence",
+    "vignette: Two Truths enthroned, double doors, 42 jurors"
+   ],
+   "note": "Allen based on 18th-dyn. witnesses Aa/Ce; spell-numbering variants in TB2/TB6"
+  },
+  {
+   "type": "afterlife_schema",
+   "source": "Allen - The Book of the Dead.md",
+   "page": 16,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "schema": "going forth by day",
+   "elements": [
+    "Field of Rushes (food, barley/wheat)",
+    "bread/beer/meat from altar of Osiris",
+    "any form wished",
+    "re-enter seat unhindered"
+   ],
+   "note": "rubric: known on earth or written on coffin"
+  },
+  {
+   "type": "afterlife_schema",
+   "source": "The Ancient Egyptian Prayerbook -- Tamara L Siuda -- 2013 .md",
+   "page": 8,
+   "epistemic_tags": [
+    "RITUAL",
+    "HISTORICAL"
+   ],
+   "schema": "42 Purifications (Declarations of Innocence) as liturgical unit; New Moon Pesdjentiu and Full Moon Tepy-Semdet festivals for akhu"
+  },
+  {
+   "type": "afterlife_schema",
+   "source": "MAGIC - The sacred magic of ancient Egypt _ the spiritual practice -- Clark, Rosemary.md",
+   "page": 13,
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "schema": "Worlds of Creation figure series",
+   "elements": [
+    "Manu",
+    "Aakhut",
+    "Rostau",
+    "Ament",
+    "Maati goddesses",
+    "Seven Cosmic Powers",
+    "Forty-Two Neteru (cosmic and terrestrial)"
+   ],
+   "note": "modern synthesis (Clark), not primary-source enumeration — tag accordingly"
+  },
+  {
+   "type": "number_schema",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 93,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "schema": "sacred numbers: major 2,3,4,7; 5 and 6 notably absent as major numbers; 1=creation/monad, 2=complementary duality (red+white crowns nested)"
+  },
+  {
+   "type": "calendar_schema",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 158,
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "schema": "3 seasons x 4 months x 30 days + 5 epagomenal days = 365",
+   "seasons": {
+    "Akhet (Inundation)": [
+     "Djehuti",
+     "Paope",
+     "Hathor",
+     "Koiahk"
+    ],
+    "Peret (Emergence)": [
+     "Tobe",
+     "Mshir",
+     "Paremhotep",
+     "Parmoute"
+    ],
+    "Shemu (Harvest)": [
+     "Pashons",
+     "Paone",
+     "Epep",
+     "Mesore"
+    ]
+   },
+   "note": "month names Middle/New Kingdom Memphis-area set; year starts Sirius rising/Nile inundation; Rankine maps epagomenal to 27-31 July, New Year 1 Aug — a modern fixed mapping, rival mappings exist (see conflict)"
+  },
+  {
+   "type": "calendar_schema",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 157,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "schema": "day = 12 day-hours + 12 night-hours, variable length until New Kingdom standardisation; linear time in 7 stages (Pinch) ending return to chaos"
+  },
+  {
+   "type": "calendar_schema",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 159,
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "schema": "festival/auspices day tables per month (good/bad days; magic avoided on bad days, feasts allowed)",
+   "examples": [
+    "1 Djehuti: New Year, Rising of Sothis, Feast of Thoth/Osiris",
+    "25 Djehuti: Feast of Lights of Isis",
+    "26/27 Djehuti: battle then peace of Horus and Set",
+    "26 Paope: lighting the fires of Neith"
+   ],
+   "note": "temple calendars differed by deity — guide only, per Rankine p158"
+  },
+  {
+   "type": "direction_schema",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 185,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "schema": "funerary guardian directions (no elemental quarters in Egyptian worldview)",
+   "directions": {
+    "east": "Serket",
+    "south": "Isis",
+    "west": "Neith",
+    "north": "Nephthys"
+   },
+   "note": "clockwise/sunwise movement; anticlockwise = chaos vs Maat (p184)"
+  },
+  {
+   "type": "direction_schema",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 155,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "schema": "Ritual of the Four Balls (Abydos, protection of Osiris)",
+   "directions": {
+    "south": "Wadjet",
+    "north": "Sekhmet",
+    "east": "Bastet",
+    "west": "Sechemtet"
+   },
+   "note": "lion-headed goddess aspects of Re on clay balls thrown daily"
+  },
+  {
+   "type": "direction_schema",
+   "source": "FOR BEGINNERS - Egyptian Paganism (For Beginner - Jocelyn Almond;Keith Seddon.md",
+   "page": 27,
+   "epistemic_tags": [
+    "RITUAL",
+    "SPECULATIVE"
+   ],
+   "schema": "modern elemental quarter candles (Almond/Seddon)",
+   "directions": {
+    "east": "yellow/air",
+    "south": "red/fire",
+    "west": "blue/water",
+    "north": "black/earth"
+   },
+   "note": "their own low-magic variant differs (blue for air...); neter candle colour from Egyptian art, else white"
+  },
+  {
+   "type": "ritual_timing",
+   "source": "The Ancient Egyptian Prayerbook -- Tamara L Siuda -- 2013 .md",
+   "page": 22,
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "schema": "Senut daily rite; formal state rituals sunrise/noon/sunset/midnight in festival year; images served 3x daily (Rosetta Stone citation)"
+  },
+  {
+   "type": "ritual_timing",
+   "source": "Circle of the Sun_ Rites and Celebrations for Egyptian Pagans and Kemetics.md",
+   "page": 31,
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "schema": "solar addresses: Khepri morning / Ra-Horakhety noon / Ra-Atum evening (3 stations)"
+  },
+  {
+   "type": "celtic_station",
+   "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md",
+   "page": 78,
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "station": "Samhuinn",
+   "date": "Nov 1",
+   "planet": "Moon",
+   "element": "Gwyar",
+   "colors": "violet and silver",
+   "emblem": "cauldron",
+   "note": "Greer Table 2-3, AODA Druid magic system — modern construction, see conflict on antiquity"
+  },
+  {
+   "type": "celtic_station",
+   "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md",
+   "page": 78,
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "station": "Alban Arthuan",
+   "date": "Dec 21",
+   "planet": "Sun",
+   "element": "Nwyfre",
+   "colors": "white and gold",
+   "emblem": "crown",
+   "note": "Greer Table 2-3, AODA Druid magic system — modern construction, see conflict on antiquity"
+  },
+  {
+   "type": "celtic_station",
+   "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md",
+   "page": 78,
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "station": "Imbolc",
+   "date": "Feb 2",
+   "planet": "Earth",
+   "element": "Calas",
+   "colors": "brown and black",
+   "emblem": "circle of candles",
+   "note": "Greer Table 2-3, AODA Druid magic system — modern construction, see conflict on antiquity"
+  },
+  {
+   "type": "celtic_station",
+   "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md",
+   "page": 78,
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "station": "Alban Eiler",
+   "date": "Mar 22",
+   "planet": "Saturn",
+   "element": "Earth",
+   "colors": "indigo and red",
+   "emblem": "dragon",
+   "note": "Greer Table 2-3, AODA Druid magic system — modern construction, see conflict on antiquity"
+  },
+  {
+   "type": "celtic_station",
+   "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md",
+   "page": 78,
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "station": "Belteinne",
+   "date": "May 1",
+   "planet": "Jupiter",
+   "element": "Water",
+   "colors": "sky blue and orange",
+   "emblem": "hirlas (mead horn)",
+   "note": "Greer Table 2-3, AODA Druid magic system — modern construction, see conflict on antiquity"
+  },
+  {
+   "type": "celtic_station",
+   "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md",
+   "page": 78,
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "station": "Alban Heruin",
+   "date": "June 21",
+   "planet": "Mars",
+   "element": "Fire",
+   "colors": "red and yellow",
+   "emblem": "three rays",
+   "note": "Greer Table 2-3, AODA Druid magic system — modern construction, see conflict on antiquity"
+  },
+  {
+   "type": "celtic_station",
+   "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md",
+   "page": 78,
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "station": "Lughnasadh",
+   "date": "Aug 1",
+   "planet": "Venus",
+   "element": "Air",
+   "colors": "gold and green",
+   "emblem": "fiery wheel",
+   "note": "Greer Table 2-3, AODA Druid magic system — modern construction, see conflict on antiquity"
+  },
+  {
+   "type": "celtic_station",
+   "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md",
+   "page": 78,
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "station": "Alban Elued",
+   "date": "Sept 23",
+   "planet": "Mercury",
+   "element": "Spirit",
+   "colors": "leaf green and blue",
+   "emblem": "silver branch",
+   "note": "Greer Table 2-3, AODA Druid magic system — modern construction, see conflict on antiquity"
+  },
+  {
+   "type": "celtic_calendar_history",
+   "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md",
+   "page": 76,
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "schema": "4 solar stations (Druid Revival, by late 18th c.) + 4 Irish/Scottish festivals (Samhuinn/Imbolc/Belteinne/Lughnasadh) fused by Nichols/Gardner early 1950s into 8fold wheel; no pre-Gardner/Murray trace of exactly-eight calendar (Greer)"
+  },
+  {
+   "type": "celtic_element_schema",
+   "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md",
+   "page": 70,
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "schema": "5 elements (air E/spring/dawn, fire S/summer/noon, water W/autumn/dusk, earth N/winter/midnight, spirit center) with spirit triad nwyfre (above)/gwyar (below)/calas (within) = 7 elements; 3=spirit, 4=matter, 7=universe"
+  },
+  {
+   "type": "celtic_element_schema",
+   "source": "Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md",
+   "page": 71,
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "schema": "Ogham fews as 5x5 element-subelement grid (each aicme one element, each few a subelement) — alphabet itself cluster K, not re-extracted"
+  },
+  {
+   "type": "celtic_grade",
+   "source": "FOLK MAGIC -  D.J. Conway - Celtic Magic (2002, Llewellyn Publications) - libgen.li.md",
+   "page": 93,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SPECULATIVE"
+   ],
+   "schema": "three divisions with robe colours",
+   "grades": {
+    "Bards (poets)": "blue robes",
+    "Ovates (prophets/philosophers)": "green",
+    "Druid priests": "white"
+   },
+   "note": "Conway's claim; Irish Ovates+Bards = Filid. Popular synthesis — treat robe colours as SPECULATIVE pending primary source"
+  },
+  {
+   "type": "celtic_grade",
+   "source": "DRUIDRY - The Book of Druidry - Kristoffer Hughes.md",
+   "page": 90,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "schema": "modern OBOD three grades Bard/Ovate/Druid; Druid popularly white-robed (Hughes flags romantic image p74); awen = inspiration/holy breath (p10)"
+  },
+  {
+   "type": "celtic_direction_schema",
+   "source": "FOLK MAGIC -  D.J. Conway - Celtic Magic (2002, Llewellyn Publications) - libgen.li.md",
+   "page": 41,
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "schema": "element candle colours: Celtic red E / white S / grey W / black N vs Wiccan yellow E / red S / blue W / dark green N (Conway, both preserved)"
+  },
+  {
+   "type": "celtic_clothing",
+   "source": "FOLK MAGIC -  D.J. Conway - Celtic Magic (2002, Llewellyn Publications) - libgen.li.md",
+   "page": 101,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SPECULATIVE"
+   ],
+   "schema": "wool clothing dyed bright clear red/green/blue/yellow; rectangular cloaks pinned right shoulder, bright plaids/checks/stripes; later hooded knee capes",
+   "dyes": {
+    "woad (glastum/lliwur glas)": "blue",
+    "acorns": "brown shades",
+    "Queen Anne's lace": "yellow-green",
+    "alder bark": "red",
+    "alder flowers": "green",
+    "alder twigs": "brown"
+   }
+  },
+  {
+   "type": "celtic_clothing",
+   "source": "FOLK MAGIC -  D.J. Conway - Celtic Magic (2002, Llewellyn Publications) - libgen.li.md",
+   "page": 141,
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ],
+   "schema": "fairy clothing colours: green favourite, red next; elves green, Manx fairies blue, white occasional; green thereby associated with death in some lore"
+  },
+  {
+   "type": "celtic_otherworld",
+   "source": "FOLK MAGICK - Magic of the Celtic Otherworld_ - Stephen Blamires.md",
+   "page": 68,
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "schema": "Otherworld as extension of this world, inhabitants not all-knowing; Sidhe powerful/independent, not diminutive sprites; courtesy/hospitality protocol; intuition as decision-maker there vs logic here"
+  },
+  {
+   "type": "celtic_otherworld",
+   "source": "FOLK MAGICK - Magic of the Celtic Otherworld_ - Stephen Blamires.md",
+   "page": 67,
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "schema": "robe practice: symbols/devices sewn into fabric, colour chosen magically, uniform group robes = equality (Blamires)"
+  },
+  {
+   "type": "celtic_otherworld",
+   "source": "MYTH - Celtic Myth & Magick_ Harness t - Edain McCoy.md",
+   "page": 68,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SPECULATIVE"
+   ],
+   "schema": "skyclad vs robed debate; McCoy: ritual nudity probably not ancient Celtic, warrior disrobing (Polybius 225 BCE cited) linked to life-force expansion; medieval-fantasy robe styles not Celtic (p71)"
+  },
+  {
+   "type": "norse_practitioner",
+   "source": "Dean Kirkland - Seidr Magic.md",
+   "page": 38,
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "terms": {
+    "volva": "staff-bearer, general female seidr-worker, divination with dead/deities, Norn associations",
+    "spakona": "prophetess (implied contrast)",
+    "seidkona": "seidr woman",
+    "visendakona": "wise woman/cunning woman",
+    "galdrakona": "galdr specialist, chants/magical sounds (galdr ~ crowing/cawing)",
+    "fjolkyngiskona": "folk-magic: charms/herbs/potions, village-level",
+    "myrkrida/kveldrida/trollrida": "dark/evening/troll-rider terms"
+   },
+   "note": "male counterparts p41: fjolkyngismadr, visendamadr, tauframadr"
+  },
+  {
+   "type": "norse_seidr_schema",
+   "source": "Dean Kirkland - Seidr Magic.md",
+   "page": 34,
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "schema": "no drums in Norse seidr graves (Price 2019 cited); staffs (seidstafir) defining grave feature; volva < volr staff; Thorbjorg (Eirik's saga) staff + varðloka chant as trance technology"
+  },
+  {
+   "type": "norse_seidr_schema",
+   "source": "Dean Kirkland - Seidr Magic.md",
+   "page": 91,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "schema": "hood pulled down covering face/eyes to seal light (Thorbjorg description + archaeology); scarf/blindfold modern substitutes"
+  },
+  {
+   "type": "norse_seidr_schema",
+   "source": "seidr-the-gate-is-open-katie-gerrard-1905297521.md",
+   "page": 11,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SPECULATIVE"
+   ],
+   "schema": "seidr etymology debated: Paxson sing/speak (cf galdr song/incantation), sit, seance links; terminology seidkona/gydia/seidrmann/seidhjallr (high-seat platform) p12"
+  },
+  {
+   "type": "norse_seidr_schema",
+   "source": "seidr-the-gate-is-open-katie-gerrard-1905297521.md",
+   "page": 6,
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "schema": "High Seat rite structure (Gerrard chapters: Volva/Seer/Sorceress/High Seat/Dead/Other/Gods); attendees focus solely on Seer (p20)"
+  },
+  {
+   "type": "norse_world_schema",
+   "source": "Dean Kirkland - Seidr Magic.md",
+   "page": 42,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "schema": "fire/ice duality -> Muspelheim/Niflheim among nine worlds; number 3 = Wyrd and greater Norns; three spheres traversal (cover/thesis) vs middle-world witchcraft (p19)",
+   "note": "Nine Worlds rival lists already cluster M — not re-extracted"
+  },
+  {
+   "type": "norse_ritual_schema",
+   "source": "PAGAN MAGIC - A Practical Heathen's Guide to - Patricia M. Lafayllve.md",
+   "page": 19,
+   "epistemic_tags": [
+    "RITUAL",
+    "HISTORICAL"
+   ],
+   "schema": "two main heathen rituals: blot (offering/sacrifice, word relates to blood) and sumble (toasting)"
+  },
+  {
+   "type": "norse_ritual_schema",
+   "source": "PAGAN MAGIC - A Practical Heathen's Guide to - Patricia M. Lafayllve.md",
+   "page": 220,
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "schema": "Yule: begins solstice after Mothers' Night, 12 nights, candle lit each sunset; one of two most sacred holidays"
+  },
+  {
+   "type": "norse_ritual_schema",
+   "source": "PAGAN MAGIC - A Practical Heathen's Guide to - Patricia M. Lafayllve.md",
+   "page": 217,
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "schema": "fourteen blots for the holy tides (chapter); named in sample: Mothers' Night/disr, Odin blot (winter Wild Hunt), Charming of the Plow, Ostara, sunwheel burning, Winternights (begins winter, end of Oct, p237)"
+  },
+  {
+   "type": "norse_ritual_schema",
+   "source": "Anthony_Arndt_-_Blotar_A_Brief_Guide_to_Asatru_Ritual_cd9_id1998105838_size456.md",
+   "page": 1,
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "schema": "blot mechanics: hail calls, ancestor plate, need-fire, hazelwood stakes + natural-fiber rope boundary sanctified by fire procession (probably counter-clockwise), hammer hallowing from north clockwise, Thor-hallow formula"
+  },
+  {
+   "type": "norse_ritual_schema",
+   "source": "PAGAN MAGIC - A Practical Heathen's Guide to - Patricia M. Lafayllve.md",
+   "page": 166,
+   "epistemic_tags": [
+    "RITUAL",
+    "HISTORICAL"
+   ],
+   "schema": "modern seidh variation: kindred-only vs travelling festival seers; saga pattern = seidhworkers came at need, community-focused"
+  },
+  {
+   "type": "conflict",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md | Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md | FOLK MAGIC -  D.J. Conway - Celtic Magic (2002, Llewellyn Publications) - libgen.li.md",
+   "page": null,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "topic": "direction colours: Egyptian",
+   "scheme_a": "Heka: no elemental quarters; funerary guardians Serket E/Isis S/Neith W/Nephthys N; Four Balls Wadjet S/Sekhmet N/Bastet E/Sechemtet W",
+   "scheme_b": "Almond/Seddon: elemental candles yellow-air E/red-fire S/blue-water W/black-earth N (+ differing low-magic variant)",
+   "note": "modern elemental scheme must not be labelled ancient Egyptian"
+  },
+  {
+   "type": "conflict",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md | Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md | FOLK MAGIC -  D.J. Conway - Celtic Magic (2002, Llewellyn Publications) - libgen.li.md",
+   "page": null,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "topic": "direction colours: Celtic",
+   "scheme_a": "Conway Celtic: red E/white S/grey W/black N",
+   "scheme_b": "Conway Wiccan: yellow E/red S/blue W/dark green N; Greer 5-element air E/fire S/water W/earth N/spirit center",
+   "note": "three rival quarter schemes preserved"
+  },
+  {
+   "type": "conflict",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md | Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md | FOLK MAGIC -  D.J. Conway - Celtic Magic (2002, Llewellyn Publications) - libgen.li.md",
+   "page": null,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "topic": "eightfold wheel antiquity",
+   "scheme_a": "popular belief: ancient Celtic calendar",
+   "scheme_b": "Greer: 4+4 fusion by Nichols/Gardner early 1950s, no earlier exactly-eight trace",
+   "note": "label RITUAL/modern, not HISTORICAL-ancient"
+  },
+  {
+   "type": "conflict",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md | Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md | FOLK MAGIC -  D.J. Conway - Celtic Magic (2002, Llewellyn Publications) - libgen.li.md",
+   "page": null,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "topic": "druid robe colours",
+   "scheme_a": "Conway: Bards blue/Ovates green/Druids white as ancient divisions",
+   "scheme_b": "Hughes: white-robed Druid is romantic/Revival image; grades are modern OBOD structure",
+   "note": "robe-colour antiquity SPECULATIVE"
+  },
+  {
+   "type": "conflict",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md | Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md | FOLK MAGIC -  D.J. Conway - Celtic Magic (2002, Llewellyn Publications) - libgen.li.md",
+   "page": null,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "topic": "egyptian new year date",
+   "scheme_a": "Rankine fixed mapping: epagomenal 27-31 July, New Year 1 Aug",
+   "scheme_b": "Circle of the Sun: traditional New Year mid-July (CES parties); Sirius rising now beginning of August (Rankine p158)",
+   "note": "calendar anchoring varies by era/system — app must show which mapping"
+  },
+  {
+   "type": "conflict",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md | Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md | FOLK MAGIC -  D.J. Conway - Celtic Magic (2002, Llewellyn Publications) - libgen.li.md",
+   "page": null,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "topic": "seidr trance technology",
+   "scheme_a": "core-shamanism model: drum journeying",
+   "scheme_b": "Kirkland/Price: no drums in volva graves; staff + varðloka chant + hood",
+   "note": "do not default Norse preset to drum"
+  },
+  {
+   "type": "conflict",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md | Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md | FOLK MAGIC -  D.J. Conway - Celtic Magic (2002, Llewellyn Publications) - libgen.li.md",
+   "page": null,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "topic": "black/green/blue interchange",
+   "scheme_a": "black = death/underworld",
+   "scheme_b": "black interchangeable with green (fertility/resurrection) and blue (night sky/underworld) in Egyptian usage",
+   "note": "single-meaning colour chips would falsify the system"
+  },
+  {
+   "type": "conflict",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md | Greer, John Michael - The Druid Magic Handbook-Ritual Magic Rooted in the Living Earth.md | FOLK MAGIC -  D.J. Conway - Celtic Magic (2002, Llewellyn Publications) - libgen.li.md",
+   "page": null,
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "topic": "red valence",
+   "scheme_a": "red = chaos/Set/desert/evil ink",
+   "scheme_b": "red = blood/fire/life/regeneration, Re's radiance, Hathor/Sekhmet red cloth/linen titles",
+   "note": "context-dependent valence preserved"
+  },
+  {
+   "type": "safety_label",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 91,
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "material": "orpiment (arsenic trisulphide) yellow pigment",
+   "rule": "label only — never a dye/pigment recommendation; no preparation instructions extracted"
+  },
+  {
+   "type": "safety_label",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 198,
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "material": "cinnabar in dream-oracle ink",
+   "rule": "label only — never a dye/pigment recommendation; no preparation instructions extracted"
+  },
+  {
+   "type": "safety_label",
+   "source": "Heka The Practices of Ancient Egyptian Ritual and Magic.md",
+   "page": 90,
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "material": "malachite/copper-oxide green pigment (historical)",
+   "rule": "label only — never a dye/pigment recommendation; no preparation instructions extracted"
+  }
+ ]
+}

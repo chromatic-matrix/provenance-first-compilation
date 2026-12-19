@@ -1,0 +1,1594 @@
+{
+ "cluster": "V",
+ "title": "Dream / Astral / Lucid",
+ "generated": "2026-12-19",
+ "index_matches": 273,
+ "book_format_matches": 239,
+ "unique_titles_after_dedupe_approx": 118,
+ "search_pattern": "dream|astral|lucid|out.of.body|\\bobe\\b|oneiromancy|sleep paralysis|projection",
+ "sources_read": [
+  {
+   "file": "Exploring The World Of Lucid Dreaming - S Laberge.md",
+   "role": "lucid-dream science/techniques (MILD/WILD/state-testing)",
+   "words": 96445
+  },
+  {
+   "file": "DREAMS - The Art of Lucid Dreaming - Clare R. Johnson.md",
+   "role": "60+ lucid practices, reality checks, hypnagogia, sleep paralysis",
+   "words": 64311
+  },
+  {
+   "file": "Astral Dynamics - A NEW Approach to Out-of-Body Experiences.md",
+   "role": "OBE exit techniques, body/plane hierarchy",
+   "words": 162846
+  },
+  {
+   "file": "ASTRAL PROJECTIONS - Donald Tyson - Soul Flight_ Astral Projection and the Magical Universe (2007, Llewellyn Publications) - libgen.li.md",
+   "role": "astral history, Theosophical bodies, Golden Dawn doorways",
+   "words": 135745
+  },
+  {
+   "file": "Holloway, Gillian - Complete Dream Book.md",
+   "role": "common-dream scenarios, contextual symbol reading",
+   "words": 115367
+  },
+  {
+   "file": "Betty Bethards The Dream Book.md",
+   "role": "alphabetical symbol lexicon, astral-exit reading",
+   "words": 54921
+  },
+  {
+   "file": "DREAMS - Llewellyn's complete dictionary of dreams _ over 1,000 dream.md",
+   "role": "1,000+ entry dream dictionary (sampled)",
+   "words": 123209
+  },
+  {
+   "file": "DREAMS - Dreaming the Divine_ Techniques - Scott Cunningham.md",
+   "role": "dream incubation history, deities, sacred symbols",
+   "words": 42446
+  },
+  {
+   "file": "Taunton, Gwendolyn - The Path of Shadows - Chthonic Gods, Oneiromancy, Necromancy in Ancient Greece - 2018, Manticore Press.md",
+   "role": "Greek oneiromancy/incubation, Artemidorus, PGM dream oracle",
+   "words": 35124
+  },
+  {
+   "file": "19783924-Carlos-Castaneda-09-The-Art-of-Dreaming.md",
+   "role": "seven gates, energy body, assemblage point",
+   "words": 87765
+  },
+  {
+   "file": "Aleister_Crowley_-_Control_of_The_Astral_Body_cd4_id2016520903_size91.md",
+   "role": "body-of-light terminology, separation tricks (attribution unverified)",
+   "words": 2540
+  },
+  {
+   "file": "Hacking_the_Out_of_Body_Experience_Leveraging_Science_to_Induce.md",
+   "role": "TPJ/PFC neuroscience framing, sleep-cycle model",
+   "words": 66474
+  },
+  {
+   "file": "Nicholls, Graham - Navigating the Out-of-Body Experience - Special Revised and Expanded 2nd Edition - 2024.md",
+   "role": "OBE typology, vibrational state, paralysis scepticism",
+   "words": 94610
+  },
+  {
+   "file": "Steve_Roberts_-_Zhine_Tibetan_Dream_Yoga_cd2_id1391486392_size915.md",
+   "role": "Tibetan dream yoga, six yogas, dream types",
+   "words": 10342
+  },
+  {
+   "file": "Advanced Lucid Dreaming - The Power of Supplements.md",
+   "role": "supplement taxonomy (names only), REM rebound, neurotransmitters",
+   "words": 44002
+  },
+  {
+   "file": "Extraordinary Dreams and How to Work with Them by Stanley Krippner.md",
+   "role": "extraordinary-dream taxonomy, dream theories",
+   "words": 76634
+  }
+ ],
+ "ocr_queue": [
+  {
+   "file": "COMPLETE BOOK - Llewellyn's Complete Book of Lucid dreaming - Clare R. Johnson.pdf",
+   "reason": "PDF edition exists but .md edition present in index; not downloaded this wave (Johnson Art of Lucid Dreaming read instead)"
+  },
+  {
+   "file": "Melita Denning, Osborne Phillips - Practical Guide to Astral Projection.pdf",
+   "reason": "PDF-only in sampled set (.md.md also in index); queued for next wave"
+  },
+  {
+   "file": "a-h-noe_witches-dream-book-and-fortune-teller.epub",
+   "reason": "epub-only, not downloaded this wave"
+  },
+  {
+   "file": "j-h-hill_astral-worship.epub",
+   "reason": "epub-only; astral-worship likely astrolatry, relevance to verify"
+  },
+  {
+   "file": "unknown_astral-projection-a-complete-guide.epub",
+   "reason": "epub-only, unidentified"
+  }
+ ],
+ "excluded_by_name_only": [
+  "TGS_0110_The_Astral_Nile_Pass_I.md / TGS_0111 / TGS_0112 (private TGS corpus - not opened)",
+  "Dream Interpretation Prompt.pdf / Dream Research Prompt.pdf (Tony prompt files - not opened)",
+  "Picatrix / Abramelin Astral Alchemy / Astral High Magic (astral magic, belongs to other clusters)",
+  "no personal dream journals or private/signing/key files encountered in matches"
+ ],
+ "records": [
+  {
+   "id": "V001",
+   "category": "dream_symbol",
+   "name": "teeth falling out",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Holloway": "common-dream scenario treated in 'most common dreams' chapter; meaning read from life-context, not fixed omen",
+     "Bethards": "unable to understand / verbalization difficulty (teeth=grinding/digesting, strength, intention)",
+     "Llewellyn dictionary": "teeth/gums relate symbolically to security and self-nurturing"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "Holloway, Gillian - Complete Dream Book.md",
+   "location": "PDF p.31; cf. Bethards PDF p.182, Llewellyn PDF p.148",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V002",
+   "category": "dream_symbol",
+   "name": "falling",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Holloway": "loss-of-control / footing scenario",
+     "Bethards": "loss of control, low energy, OR 'bad landing' re-entering body at night (astral-exit claim)",
+     "Llewellyn dictionary": "surrender/letting go; most falling dreams do not end in landing"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "Holloway, Gillian - Complete Dream Book.md",
+   "location": "PDF p.34; cf. Bethards PDF pp.45,107, Llewellyn PDF p.114",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V003",
+   "category": "dream_symbol",
+   "name": "flying",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Holloway": "thrill/freedom, recall of ability; childhood flying styles vary (flap/run-jump)",
+     "Bethards": "consciously out of body, freed from physical limits; controllable travel",
+     "LaBerge/Johnson": "lucidity-associated dream activity / stabilisation context, not an omen"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "Holloway, Gillian - Complete Dream Book.md",
+   "location": "PDF pp.36,66; cf. Bethards PDF pp.45,111",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V004",
+   "category": "dream_symbol",
+   "name": "snake",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Holloway": "four rival meanings listed: (1) trouble, (2) phallic/sexual, (3) transcendence of limiting pattern, (4) further special-significance reading",
+     "Bethards": "power symbol = kundalini/life-force; cobra = kundalini rising through chakras",
+     "Llewellyn dictionary": "change/transformation (skin-shedding); cobra adds hood/throat emphasis; personal association modifies meaning"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "Holloway, Gillian - Complete Dream Book.md",
+   "location": "PDF pp.141-142; cf. Bethards PDF pp.46,89, Llewellyn PDF pp.67,320",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V005",
+   "category": "dream_symbol",
+   "name": "water",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Holloway": "tidal wave = cascade of emotion / impending overwhelm; settings chapter",
+     "Bethards": "emotions (element schema: water=emotions, fire=purification, air=spiritual self, earth=physical self)",
+     "Llewellyn dictionary": "emotional territory (alligator, anchor, bathing entries)"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "Betty Bethards The Dream Book.md",
+   "location": "PDF p.41; cf. Holloway PDF p.37, Llewellyn PDF pp.24-25",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V006",
+   "category": "dream_symbol",
+   "name": "house / unused rooms",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Holloway": "discovering forgotten unused room = forgotten part of home/self, delight at furnishings",
+     "Llewellyn dictionary": "house = self; attic = intellect/stored memory; basement = deep secrets/unconscious below the self"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "Holloway, Gillian - Complete Dream Book.md",
+   "location": "PDF p.29; cf. Llewellyn PDF pp.29,34",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V007",
+   "category": "dream_symbol",
+   "name": "death of loved one",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Holloway": "often reflection of change/transition (e.g. leaving home), not literal prediction; grief scenario"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "Holloway, Gillian - Complete Dream Book.md",
+   "location": "PDF pp.18,39",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V008",
+   "category": "dream_symbol",
+   "name": "being chased",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Holloway": "pursuer (animal/gang/dark figure) = avoided threat; read by pursuer identity and escape outcome"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "Holloway, Gillian - Complete Dream Book.md",
+   "location": "PDF p.48",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V009",
+   "category": "dream_symbol",
+   "name": "black (colour)",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Holloway": "mystery/unknown, readiness to examine deeper questions; black forest/dark sky = threshold exploration",
+     "Bethards": "unconscious, unknown/rejected parts of self"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "Holloway, Gillian - Complete Dream Book.md",
+   "location": "PDF p.155; cf. Bethards PDF p.75",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V010",
+   "category": "dream_symbol",
+   "name": "birds / falcon",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Llewellyn dictionary": "birds = messengers, wider vantage; falcon = special 'medicine'/visionary vantage, mythology-linked"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "DREAMS - Llewellyn's complete dictionary of dreams _ over 1,000 dream.md",
+   "location": "PDF pp.43,113",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V011",
+   "category": "dream_symbol",
+   "name": "elevator out of control",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Llewellyn dictionary": "falling-dream variant plus transition/choice component"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "DREAMS - Llewellyn's complete dictionary of dreams _ over 1,000 dream.md",
+   "location": "PDF p.105",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V012",
+   "category": "dream_symbol",
+   "name": "hair",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Holloway": "orderly hair = systematic thought; tangled/snakelike = self-critical/hysterical thoughts; long hair = sensual/earthy dip"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "Holloway, Gillian - Complete Dream Book.md",
+   "location": "PDF p.183",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V013",
+   "category": "dream_symbol",
+   "name": "phone (not working)",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Holloway": "signal to be honest with self, get help, honour own knowledge"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "Holloway, Gillian - Complete Dream Book.md",
+   "location": "PDF p.48",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V014",
+   "category": "dream_symbol",
+   "name": "airplane",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Bethards": "spiritual awakening/soaring; ground vs air position = spiritual awareness re a problem; airport = preparation"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "Betty Bethards The Dream Book.md",
+   "location": "PDF p.63",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V015",
+   "category": "dream_symbol",
+   "name": "cliff",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Bethards": "pushed/jump = decision, move ahead; falling off = out of control / don't enter uncontrollable situation"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "Betty Bethards The Dream Book.md",
+   "location": "PDF p.88",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V016",
+   "category": "dream_symbol",
+   "name": "gums / mouth",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Llewellyn dictionary": "gums = how well one nurtures self-care capacity; sore/bleeding modifies reading",
+     "Bethards": "gums = verbalization, see teeth"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "DREAMS - Llewellyn's complete dictionary of dreams _ over 1,000 dream.md",
+   "location": "PDF p.148; cf. Bethards PDF p.117",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V017",
+   "category": "dream_symbol",
+   "name": "fangs",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Llewellyn dictionary": "fear of being dominated/consumed; animal fang = hold prey (+venom in snake/spider)"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "DREAMS - Llewellyn's complete dictionary of dreams _ over 1,000 dream.md",
+   "location": "PDF pp.115-116",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V018",
+   "category": "dream_symbol",
+   "name": "anchor",
+   "attributes": {
+    "meaning_schema_by_source": {
+     "Llewellyn dictionary": "traversing water = emotional experience; grounding within emotion"
+    },
+    "note": "rival meanings preserved; no single fixed omen asserted"
+   },
+   "source_file": "DREAMS - Llewellyn's complete dictionary of dreams _ over 1,000 dream.md",
+   "location": "PDF p.25",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V019",
+   "category": "lucid_technique",
+   "name": "MILD (Mnemonic Induction of Lucid Dreams)",
+   "attributes": {
+    "mechanism": "prospective-memory training: remember future intention to notice dreaming",
+    "origin_claim": "LaBerge, developed during PhD work; revised procedure in book"
+   },
+   "source_file": "Exploring The World Of Lucid Dreaming - S Laberge.md",
+   "location": "PDF pp.49-50",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V020",
+   "category": "lucid_technique",
+   "name": "Critical state testing / reflection-intention",
+   "attributes": {
+    "mechanism": "habitually ask 'am I dreaming or awake?' 5-10 planned occasions/day in dream-like circumstances; justify answer",
+    "lineage": "adapted from Tholey reflection technique; Oliver Fox 'critical faculty'"
+   },
+   "source_file": "Exploring The World Of Lucid Dreaming - S Laberge.md",
+   "location": "PDF pp.40-43",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "V021",
+   "category": "lucid_technique",
+   "name": "DILD vs WILD taxonomy",
+   "attributes": {
+    "DILD": "dream-initiated: become lucid after falling asleep unconsciously",
+    "WILD": "wake-initiated: consciously enter dreaming, associated with brief awakenings",
+    "lab_ratio_claim": "76 lucid dreams: 72% DILD / 28% WILD (lab proportion higher than home reports)"
+   },
+   "source_file": "Exploring The World Of Lucid Dreaming - S Laberge.md",
+   "location": "PDF pp.63-64",
+   "epistemic_tags": [
+    "EMPIRICAL"
+   ]
+  },
+  {
+   "id": "V022",
+   "category": "lucid_technique",
+   "name": "WBTB (Wake Up, Back to Bed)",
+   "attributes": {
+    "mechanism": "early-morning awakening then return to sleep with intent; Johnson Practice 10; pairs with MILD"
+   },
+   "source_file": "DREAMS - The Art of Lucid Dreaming - Clare R. Johnson.md",
+   "location": "PDF p.10 (contents), Practice 10",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V023",
+   "category": "lucid_technique",
+   "name": "FILD (Finger-Induced Lucid Dream)",
+   "attributes": {
+    "mechanism": "named practice in Johnson taxonomy (Practice 12)"
+   },
+   "source_file": "DREAMS - The Art of Lucid Dreaming - Clare R. Johnson.md",
+   "location": "PDF p.10",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V024",
+   "category": "lucid_technique",
+   "name": "Johnson 60+ practice taxonomy",
+   "attributes": {
+    "structure": "Part One getting lucid (recall, journal, goal, incubation, reality checks, MILD, WBTB, FILD, playlist, stuck-arm, mini-awakenings); WILD/hypnagogia; stabilisation; nightmare/sleep-paralysis practices; creativity/healing/spiritual"
+   },
+   "source_file": "DREAMS - The Art of Lucid Dreaming - Clare R. Johnson.md",
+   "location": "PDF pp.10-13 (contents)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "V025",
+   "category": "lucid_technique",
+   "name": "Hypnagogia six-stage visual model",
+   "attributes": {
+    "claim": "Johnson's six-stage model of visual hypnagogia as portal to WILD; sounds/bodily sensations accompany image-to-scene transformation"
+   },
+   "source_file": "DREAMS - The Art of Lucid Dreaming - Clare R. Johnson.md",
+   "location": "PDF pp.78-81",
+   "epistemic_tags": [
+    "SPECULATIVE",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V026",
+   "category": "lucid_technique",
+   "name": "Dream journal / recall training",
+   "attributes": {
+    "mechanism": "record any fragment (colour/mood/shape counts); pact/letter to dreaming mind as intent device"
+   },
+   "source_file": "DREAMS - The Art of Lucid Dreaming - Clare R. Johnson.md",
+   "location": "PDF pp.35-36",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "EMPIRICAL"
+   ]
+  },
+  {
+   "id": "V027",
+   "category": "lucid_technique",
+   "name": "LaBerge technique set (contents schema)",
+   "attributes": {
+    "techniques": [
+     "critical state-testing",
+     "power of resolution",
+     "intention",
+     "reflection-intention",
+     "prospective memory training",
+     "MILD",
+     "falling asleep consciously (WILD)",
+     "DreamLight device cueing"
+    ]
+   },
+   "source_file": "Exploring The World Of Lucid Dreaming - S Laberge.md",
+   "location": "PDF pp.2,9",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "V028",
+   "category": "lucid_technique",
+   "name": "Castaneda seven gates of dreaming",
+   "attributes": {
+    "gates_named_in_text": [
+     "1st: awareness of falling asleep / find hands in dream",
+     "2nd: wake into another dream / dreaming attention exercised",
+     "3rd: stare at oneself asleep",
+     "4th: travel to specific places / intent projection (two-part lesson)"
+    ],
+    "note": "seven gates asserted; only first four outlined in this volume"
+   },
+   "source_file": "19783924-Carlos-Castaneda-09-The-Art-of-Dreaming.md",
+   "location": "PDF pp.2,16-17,24,78,107",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V029",
+   "category": "lucid_technique",
+   "name": "Find-your-hands anchor",
+   "attributes": {
+    "mechanism": "intend to look at hands in dream as first-gate task; shock of success may wake dreamer"
+   },
+   "source_file": "19783924-Carlos-Castaneda-09-The-Art-of-Dreaming.md",
+   "location": "PDF pp.16,19",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "V030",
+   "category": "lucid_technique",
+   "name": "Tibetan dream yoga / zhine foundation",
+   "attributes": {
+    "sequence": "zhine (calm abiding, concentration on letter A) stability as foundation, then dream yoga",
+    "six_yogas": [
+     "inner heat",
+     "illusory body",
+     "dream yoga",
+     "clear light",
+     "bardo",
+     "conscious transformation"
+    ]
+   },
+   "source_file": "Steve_Roberts_-_Zhine_Tibetan_Dream_Yoga_cd2_id1391486392_size915.md",
+   "location": "PDF pp.2,7-8,11",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V031",
+   "category": "lucid_technique",
+   "name": "Tibetan dream-type taxonomy",
+   "attributes": {
+    "types": [
+     "ordinary karmic dreams (day residue / prior-life activity)",
+     "clear-light dreams (spiritual visions/blessings)",
+     "lucid dreams (awareness of dreaming)"
+    ],
+    "note": "further six sub-categories asserted"
+   },
+   "source_file": "Steve_Roberts_-_Zhine_Tibetan_Dream_Yoga_cd2_id1391486392_size915.md",
+   "location": "PDF p.13",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V032",
+   "category": "lucid_technique",
+   "name": "Stabilisation techniques",
+   "attributes": {
+    "techniques": [
+     "look at hands briefly, shift gaze, repeat (avoid staring)",
+     "engage/move in dream",
+     "announce intention aloud",
+     "spinning to regenerate scene (LaBerge)",
+     "pre-planned action to regain lucidity (Tholey via LaBerge)"
+    ]
+   },
+   "source_file": "DREAMS - The Art of Lucid Dreaming - Clare R. Johnson.md",
+   "location": "PDF pp.139,170; cf. LaBerge PDF pp.66,91",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V033",
+   "category": "reality_check",
+   "name": "text re-read check",
+   "attributes": {
+    "procedure_schema": "read card/text, look away, look back quickly; scrambled words = dreaming"
+   },
+   "source_file": "Exploring The World Of Lucid Dreaming - S Laberge.md",
+   "location": "PDF p.49",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V034",
+   "category": "reality_check",
+   "name": "digital clock check",
+   "attributes": {
+    "procedure_schema": "check bedside digital clock on apparent awakening; anomalous time = false awakening"
+   },
+   "source_file": "Exploring The World Of Lucid Dreaming - S Laberge.md",
+   "location": "PDF p.91",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V035",
+   "category": "reality_check",
+   "name": "floatiness / jump check",
+   "attributes": {
+    "procedure_schema": "jump: bump landing = awake, hover/float = dreaming (Johnson check 1)"
+   },
+   "source_file": "DREAMS - The Art of Lucid Dreaming - Clare R. Johnson.md",
+   "location": "PDF p.55",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V036",
+   "category": "reality_check",
+   "name": "finger-through-palm check",
+   "attributes": {
+    "procedure_schema": "push finger through opposite palm expecting it to pass (Johnson check 2)"
+   },
+   "source_file": "DREAMS - The Art of Lucid Dreaming - Clare R. Johnson.md",
+   "location": "PDF pp.55-56",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V037",
+   "category": "reality_check",
+   "name": "nose-pinch check",
+   "attributes": {
+    "procedure_schema": "pinch nostrils + close mouth, try breathe in; easy breathing = dreaming (Johnson check 3)"
+   },
+   "source_file": "DREAMS - The Art of Lucid Dreaming - Clare R. Johnson.md",
+   "location": "PDF p.56",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V038",
+   "category": "reality_check",
+   "name": "wall/body solidity check",
+   "attributes": {
+    "procedure_schema": "press shoulder/hand against wall/table; sinking through = dreaming"
+   },
+   "source_file": "DREAMS - The Art of Lucid Dreaming - Clare R. Johnson.md",
+   "location": "PDF p.55",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V039",
+   "category": "reality_check",
+   "name": "personalised lucidity trigger",
+   "attributes": {
+    "procedure_schema": "invent own reality check / dream-sign trigger from recurring themes, symbols, emotions (incl. fear/anxiety as trigger)"
+   },
+   "source_file": "DREAMS - The Art of Lucid Dreaming - Clare R. Johnson.md",
+   "location": "PDF pp.45,68,111",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V040",
+   "category": "reality_check",
+   "name": "state-test scheduling rule",
+   "attributes": {
+    "procedure_schema": "5-10 tests/day in dream-resembling circumstances + at bedtime/falling asleep"
+   },
+   "source_file": "Exploring The World Of Lucid Dreaming - S Laberge.md",
+   "location": "PDF pp.42-43",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V041",
+   "category": "astral_schema",
+   "name": "Bruce projectable-double hierarchy",
+   "attributes": {
+    "levels": [
+     "physical body",
+     "etheric/energy body (enmeshed, cannot separate while alive, 7 primary + hundreds secondary centres)",
+     "real-time double / real-time zone (closest nonphysical level, overlays physical)",
+     "astral body / astral planes (dimensionally further, less geographic)",
+     "mental body / mental planes"
+    ]
+   },
+   "source_file": "Astral Dynamics - A NEW Approach to Out-of-Body Experiences.md",
+   "location": "PDF pp.8,10-15,32",
+   "epistemic_tags": [
+    "SPECULATIVE",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V042",
+   "category": "astral_schema",
+   "name": "Bruce rope exit technique",
+   "attributes": {
+    "mechanism": "tactile imaging / awareness hands climb imaginary rope above body to trigger projection reflex; both hands, vary speed"
+   },
+   "source_file": "Astral Dynamics - A NEW Approach to Out-of-Body Experiences.md",
+   "location": "PDF pp.104-105",
+   "epistemic_tags": [
+    "RITUAL",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V043",
+   "category": "astral_schema",
+   "name": "Bruce tactile imaging / mobile body awareness",
+   "attributes": {
+    "mechanism": "move awareness focal point through body to stimulate energy body/chakras without visualisation (developed for blind practitioner)"
+   },
+   "source_file": "Astral Dynamics - A NEW Approach to Out-of-Body Experiences.md",
+   "location": "PDF pp.48-50",
+   "epistemic_tags": [
+    "RITUAL",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V044",
+   "category": "astral_schema",
+   "name": "Bruce waking paralysis account",
+   "attributes": {
+    "claim": "sleep/waking paralysis = mind-split / disassociation effect of OBE; common, terrifying, cause 'unknown' in conventional framing"
+   },
+   "source_file": "Astral Dynamics - A NEW Approach to Out-of-Body Experiences.md",
+   "location": "PDF pp.36,237",
+   "epistemic_tags": [
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V045",
+   "category": "astral_schema",
+   "name": "Tyson Theosophical lowest-three-bodies",
+   "attributes": {
+    "levels": [
+     "material/physical body",
+     "etheric body (close double, decays after death, graveyard-ghost claim)",
+     "astral body (travels astral planes, survives longer)"
+    ],
+    "aura": "Theosophy divides aura into seven (text truncated in extraction)"
+   },
+   "source_file": "ASTRAL PROJECTIONS - Donald Tyson - Soul Flight_ Astral Projection and the Magical Universe (2007, Llewellyn Publications) - libgen.li.md",
+   "location": "PDF pp.108-109",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V046",
+   "category": "astral_schema",
+   "name": "Tyson soul-flight umbrella taxonomy",
+   "attributes": {
+    "forms": [
+     "astral projection",
+     "dreaming",
+     "near-death experience",
+     "alien abduction",
+     "bilocation of saints",
+     "doppelganger",
+     "remote viewing",
+     "ascending the planes",
+     "scrying in spirit vision"
+    ]
+   },
+   "source_file": "ASTRAL PROJECTIONS - Donald Tyson - Soul Flight_ Astral Projection and the Magical Universe (2007, Llewellyn Publications) - libgen.li.md",
+   "location": "PDF p.17",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V047",
+   "category": "astral_schema",
+   "name": "Tyson silver cord (historical survey)",
+   "attributes": {
+    "claim": "spiritualist-popular concept; astral umbilical, unlimited stretch, spider-web thin; not always visible to observers/mediums"
+   },
+   "source_file": "ASTRAL PROJECTIONS - Donald Tyson - Soul Flight_ Astral Projection and the Magical Universe (2007, Llewellyn Publications) - libgen.li.md",
+   "location": "PDF pp.10,88-89",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V048",
+   "category": "astral_schema",
+   "name": "Golden Dawn tattwa doorways",
+   "attributes": {
+    "mechanism": "five coloured elemental shapes (tattwas) as astral doorways / scrying foci; tarot picture cards as pathworking doorways; Rising on the Planes"
+   },
+   "source_file": "ASTRAL PROJECTIONS - Donald Tyson - Soul Flight_ Astral Projection and the Magical Universe (2007, Llewellyn Publications) - libgen.li.md",
+   "location": "PDF pp.127,131-132",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "V049",
+   "category": "astral_schema",
+   "name": "Crowley-file body-of-light terminology",
+   "attributes": {
+    "terms": [
+     "astral body",
+     "body of light",
+     "diamond body",
+     "subtle body"
+    ],
+    "note": "terms overlap but denote different theories/approaches/gradations; file is a Q&A-style text, attribution in filename not verified in body"
+   },
+   "source_file": "Aleister_Crowley_-_Control_of_The_Astral_Body_cd4_id2016520903_size91.md",
+   "location": "PDF p.1",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V050",
+   "category": "astral_schema",
+   "name": "Crowley-file astral movement / separation tricks",
+   "attributes": {
+    "schemas": [
+     "identify with symbol as astral incarnation (yoga meditation)",
+     "astral standing while physical lying",
+     "size difference between bodies",
+     "back-flip through ceiling hole to separate coincident bodies",
+     "startle/scare self to cure stuck state"
+    ]
+   },
+   "source_file": "Aleister_Crowley_-_Control_of_The_Astral_Body_cd4_id2016520903_size91.md",
+   "location": "PDF pp.2-3",
+   "epistemic_tags": [
+    "RITUAL",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V051",
+   "category": "astral_schema",
+   "name": "Nicholls Type 1 / Type 2 practitioner split",
+   "attributes": {
+    "type1": "waking/conscious route",
+    "type2": "sleeping/dream route via hypnagogic in-between state",
+    "key_stage": "vibrational state",
+    "endpoint": "mind awake / body asleep, then phase awareness to distant place"
+   },
+   "source_file": "Nicholls, Graham - Navigating the Out-of-Body Experience - Special Revised and Expanded 2nd Edition - 2024.md",
+   "location": "PDF pp.9,209-210",
+   "epistemic_tags": [
+    "SPECULATIVE",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "V052",
+   "category": "astral_schema",
+   "name": "Nicholls OBE vs lucid dream distinction",
+   "attributes": {
+    "claim": "OBE 'as real as everyday reality', distinct state from lucid/flying dream; author rejects dream-creation account for accurate-environment cases"
+   },
+   "source_file": "Nicholls, Graham - Navigating the Out-of-Body Experience - Special Revised and Expanded 2nd Edition - 2024.md",
+   "location": "PDF pp.18,28",
+   "epistemic_tags": [
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V053",
+   "category": "astral_schema",
+   "name": "Hacking-OBE TPJ/PFC neuroscience framing",
+   "attributes": {
+    "claim": "prefrontal cortex + temporoparietal junction (proprioception/spatial location) as key areas; Blanke stimulation and Persinger/Koren TMS angular-gyrus experiments cited; author states nonphysical component unproven"
+   },
+   "source_file": "Hacking_the_Out_of_Body_Experience_Leveraging_Science_to_Induce.md",
+   "location": "PDF pp.25-28",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V054",
+   "category": "astral_schema",
+   "name": "Hacking-OBE induction trick schema",
+   "attributes": {
+    "mechanism": "mute sight/sound/touch input, then imagination supplies new spatial story for TPJ; awareness during sleep paralysis (ASP) as intermediate state"
+   },
+   "source_file": "Hacking_the_Out_of_Body_Experience_Leveraging_Science_to_Induce.md",
+   "location": "PDF pp.31,38",
+   "epistemic_tags": [
+    "SPECULATIVE",
+    "EMPIRICAL"
+   ]
+  },
+  {
+   "id": "V055",
+   "category": "astral_schema",
+   "name": "Castaneda energy-body / assemblage point",
+   "attributes": {
+    "claims": [
+     "humans as luminous balls with energy filaments inside/outside",
+     "assemblage point at shoulder-blade height, arm's length behind back; assembles perception",
+     "inorganic beings: long, candlelike, opaque, long-lived vs round bright organic beings",
+     "second attention reached via dreaming gates"
+    ]
+   },
+   "source_file": "19783924-Carlos-Castaneda-09-The-Art-of-Dreaming.md",
+   "location": "PDF pp.8,12,28-29",
+   "epistemic_tags": [
+    "SPECULATIVE",
+    "SYMBOLIC",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "V056",
+   "category": "sleep_science_claim",
+   "name": "REM dreaming + eye-signal proof",
+   "attributes": {
+    "claims": [
+     "vivid dreaming in REM; rapid eye movements, irregular breathing, brain fuel use like waking",
+     "lucid dreamers signalled with pre-agreed eye movements from REM (Worsley/LaBerge line)",
+     "lucid dreams occur almost exclusively in REM in lab reports"
+    ]
+   },
+   "source_file": "Exploring The World Of Lucid Dreaming - S Laberge.md",
+   "location": "PDF pp.17-19",
+   "epistemic_tags": [
+    "EMPIRICAL"
+   ]
+  },
+  {
+   "id": "V057",
+   "category": "sleep_science_claim",
+   "name": "Johnson Worsley EEG signal account",
+   "attributes": {
+    "claim": "pre-agreed right-left eye sweeps visible on EEG as first deliberate dream-waking communication / scientific proof claim"
+   },
+   "source_file": "DREAMS - The Art of Lucid Dreaming - Clare R. Johnson.md",
+   "location": "PDF p.34",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "V058",
+   "category": "sleep_science_claim",
+   "name": "Hacking sleep-cycle model",
+   "attributes": {
+    "claim": "typically five 90-minute cycles; parts: hypnagogic, non-REM, REM (dreaming), hypnopompic; brain-wave bands listed (alpha 7.5-12.5Hz, beta 12.5-30, gamma 25-100, delta 0.5-2, theta 4-8)"
+   },
+   "source_file": "Hacking_the_Out_of_Body_Experience_Leveraging_Science_to_Induce.md",
+   "location": "PDF pp.40-42",
+   "epistemic_tags": [
+    "EMPIRICAL"
+   ]
+  },
+  {
+   "id": "V059",
+   "category": "sleep_science_claim",
+   "name": "REM rebound (Yuschak)",
+   "attributes": {
+    "claim": "body strives to maintain sleep balance; depriving deep/REM sleep triggers rebound; deep sleep linked to rejuvenation"
+   },
+   "source_file": "Advanced Lucid Dreaming - The Power of Supplements.md",
+   "location": "PDF pp.21,26",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V060",
+   "category": "sleep_science_claim",
+   "name": "Sleep paralysis as REM atonia protection",
+   "attributes": {
+    "claims": [
+     "Tyson: protective mechanism preventing injury during violent dreams",
+     "Johnson: natural muscular paralysis of sleep; usable as lucid-dream springboard, already lucid",
+     "Nicholls: conscious while body paralysed as in sleep; shadow figures/presence/vibration reported; author does not teach paralysis-based methods",
+     "Bruce: mind-split OBE effect (rival, see conflicts)"
+    ]
+   },
+   "source_file": "ASTRAL PROJECTIONS - Donald Tyson - Soul Flight_ Astral Projection and the Magical Universe (2007, Llewellyn Publications) - libgen.li.md",
+   "location": "PDF p.203; cf. Johnson PDF pp.81,111, Nicholls PDF pp.58,69",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V061",
+   "category": "sleep_science_claim",
+   "name": "Sleep deprivation / REM intrusion claim",
+   "attributes": {
+    "claim": "sleep deprivation causes REM intrusion hallucinations, affects vestibular system/TPJ, contributes to sleep paralysis (cited sleep research); rival authors recommend plenty of sleep"
+   },
+   "source_file": "Hacking_the_Out_of_Body_Experience_Leveraging_Science_to_Induce.md",
+   "location": "PDF p.88",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V062",
+   "category": "sleep_science_claim",
+   "name": "Neurotransmitter framing (Yuschak)",
+   "attributes": {
+    "systems_named": [
+     "acetylcholine",
+     "serotonin",
+     "dopamine",
+     "norepinephrine",
+     "GABA",
+     "glutamate",
+     "histamine",
+     "nitric oxide",
+     "melatonin as serotonin metabolite"
+    ],
+    "note": "author framework for supplement chapters; not independently verified here"
+   },
+   "source_file": "Advanced Lucid Dreaming - The Power of Supplements.md",
+   "location": "PDF pp.9-10,39",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V063",
+   "category": "sleep_science_claim",
+   "name": "Dream-theory rivals (Krippner survey)",
+   "attributes": {
+    "theories": [
+     "Hobson-McCarley activation-synthesis (random activation)",
+     "brain-as-supercomputer generation",
+     "Hunt diamond multiplicity model (lucid/archetypal/somatic/problem-solving/telepathic)"
+    ]
+   },
+   "source_file": "Extraordinary Dreams and How to Work with Them by Stanley Krippner.md",
+   "location": "PDF pp.26,33",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "HISTORICAL",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V064",
+   "category": "incubation_ritual",
+   "name": "Cunningham 12-step sacred-sleep schema",
+   "attributes": {
+    "steps": [
+     "compose question",
+     "(purification sequence)",
+     "purify self",
+     "don special garments/jewellery or nothing",
+     "create altar if necessary",
+     "purify bedroom",
+     "offerings",
+     "invocation",
+     "bed",
+     "ritual sleep posture if desired",
+     "sleep",
+     "dream"
+    ]
+   },
+   "source_file": "DREAMS - Dreaming the Divine_ Techniques - Scott Cunningham.md",
+   "location": "PDF p.126",
+   "epistemic_tags": [
+    "RITUAL",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "V065",
+   "category": "incubation_ritual",
+   "name": "Ancient dream-temple incubation",
+   "attributes": {
+    "claim": "Egypt/Babylon/Greece/Rome dream temples; purification + sacrifice/offerings, prayers/chants/music, sleep in temple (sometimes on/beside animal skin), message from attendant deity; sacrifice not prerequisite"
+   },
+   "source_file": "DREAMS - Dreaming the Divine_ Techniques - Scott Cunningham.md",
+   "location": "PDF pp.20,27-28,54",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "V066",
+   "category": "incubation_ritual",
+   "name": "Bes prophetic-dream rite (historical report)",
+   "attributes": {
+    "elements_named": [
+     "Bes image/headrest guard",
+     "magical ink ingredients named in source incl. frankincense, myrrh, wormwood juice (name-only, no preparation reproduced)"
+    ]
+   },
+   "source_file": "DREAMS - Dreaming the Divine_ Techniques - Scott Cunningham.md",
+   "location": "PDF p.33",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "safety_label": "herb/substance names only; no dosage or preparation extracted"
+  },
+  {
+   "id": "V067",
+   "category": "incubation_ritual",
+   "name": "Greek oneiromancy lineage",
+   "attributes": {
+    "claims": [
+     "Artemidorus Oneirocritica (2nd c. CE) only fully surviving Greek oneiromancy text, partially translated",
+     "many dreams = day-residue continuation, no divinatory meaning; only prophetic dreams merit interpretation",
+     "incubation = separate branch: ritual sleep deliberately induced for divine contact; location requirement for message dreams"
+    ]
+   },
+   "source_file": "Taunton, Gwendolyn - The Path of Shadows - Chthonic Gods, Oneiromancy, Necromancy in Ancient Greece - 2018, Manticore Press.md",
+   "location": "PDF pp.111-112,119-120; cf. Cunningham PDF p.59",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "V068",
+   "category": "incubation_ritual",
+   "name": "Dream-oracle request (Greek Magical Papyri, via Taunton)",
+   "attributes": {
+    "elements_named": [
+     "strip of clean linen with written name",
+     "rolled as wick",
+     "pure olive oil (named only)"
+    ],
+    "textile_relevance": "linen strip as ritual textile substrate — direct cloth-design precedent"
+   },
+   "source_file": "Taunton, Gwendolyn - The Path of Shadows - Chthonic Gods, Oneiromancy, Necromancy in Ancient Greece - 2018, Manticore Press.md",
+   "location": "PDF p.118",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "V069",
+   "category": "incubation_ritual",
+   "name": "Healing incubation deities",
+   "attributes": {
+    "claim": "Asklepios and Amphiaraios routinely in great-serpent form in incubated dreams; Trophonius likewise snake/human"
+   },
+   "source_file": "Taunton, Gwendolyn - The Path of Shadows - Chthonic Gods, Oneiromancy, Necromancy in Ancient Greece - 2018, Manticore Press.md",
+   "location": "PDF p.124",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V070",
+   "category": "incubation_ritual",
+   "name": "Sumerian dream-deity schema",
+   "attributes": {
+    "deities": [
+     "Mamir/Mamu (midwife aspect)",
+     "Zakar/Zaqiqu emissary of moon-god Sin",
+     "Shamash sun-god as creator/controller of dreams",
+     "Ishtar visiting kings in dreams"
+    ]
+   },
+   "source_file": "DREAMS - Dreaming the Divine_ Techniques - Scott Cunningham.md",
+   "location": "PDF p.46",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V071",
+   "category": "incubation_ritual",
+   "name": "Cunningham catalogue structure",
+   "attributes": {
+    "appendices": [
+     "Catalogue of Sacred Dream Symbols",
+     "Dream Deities (name + symbols, e.g. Anu: horned altar, bull, diadem, sceptre, tamarisk, stars, number 60)",
+     "Natural Sleep-Inducting Technique",
+     "Dream Spells"
+    ]
+   },
+   "source_file": "DREAMS - Dreaming the Divine_ Techniques - Scott Cunningham.md",
+   "location": "PDF pp.8,107",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC",
+    "RITUAL"
+   ]
+  },
+  {
+   "id": "V072",
+   "category": "incubation_ritual",
+   "name": "Johnson lucidity ritual / incubation combo",
+   "attributes": {
+    "mechanism": "relaxation + lucid-dream incubation pre-sleep routine; early-morning meditation to incubate; sleep under stars / different room as intent practice"
+   },
+   "source_file": "DREAMS - The Art of Lucid Dreaming - Clare R. Johnson.md",
+   "location": "PDF pp.112,254,258",
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ]
+  },
+  {
+   "id": "V073",
+   "category": "dream_type_taxonomy",
+   "name": "Krippner extraordinary-dream taxonomy",
+   "attributes": {
+    "types": [
+     "creative",
+     "lucid",
+     "out-of-body",
+     "pregnancy",
+     "healing",
+     "dreams within dreams / false awakening",
+     "collective",
+     "telepathic",
+     "clairvoyant",
+     "precognitive",
+     "past-life",
+     "initiation",
+     "spiritual/visitation",
+     "personal mythology"
+    ]
+   },
+   "source_file": "Extraordinary Dreams and How to Work with Them by Stanley Krippner.md",
+   "location": "PDF pp.8,17",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE",
+    "HISTORICAL"
+   ]
+  },
+  {
+   "id": "V074",
+   "category": "dream_type_taxonomy",
+   "name": "Nightmare-to-lucidity therapeutic schema",
+   "attributes": {
+    "claim": "teaching frequent-nightmare patients lucidity (Galvin/Hartmann line); Stewart/Senoi dreamwork and Castaneda approach cited as effective for some, with attribution caveats"
+   },
+   "source_file": "Extraordinary Dreams and How to Work with Them by Stanley Krippner.md",
+   "location": "PDF pp.47,52",
+   "epistemic_tags": [
+    "EMPIRICAL",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V075",
+   "category": "substance_name_only",
+   "name": "Yuschak supplement chapter list (names only)",
+   "attributes": {
+    "names": [
+     "galantamine",
+     "choline supplements",
+     "nicotine",
+     "piracetam",
+     "Mucuna pruriens",
+     "yohimbine",
+     "5-HTP",
+     "melatonin",
+     "huperzine A"
+    ],
+    "note": "chapter taxonomy only; author disclaimer requires physician approval"
+   },
+   "source_file": "Advanced Lucid Dreaming - The Power of Supplements.md",
+   "location": "PDF p.6 (contents)",
+   "epistemic_tags": [
+    "SPECULATIVE"
+   ],
+   "safety_label": "SAFETY: names only — no dosages, preparation, combinations, or timing extracted; do not implement as app recommendation"
+  },
+  {
+   "id": "V076",
+   "category": "conflict",
+   "name": "Is flying = astral exit or dream activity?",
+   "attributes": {
+    "positions": {
+     "Bethards": "consciously out of body",
+     "Holloway": "common dream scenario, freedom/ability",
+     "LaBerge/Johnson": "lucid-dream activity within REM dreaming"
+    }
+   },
+   "source_file": "Betty Bethards The Dream Book.md",
+   "location": "PDF p.111 vs Holloway PDF p.36",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V077",
+   "category": "conflict",
+   "name": "Sleep paralysis mechanism",
+   "attributes": {
+    "positions": {
+     "mainstream-framed sources (Tyson/Johnson/Nicholls)": "REM atonia / protective paralysis, shadow figures as illusion",
+     "Bruce": "mind-split disassociation caused by OBE",
+     "Hacking": "awareness during sleep paralysis as OBE-adjacent state, TPJ story"
+    }
+   },
+   "source_file": "Astral Dynamics - A NEW Approach to Out-of-Body Experiences.md",
+   "location": "PDF pp.36,237 vs Tyson PDF p.203, Nicholls PDF p.69",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V078",
+   "category": "conflict",
+   "name": "Silver cord reality",
+   "attributes": {
+    "positions": {
+     "Tyson survey": "spiritualist concept, not always visible",
+     "Bruce": "energetic linkage, dual perception via cord (Muldoon line)",
+     "Nicholls": "suspects cord related to sleep-paralysis illusory elements; quality of OBE unaffected by recalling it"
+    }
+   },
+   "source_file": "Nicholls, Graham - Navigating the Out-of-Body Experience - Special Revised and Expanded 2nd Edition - 2024.md",
+   "location": "PDF p.73 vs Bruce PDF pp.8,17, Tyson PDF pp.88-89",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V079",
+   "category": "conflict",
+   "name": "OBE vs lucid dream identity",
+   "attributes": {
+    "positions": {
+     "Nicholls": "distinct states, OBE as real as waking",
+     "LaBerge": "lucid dreams in REM, eye-signal verified",
+     "Hacking": "experience of being out does not prove being out (Palmer/Blackmore); nonphysical component unproven"
+    }
+   },
+   "source_file": "Nicholls, Graham - Navigating the Out-of-Body Experience - Special Revised and Expanded 2nd Edition - 2024.md",
+   "location": "PDF p.28 vs LaBerge PDF pp.17-19, Hacking PDF p.12",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V080",
+   "category": "conflict",
+   "name": "Snake meaning",
+   "attributes": {
+    "positions": {
+     "Holloway": "trouble first of four meanings",
+     "Bethards": "kundalini power",
+     "Llewellyn": "transformation/change"
+    }
+   },
+   "source_file": "Holloway, Gillian - Complete Dream Book.md",
+   "location": "PDF pp.141-142 vs Bethards PDF p.46, Llewellyn PDF p.320",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V081",
+   "category": "conflict",
+   "name": "Falling meaning",
+   "attributes": {
+    "positions": {
+     "Bethards": "bad landing re-entering body / loss of control",
+     "Llewellyn": "surrender/letting go",
+     "Holloway": "loss of footing/control scenario"
+    }
+   },
+   "source_file": "Betty Bethards The Dream Book.md",
+   "location": "PDF pp.45,107 vs Llewellyn PDF p.114",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V082",
+   "category": "conflict",
+   "name": "Dream meaning: fixed lexicon vs context",
+   "attributes": {
+    "positions": {
+     "Bethards/Llewellyn dictionaries": "alphabetical symbol→meaning entries",
+     "Holloway": "meaning from life stage/profession/context; common-dream scenarios",
+     "Artemidorus via Taunton/Cunningham": "day-residue dreams meaningless; only prophetic dreams interpreted",
+     "Johnson": "personal dream signs/triggers over generic checks"
+    }
+   },
+   "source_file": "Holloway, Gillian - Complete Dream Book.md",
+   "location": "PDF p.11 vs Taunton PDF p.112, Johnson PDF p.68",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V083",
+   "category": "conflict",
+   "name": "Etheric body separability",
+   "attributes": {
+    "positions": {
+     "Bruce": "etheric/energy body enmeshed, cannot separate while physical alive; real-time double separates",
+     "Tyson/Theosophy": "etheric body loosened/projected in some accounts, lingers near corpse after death"
+    }
+   },
+   "source_file": "Astral Dynamics - A NEW Approach to Out-of-Body Experiences.md",
+   "location": "PDF p.11 vs Tyson PDF pp.108-109,121",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V084",
+   "category": "conflict",
+   "name": "Sleep amount for induction",
+   "attributes": {
+    "positions": {
+     "Hacking survey": "sleep deprivation → REM intrusion/paralysis (one school); other authors recommend plenty of sleep",
+     "Johnson/Yuschak": "early-morning WBTB / REM rebound timing exploited"
+    }
+   },
+   "source_file": "Hacking_the_Out_of_Body_Experience_Leveraging_Science_to_Induce.md",
+   "location": "PDF p.88 vs Johnson PDF p.10, Yuschak PDF p.26",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V085",
+   "category": "conflict",
+   "name": "Melatonin and REM",
+   "attributes": {
+    "positions": {
+     "Yuschak": "some studies suggest melatonin does not suppress REM; author personally doubts this"
+    }
+   },
+   "source_file": "Advanced Lucid Dreaming - The Power of Supplements.md",
+   "location": "PDF p.39",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  },
+  {
+   "id": "V086",
+   "category": "conflict",
+   "name": "Castaneda lineage status",
+   "attributes": {
+    "positions": {
+     "Krippner": "Castaneda approach effective for some dreamers, probably little to do with Yaqui Indian practice (Tart caveat)",
+     "Castaneda text": "presented as don Juan / sorcerers-of-antiquity lineage"
+    }
+   },
+   "source_file": "Extraordinary Dreams and How to Work with Them by Stanley Krippner.md",
+   "location": "PDF p.52 vs Castaneda PDF pp.16-17",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ]
+  }
+ ],
+ "counts": {
+  "records": 86,
+  "sources_read": 16,
+  "by_category": {
+   "dream_symbol": 18,
+   "lucid_technique": 14,
+   "reality_check": 8,
+   "astral_schema": 15,
+   "sleep_science_claim": 8,
+   "incubation_ritual": 9,
+   "dream_type_taxonomy": 2,
+   "substance_name_only": 1,
+   "conflict": 11
+  }
+ }
+}

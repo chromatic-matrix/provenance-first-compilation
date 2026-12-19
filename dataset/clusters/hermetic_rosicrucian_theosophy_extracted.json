@@ -1,0 +1,1924 @@
+{
+ "cluster": "U",
+ "title": "Hermetic / Rosicrucian / Theosophy",
+ "generated": "2026-12-19",
+ "search_pattern": "hermetic|kybalion|rosicrucian|theosoph|blavatsky|secret doctrine|emerald tablet|corpus hermeticum|fama fraternitatis|anthroposoph|steiner|gurdjieff|isis unveiled|mahatma letters|rosenkreuz|rosae crucis|hermes trismegistus|leadbeater|besant|key to theosophy",
+ "index_matches": 192,
+ "book_format_matches": 155,
+ "unique_titles_after_dedupe_approx": 83,
+ "sources_read": [
+  {
+   "file": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "role": "seven principles, three great planes, seven minor physical planes",
+   "words": 38754
+  },
+  {
+   "file": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "role": "17 treatises, dating, 12 torments / 10 powers",
+   "words": 14149
+  },
+  {
+   "file": "M5-1-The Secret Doctrine.md",
+   "role": "Saraydarian study course on Secret Doctrine (NOT Blavatsky text itself): 7 cosmic planes, rays, sheaths",
+   "words": 88303
+  },
+  {
+   "file": "The-ocean-of-theosophy-by-William-Q.-Judge-1893-LightWarriorsLegion.md",
+   "role": "septenary constitution of man, globes, kama loka/devachan, karma",
+   "words": 57249
+  },
+  {
+   "file": "A New Look at Theosophy The Great Chain of Being Revisited.md",
+   "role": "academic survey: Lansdowne plane names, Hindu lokas, Great Chain",
+   "words": 14117
+  },
+  {
+   "file": "Occult-chemistry-clairvoyant-observations-on-the-chemical-elements-by-Annie-Wood-Besant-and-C.-W.-Leadbeater-1919-LightWarriorsLegion.md",
+   "role": "clairvoyant atom claims: ultimate physical atom, H=18, element list",
+   "words": 30939
+  },
+  {
+   "file": "Rosicrucian Trilogy_ Modern Translations o - Joscelyn Godwin.md",
+   "role": "Fama 1614 / Confessio 1615 / Chemical Wedding 1616, six articles, vault",
+   "words": 49994
+  },
+  {
+   "file": "Arthur_Edward_Waite_-_The_Hermetic_And_Rosicrucian_Mystery_cd2_id1164670198_size115.md",
+   "role": "short essay: triad 3-2-1 attainment schema",
+   "words": 7420
+  },
+  {
+   "file": "Complete Rosicrucian Initiations of the Fellowship of the Rosy Cross by Arthur Edward Waite (wizardforums.com).md",
+   "role": "Fellowship of the Rosy Cross grade ceremonies + officer vestment colors",
+   "words": 114959
+  },
+  {
+   "file": "Anonymous_-_Rituals_Of_The_Societas_Rosicrucianis_In_Anglia_cd2_id608224665_size106.md",
+   "role": "SRIA nine grades, four learning-grade robe colors",
+   "words": 23255
+  },
+  {
+   "file": "PaulFosterCase-TheTrueAndInvisibleRosicrucianOrder4thEd-1985.md",
+   "role": "ten Rosicrucian grades mapped to Tree, vault symbolism",
+   "words": 142990
+  },
+  {
+   "file": "Initiation Into Hermetics - A Course of Instruction of Magic Theory Practice by Bardon, Franz (wizardforums.com).md",
+   "role": "10 steps x 3 trainings, element/fluid colors, 3 planes + akasa",
+   "words": 108751
+  },
+  {
+   "file": "HERMETICISM - Modern Hermeticism - Erich Brown.md",
+   "role": "modern Hermeticism: Faivre criteria, 25-chapter practice taxonomy",
+   "words": 93314
+  },
+  {
+   "file": "CLAIRVOYANCE - Clairvoyance in Time - C. W. Leadbeater.md",
+   "role": "akashic records plane-location dispute",
+   "words": 17358
+  }
+ ],
+ "ocr_queue": [
+  {
+   "file": "Franz Bardon - Initiation into Hermetics.pdf",
+   "reason": "PDF-only duplicate of md edition read; not downloaded"
+  },
+  {
+   "file": "Franz Bardon - The Kybalion.pdf",
+   "reason": "PDF-only, misattributed filename (Kybalion is Three Initiates); md centenary edition read instead"
+  },
+  {
+   "file": "lessons-151-to-178-hermetic-order-of-the-golden-dawn-correspondence-course-pdf-free.pdf",
+   "reason": "PDF-only Golden Dawn lessons; already on ledger OCR batch"
+  },
+  {
+   "file": "The Hermetic Order of the Golden Dawn - Correspondence Course Lessons 01-50.pdf",
+   "reason": "PDF-only; ledger OCR batch (also 51-100, 101-150)"
+  },
+  {
+   "file": "The magic door a study on the italic hermetic tradition  David Pantano, Josef Stefanka.pdf",
+   "reason": "PDF-only, not downloaded this wave"
+  }
+ ],
+ "record_counts_by_type": {
+  "hermetic_principle": 7,
+  "plane_scheme": 8,
+  "corpus_treatise": 17,
+  "historical_dating": 1,
+  "torment_power_schema": 1,
+  "attainment_schema": 1,
+  "theosophical_principle": 7,
+  "body_schema": 1,
+  "ray": 7,
+  "cycle_schema": 1,
+  "postmortem_schema": 1,
+  "karma_schema": 1,
+  "akashic_schema": 1,
+  "occult_chemistry": 4,
+  "rosicrucian_manifesto": 3,
+  "rosicrucian_timeline": 1,
+  "rosicrucian_article": 6,
+  "vault_schema": 2,
+  "wedding_schema": 1,
+  "grade_system": 2,
+  "grade_color": 4,
+  "vestment_color": 6,
+  "rosicrucian_grade": 10,
+  "color_schema": 1,
+  "training_schema": 1,
+  "element_color": 4,
+  "fluid_color": 1,
+  "taxonomy": 2,
+  "conflict": 12
+ },
+ "records": [
+  {
+   "type": "hermetic_principle",
+   "name": "Kybalion principle 1: Mentalism",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "PDF pp.30-41 (list p.30)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 1,
+    "label": "all is mind (paraphrase label)"
+   }
+  },
+  {
+   "type": "hermetic_principle",
+   "name": "Kybalion principle 2: Correspondence",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "PDF pp.30-41 (list p.30)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 2,
+    "label": "above/below analogy"
+   },
+   "textile_relevance": "7-band repeat/palette scaffold; polarity = complementary dye pairs; rhythm = stripe-wave period"
+  },
+  {
+   "type": "hermetic_principle",
+   "name": "Kybalion principle 3: Vibration",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "PDF pp.30-41 (list p.30)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 3,
+    "label": "nothing rests; rates differ"
+   }
+  },
+  {
+   "type": "hermetic_principle",
+   "name": "Kybalion principle 4: Polarity",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "PDF pp.30-41 (list p.30)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 4,
+    "label": "opposites differ in degree"
+   },
+   "textile_relevance": "7-band repeat/palette scaffold; polarity = complementary dye pairs; rhythm = stripe-wave period"
+  },
+  {
+   "type": "hermetic_principle",
+   "name": "Kybalion principle 5: Rhythm",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "PDF pp.30-41 (list p.30)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 5,
+    "label": "pendulum/tide compensation"
+   },
+   "textile_relevance": "7-band repeat/palette scaffold; polarity = complementary dye pairs; rhythm = stripe-wave period"
+  },
+  {
+   "type": "hermetic_principle",
+   "name": "Kybalion principle 6: Cause and Effect",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "PDF pp.30-41 (list p.30)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 6,
+    "label": "no chance; planes of causation"
+   }
+  },
+  {
+   "type": "hermetic_principle",
+   "name": "Kybalion principle 7: Gender",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "PDF pp.30-41 (list p.30)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 7,
+    "label": "masculine/feminine on all planes"
+   }
+  },
+  {
+   "type": "plane_scheme",
+   "name": "Kybalion Three Great Planes",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "PDF p.72",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ],
+   "data": {
+    "planes": [
+     "Physical",
+     "Mental",
+     "Spiritual"
+    ],
+    "note": "author states divisions are arbitrary degrees, shading into each other"
+   },
+   "textile_relevance": "3-layer overdye stack model"
+  },
+  {
+   "type": "plane_scheme",
+   "name": "Kybalion Seven Minor Physical Planes",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "PDF p.75",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "planes": [
+     "Matter A (solid/liquid/gas)",
+     "Matter B",
+     "Matter C",
+     "Ethereal Substance",
+     "Energy A",
+     "Energy B",
+     "Energy C"
+    ]
+   },
+   "textile_relevance": "7-step value/density gradient"
+  },
+  {
+   "type": "plane_scheme",
+   "name": "Kybalion mental-plane subdivisions (partial)",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "PDF p.78",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "named": [
+     "Elemental Mind A/B/C (C in 7 subdivisions)",
+     "Human Mind (7 subdivisions)"
+    ],
+    "note": "full ladder not enumerated in sampled pages"
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "I Poimandres",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 1
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "II The General Sermon",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 2
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "III The Sacred Sermon",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 3
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "IV The Cup (Krater)",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 4
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "V That God Is Invisible Yet Most Evident",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 5
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "VI Concerning the Good",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 6
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "VII Concerning the Ignorance of God",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 7
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "VIII That Nothing that Exists is Lost",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 8
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "IX Concerning the Mind and Intellectual Perception",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 9
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "X The Key (Clavis)",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 10
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "XI Concerning the Power of Mind",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 11
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "XII The Good Daimon to Hermes",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 12
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "XIII Sacred Sermon to Tat on Rebirth",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 13
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "XIV Hermes' Epistle to Asclepius",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 14
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "XV Definitions of Asclepius to King Ammon",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 15
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "XVI Prooimion (Preface)",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 16
+   }
+  },
+  {
+   "type": "corpus_treatise",
+   "name": "XVII Exhortation to the Soul",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.5 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "ordinal": 17
+   }
+  },
+  {
+   "type": "historical_dating",
+   "name": "Corpus Hermeticum composition",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF p.7 (introduction)",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "setting": "Roman Egypt / Alexandria milieu",
+    "earliest_layers": "late 1st-early 2nd c. CE, developing into 3rd c. (editor citing Fowden/Mahe)",
+    "authorship": "heterogeneous, not single-authored system"
+   }
+  },
+  {
+   "type": "torment_power_schema",
+   "name": "Twelve torments expelled by Ten Powers (CH XIII)",
+   "source": "Corpus Hermeticum_ Restored from the Oldest Available Sources.md",
+   "location": "PDF pp.43-45",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "data": {
+    "torments_12": [
+     "ignorance",
+     "sorrow",
+     "intemperance",
+     "desire",
+     "injustice",
+     "greed",
+     "error",
+     "envy",
+     "deceit",
+     "anger",
+     "recklessness",
+     "malice"
+    ],
+    "powers_named_in_hymn": [
+     "Knowledge",
+     "Self-Control",
+     "Righteousness",
+     "Sharing-with-all",
+     "Truth",
+     "Good",
+     "Life",
+     "Light"
+    ],
+    "note": "hymn names 8; full canonical ten not cleanly listed in this edition sample — do not complete from memory"
+   },
+   "textile_relevance": "12-vs-10 motif count contrast for radial designs"
+  },
+  {
+   "type": "attainment_schema",
+   "name": "Waite triad reduction 3-2-1",
+   "source": "Arthur_Edward_Waite_-_The_Hermetic_And_Rosicrucian_Mystery_cd2_id1164670198_size115.md",
+   "location": "PDF p.4",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ],
+   "data": {
+    "stages": [
+     "three (quest begins)",
+     "two (intermediate)",
+     "one (unity/end)"
+    ]
+   },
+   "textile_relevance": "3-to-1 convergence fold motif"
+  },
+  {
+   "type": "theosophical_principle",
+   "name": "Judge principle 1: Rupa",
+   "source": "The-ocean-of-theosophy-by-William-Q.-Judge-1893-LightWarriorsLegion.md",
+   "location": "PDF p.45 (Sinnett classification as quoted by Judge); ch. IV-VII contents pp.8-9",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 1,
+    "label": "body",
+    "group": "lower quaternary (transitory)"
+   },
+   "textile_relevance": "7-layer garment/body-zone stack; 4+3 split"
+  },
+  {
+   "type": "theosophical_principle",
+   "name": "Judge principle 2: Prana-Jiva",
+   "source": "The-ocean-of-theosophy-by-William-Q.-Judge-1893-LightWarriorsLegion.md",
+   "location": "PDF p.45 (Sinnett classification as quoted by Judge); ch. IV-VII contents pp.8-9",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 2,
+    "label": "vitality",
+    "group": "lower quaternary (transitory)"
+   },
+   "textile_relevance": "7-layer garment/body-zone stack; 4+3 split"
+  },
+  {
+   "type": "theosophical_principle",
+   "name": "Judge principle 3: Linga-Sarira",
+   "source": "The-ocean-of-theosophy-by-William-Q.-Judge-1893-LightWarriorsLegion.md",
+   "location": "PDF p.45 (Sinnett classification as quoted by Judge); ch. IV-VII contents pp.8-9",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 3,
+    "label": "astral body",
+    "group": "lower quaternary (transitory)"
+   },
+   "textile_relevance": "7-layer garment/body-zone stack; 4+3 split"
+  },
+  {
+   "type": "theosophical_principle",
+   "name": "Judge principle 4: Kama-Rupa",
+   "source": "The-ocean-of-theosophy-by-William-Q.-Judge-1893-LightWarriorsLegion.md",
+   "location": "PDF p.45 (Sinnett classification as quoted by Judge); ch. IV-VII contents pp.8-9",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 4,
+    "label": "animal/desire soul",
+    "group": "lower quaternary (transitory)"
+   },
+   "textile_relevance": "7-layer garment/body-zone stack; 4+3 split"
+  },
+  {
+   "type": "theosophical_principle",
+   "name": "Judge principle 5: Manas",
+   "source": "The-ocean-of-theosophy-by-William-Q.-Judge-1893-LightWarriorsLegion.md",
+   "location": "PDF p.45 (Sinnett classification as quoted by Judge); ch. IV-VII contents pp.8-9",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 5,
+    "label": "human soul / thinking principle (5th)",
+    "group": "higher triad (persistent)"
+   },
+   "textile_relevance": "7-layer garment/body-zone stack; 4+3 split"
+  },
+  {
+   "type": "theosophical_principle",
+   "name": "Judge principle 6: Buddhi",
+   "source": "The-ocean-of-theosophy-by-William-Q.-Judge-1893-LightWarriorsLegion.md",
+   "location": "PDF p.45 (Sinnett classification as quoted by Judge); ch. IV-VII contents pp.8-9",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 6,
+    "label": "spiritual soul",
+    "group": "higher triad (persistent)"
+   },
+   "textile_relevance": "7-layer garment/body-zone stack; 4+3 split"
+  },
+  {
+   "type": "theosophical_principle",
+   "name": "Judge principle 7: Atma",
+   "source": "The-ocean-of-theosophy-by-William-Q.-Judge-1893-LightWarriorsLegion.md",
+   "location": "PDF p.45 (Sinnett classification as quoted by Judge); ch. IV-VII contents pp.8-9",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 7,
+    "label": "spirit",
+    "group": "higher triad (persistent)"
+   },
+   "textile_relevance": "7-layer garment/body-zone stack; 4+3 split"
+  },
+  {
+   "type": "plane_scheme",
+   "name": "Secret Doctrine course: seven cosmic planes",
+   "source": "M5-1-The Secret Doctrine.md",
+   "location": "PDF p.46 (course compilation, citing S.D.)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "top_down": [
+     "Atomic / 1st etheric",
+     "Monadic / 2nd etheric",
+     "Atmic / 3rd etheric",
+     "Buddhic / 4th etheric",
+     "Mental / gaseous",
+     "Astral-Emotional / liquid",
+     "Physical / dense"
+    ],
+    "subplanes_each": 7
+   },
+   "textile_relevance": "7x7=49-cell palette grid"
+  },
+  {
+   "type": "plane_scheme",
+   "name": "Secret Doctrine course: cosmic physical subplanes",
+   "source": "M5-1-The Secret Doctrine.md",
+   "location": "PDF p.46",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "top_down": [
+     "Divine",
+     "Monadic",
+     "Spiritual",
+     "Intuitional",
+     "Mental",
+     "Emotional",
+     "Physical"
+    ]
+   }
+  },
+  {
+   "type": "plane_scheme",
+   "name": "Wenger/Lansdowne seven planes",
+   "source": "A New Look at Theosophy The Great Chain of Being Revisited.md",
+   "location": "PDF p.7",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "top_down": [
+     "adi",
+     "monadic",
+     "atmic",
+     "buddhic",
+     "mental",
+     "emotional",
+     "physical"
+    ],
+    "subplanes_each": 7,
+    "note": "names differ by source (author explicit)"
+   }
+  },
+  {
+   "type": "plane_scheme",
+   "name": "Hindu seven lokas (Grimes via Wenger)",
+   "source": "A New Look at Theosophy The Great Chain of Being Revisited.md",
+   "location": "PDF p.18 n.10",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "bottom_up": [
+     "bhu-loka",
+     "bhuvar-loka",
+     "svar-loka",
+     "mahar-loka",
+     "jano-loka",
+     "tapo-loka",
+     "satya-loka"
+    ]
+   }
+  },
+  {
+   "type": "body_schema",
+   "name": "Seven sheaths (course, citing Cosmic Fire)",
+   "source": "M5-1-The Secret Doctrine.md",
+   "location": "PDF p.174",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "top_down": [
+     "Atmic",
+     "Buddhic",
+     "Causal",
+     "Mental body",
+     "Astral body",
+     "Etheric body",
+     "Physical body"
+    ]
+   },
+   "textile_relevance": "layered overdye/resist stack, rival to Judge 7"
+  },
+  {
+   "type": "ray",
+   "name": "Seven Rays 1: Will or Power",
+   "source": "M5-1-The Secret Doctrine.md",
+   "location": "PDF p.266 (course compilation)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 1,
+    "note": "as listed"
+   }
+  },
+  {
+   "type": "ray",
+   "name": "Seven Rays 2: Love and Wisdom",
+   "source": "M5-1-The Secret Doctrine.md",
+   "location": "PDF p.266 (course compilation)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 2,
+    "note": "as listed"
+   }
+  },
+  {
+   "type": "ray",
+   "name": "Seven Rays 3: Activity",
+   "source": "M5-1-The Secret Doctrine.md",
+   "location": "PDF p.266 (course compilation)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 3,
+    "note": "as listed"
+   }
+  },
+  {
+   "type": "ray",
+   "name": "Seven Rays 4: Harmony",
+   "source": "M5-1-The Secret Doctrine.md",
+   "location": "PDF p.266 (course compilation)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 4,
+    "note": "as listed"
+   }
+  },
+  {
+   "type": "ray",
+   "name": "Seven Rays 5: Concrete Science",
+   "source": "M5-1-The Secret Doctrine.md",
+   "location": "PDF p.266 (course compilation)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 5,
+    "note": "as listed"
+   }
+  },
+  {
+   "type": "ray",
+   "name": "Seven Rays 6: Devotion or Abstract Idealism",
+   "source": "M5-1-The Secret Doctrine.md",
+   "location": "PDF p.266 (course compilation)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 6,
+    "note": "as listed"
+   }
+  },
+  {
+   "type": "ray",
+   "name": "Seven Rays 7: Ceremonial Order (7th label truncated in source sample)",
+   "source": "M5-1-The Secret Doctrine.md",
+   "location": "PDF p.266 (course compilation)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "ordinal": 7,
+    "note": "7th name truncated in sampled text; verify before app use"
+   }
+  },
+  {
+   "type": "cycle_schema",
+   "name": "Judge: chain of seven globes / rounds",
+   "source": "The-ocean-of-theosophy-by-William-Q.-Judge-1893-LightWarriorsLegion.md",
+   "location": "PDF pp.8,28,36-40",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "globes": 7,
+    "rounds": 7,
+    "root_races": 7,
+    "note": "each principle correlated to plane, planet and race (p.44); sixth race claimed to evolve in Americas (p.40) — period racial-evolution doctrine, label historical/speculative, never present as fact"
+   }
+  },
+  {
+   "type": "postmortem_schema",
+   "name": "Kama Loka then Devachan",
+   "source": "The-ocean-of-theosophy-by-William-Q.-Judge-1893-LightWarriorsLegion.md",
+   "location": "PDF pp.10,79,113-114",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "sequence": [
+     "death of body",
+     "kama loka (desire plane, astral shell)",
+     "devachan (Atma-Buddhi-Manas state)",
+     "reincarnation"
+    ],
+    "separation": "seven principles divide into three classes at death"
+   }
+  },
+  {
+   "type": "karma_schema",
+   "name": "Karma: three classes / three fields",
+   "source": "The-ocean-of-theosophy-by-William-Q.-Judge-1893-LightWarriorsLegion.md",
+   "location": "PDF p.10 (contents ch. XI)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "classes": 3,
+    "fields": 3,
+    "named_fields_in_contents": [
+     "national",
+     "racial",
+     "individual"
+    ]
+   }
+  },
+  {
+   "type": "akashic_schema",
+   "name": "Leadbeater: records read from mental-plane matter",
+   "source": "CLAIRVOYANCE - Clairvoyance in Time - C. W. Leadbeater.md",
+   "location": "PDF pp.8-12",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "claim": "records proper lie beyond astral; astral gives fragmentary reflected glimpses",
+    "akasha_usage_history": [
+     "synonymous with astral light (early books)",
+     "any invisible matter",
+     "restricted to mental-plane matter (later books)"
+    ]
+   }
+  },
+  {
+   "type": "occult_chemistry",
+   "name": "Ultimate physical atom: two types",
+   "source": "Occult-chemistry-clairvoyant-observations-on-the-chemical-elements-by-Annie-Wood-Besant-and-C.-W.-Leadbeater-1919-LightWarriorsLegion.md",
+   "location": "PDF pp.39-40",
+   "epistemic_tags": [
+    "SPECULATIVE"
+   ],
+   "data": {
+    "types": [
+     "positive (force outpouring)",
+     "negative (force inflowing)"
+    ],
+    "structure_claim": "3 main whorls (2.5 coils) + 7 finer whorls",
+    "note": "clairvoyant claim, contradicts established atomic physics; never EMPIRICAL"
+   },
+   "textile_relevance": "spiral/whorl motif parameters (3+7) as design only"
+  },
+  {
+   "type": "occult_chemistry",
+   "name": "Atom counts H=18, O=290 (claimed)",
+   "source": "Occult-chemistry-clairvoyant-observations-on-the-chemical-elements-by-Annie-Wood-Besant-and-C.-W.-Leadbeater-1919-LightWarriorsLegion.md",
+   "location": "PDF pp.15,17",
+   "epistemic_tags": [
+    "SPECULATIVE"
+   ],
+   "data": {
+    "hydrogen_ultimate_atoms": 18,
+    "oxygen_ultimate_atoms": 290,
+    "ratio": "290/18 = 16.11 (source presents as approx atomic weight 16)",
+    "sodium_worked_example": "418/18 = 23.22 (PDF p.35)"
+   }
+  },
+  {
+   "type": "occult_chemistry",
+   "name": "Claimed extra elements occultum/kalon/meta-kalon",
+   "source": "Occult-chemistry-clairvoyant-observations-on-the-chemical-elements-by-Annie-Wood-Besant-and-C.-W.-Leadbeater-1919-LightWarriorsLegion.md",
+   "location": "PDF pp.32,36",
+   "epistemic_tags": [
+    "SPECULATIVE"
+   ],
+   "data": {
+    "claimed": [
+     "occultum (between H and He)",
+     "kalon",
+     "meta-kalon (between Xe and Os)",
+     "meta- varieties of 4 known elements",
+     "platinum A/B"
+    ],
+    "note": "no such elements in empirical periodic table"
+   }
+  },
+  {
+   "type": "occult_chemistry",
+   "name": "Physical substates ladder",
+   "source": "Occult-chemistry-clairvoyant-observations-on-the-chemical-elements-by-Annie-Wood-Besant-and-C.-W.-Leadbeater-1919-LightWarriorsLegion.md",
+   "location": "PDF pp.21,23-24",
+   "epistemic_tags": [
+    "SPECULATIVE"
+   ],
+   "data": {
+    "substates": [
+     "solid",
+     "liquid",
+     "gas",
+     "etheric 4 (E4)",
+     "etheric 3 (E3)",
+     "higher etheric substates",
+     "ultimate physical atom"
+    ],
+    "hydrogen_form": "6 bodies x 3 ultimate atoms = 18; linear triplets positive, triangular negative"
+   }
+  },
+  {
+   "type": "rosicrucian_manifesto",
+   "name": "Fama Fraternitatis",
+   "source": "Rosicrucian Trilogy_ Modern Translations o - Joscelyn Godwin.md",
+   "location": "PDF pp.4,8,12",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "first_published": 1614,
+    "note": "anonymous founding documents; Godwin/McIntosh modern translations"
+   }
+  },
+  {
+   "type": "rosicrucian_manifesto",
+   "name": "Confessio Fraternitatis",
+   "source": "Rosicrucian Trilogy_ Modern Translations o - Joscelyn Godwin.md",
+   "location": "PDF pp.4,8,12",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "first_published": 1615,
+    "note": "anonymous founding documents; Godwin/McIntosh modern translations"
+   }
+  },
+  {
+   "type": "rosicrucian_manifesto",
+   "name": "Chemical Wedding of Christian Rosenkreuz",
+   "source": "Rosicrucian Trilogy_ Modern Translations o - Joscelyn Godwin.md",
+   "location": "PDF pp.4,8,12",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "first_published": 1616,
+    "note": "anonymous founding documents; Godwin/McIntosh modern translations"
+   }
+  },
+  {
+   "type": "rosicrucian_timeline",
+   "name": "Rosenkreuz legendary chronology",
+   "source": "Rosicrucian Trilogy_ Modern Translations o - Joscelyn Godwin.md",
+   "location": "PDF pp.16,31,34,55",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "birth_claimed": 1378,
+    "lifespan_years": 106,
+    "tomb_opening_calculated": 1604,
+    "vault_sealed_years": 120,
+    "brotherhood_secrecy_years": 100,
+    "founders": "4 initially, then 8 brethren"
+   }
+  },
+  {
+   "type": "rosicrucian_article",
+   "name": "Fama six articles 1",
+   "source": "Rosicrucian Trilogy_ Modern Translations o - Joscelyn Godwin.md",
+   "location": "PDF p.31",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "data": {
+    "ordinal": 1,
+    "rule_paraphrase": "heal the sick gratis, no other profession"
+   },
+   "textile_relevance": "article 2 is an explicit anti-uniform rule — relevant counterpoint to grade-robe color systems"
+  },
+  {
+   "type": "rosicrucian_article",
+   "name": "Fama six articles 2",
+   "source": "Rosicrucian Trilogy_ Modern Translations o - Joscelyn Godwin.md",
+   "location": "PDF p.31",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "data": {
+    "ordinal": 2,
+    "rule_paraphrase": "no distinctive garb; dress of the country"
+   },
+   "textile_relevance": "article 2 is an explicit anti-uniform rule — relevant counterpoint to grade-robe color systems"
+  },
+  {
+   "type": "rosicrucian_article",
+   "name": "Fama six articles 3",
+   "source": "Rosicrucian Trilogy_ Modern Translations o - Joscelyn Godwin.md",
+   "location": "PDF p.31",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "data": {
+    "ordinal": 3,
+    "rule_paraphrase": "annual assembly day C at House of the Holy Spirit (or explain absence)"
+   },
+   "textile_relevance": "article 2 is an explicit anti-uniform rule — relevant counterpoint to grade-robe color systems"
+  },
+  {
+   "type": "rosicrucian_article",
+   "name": "Fama six articles 4",
+   "source": "Rosicrucian Trilogy_ Modern Translations o - Joscelyn Godwin.md",
+   "location": "PDF p.31",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "data": {
+    "ordinal": 4,
+    "rule_paraphrase": "each seeks a worthy successor"
+   },
+   "textile_relevance": "article 2 is an explicit anti-uniform rule — relevant counterpoint to grade-robe color systems"
+  },
+  {
+   "type": "rosicrucian_article",
+   "name": "Fama six articles 5",
+   "source": "Rosicrucian Trilogy_ Modern Translations o - Joscelyn Godwin.md",
+   "location": "PDF p.31",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "data": {
+    "ordinal": 5,
+    "rule_paraphrase": "C.R. as seal/password/sign"
+   },
+   "textile_relevance": "article 2 is an explicit anti-uniform rule — relevant counterpoint to grade-robe color systems"
+  },
+  {
+   "type": "rosicrucian_article",
+   "name": "Fama six articles 6",
+   "source": "Rosicrucian Trilogy_ Modern Translations o - Joscelyn Godwin.md",
+   "location": "PDF p.31",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "data": {
+    "ordinal": 6,
+    "rule_paraphrase": "brotherhood undisclosed 100 years"
+   },
+   "textile_relevance": "article 2 is an explicit anti-uniform rule — relevant counterpoint to grade-robe color systems"
+  },
+  {
+   "type": "vault_schema",
+   "name": "Fama vault geometry",
+   "source": "Rosicrucian Trilogy_ Modern Translations o - Joscelyn Godwin.md",
+   "location": "PDF pp.34-36",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "data": {
+    "sides": 7,
+    "side_width_ft": 5,
+    "height_ft": 8,
+    "triangles": "twice seven (14)",
+    "parts": [
+     "ceiling/heaven (triangles to 7 sides)",
+     "walls (each side 10 quadrilateral sections)",
+     "floor (triangles)"
+    ],
+    "altar": "small round altar, brass plate A.C.R.C.",
+    "four_circumscriptions": [
+     "void exists nowhere",
+     "yoke of the law",
+     "liberty of the Gospel",
+     "God's glory inviolable"
+    ]
+   },
+   "textile_relevance": "heptagonal altar-cloth / mandala layout: 7 sides x 10 panels = 70 cells"
+  },
+  {
+   "type": "wedding_schema",
+   "name": "Chemical Wedding seven days",
+   "source": "Rosicrucian Trilogy_ Modern Translations o - Joscelyn Godwin.md",
+   "location": "PDF pp.71,82,100,128,148,161,178",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "days": 7,
+    "span": "evening before Easter through seventh day"
+   }
+  },
+  {
+   "type": "grade_system",
+   "name": "SRIA nine grades (3 classes)",
+   "source": "Anonymous_-_Rituals_Of_The_Societas_Rosicrucianis_In_Anglia_cd2_id608224665_size106.md",
+   "location": "PDF p.4",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "data": {
+    "learning": [
+     "Zelator",
+     "Theoricus",
+     "Practicus",
+     "Philosophus"
+    ],
+    "teaching": [
+     "Adeptus Minor",
+     "Adeptus Major",
+     "Adeptus Exemptus"
+    ],
+    "ruling": [
+     "Magister Templi",
+     "Magus"
+    ],
+    "founded": "1866, Robert Wentworth Little (foreword)",
+    "attainable": "first seven usually; top two honorary/theoretical"
+   }
+  },
+  {
+   "type": "grade_color",
+   "name": "SRIA Zelator robe color: scarlet / crimson robe",
+   "source": "Anonymous_-_Rituals_Of_The_Societas_Rosicrucianis_In_Anglia_cd2_id608224665_size106.md",
+   "location": "PDF pp.7,12",
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "grade": "Zelator",
+    "color": "scarlet / crimson robe"
+   },
+   "textile_relevance": "grade-color altar cloth / robe palette sequence scarlet-blue-yellow-green"
+  },
+  {
+   "type": "grade_color",
+   "name": "SRIA Theoricus robe color: blue (truth/hope; scarlet under, blue veil)",
+   "source": "Anonymous_-_Rituals_Of_The_Societas_Rosicrucianis_In_Anglia_cd2_id608224665_size106.md",
+   "location": "PDF pp.18,22-23",
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "grade": "Theoricus",
+    "color": "blue (truth/hope; scarlet under, blue veil)"
+   },
+   "textile_relevance": "grade-color altar cloth / robe palette sequence scarlet-blue-yellow-green"
+  },
+  {
+   "type": "grade_color",
+   "name": "SRIA Practicus robe color: yellow / gold (blue under, yellow veil)",
+   "source": "Anonymous_-_Rituals_Of_The_Societas_Rosicrucianis_In_Anglia_cd2_id608224665_size106.md",
+   "location": "PDF pp.27,32",
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "grade": "Practicus",
+    "color": "yellow / gold (blue under, yellow veil)"
+   },
+   "textile_relevance": "grade-color altar cloth / robe palette sequence scarlet-blue-yellow-green"
+  },
+  {
+   "type": "grade_color",
+   "name": "SRIA Philosophus robe color: green (yellow under, green veil)",
+   "source": "Anonymous_-_Rituals_Of_The_Societas_Rosicrucianis_In_Anglia_cd2_id608224665_size106.md",
+   "location": "PDF p.38",
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "grade": "Philosophus",
+    "color": "green (yellow under, green veil)"
+   },
+   "textile_relevance": "grade-color altar cloth / robe palette sequence scarlet-blue-yellow-green"
+  },
+  {
+   "type": "grade_system",
+   "name": "Waite Fellowship of the Rosy Cross ceremonies",
+   "source": "Complete Rosicrucian Initiations of the Fellowship of the Rosy Cross by Arthur Edward Waite (wizardforums.com).md",
+   "location": "PDF p.6 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "data": {
+    "ceremonies": [
+     "Neophyte 0=0",
+     "Zelator",
+     "Theoreticus",
+     "Practicus",
+     "Philosophus",
+     "Portal",
+     "Adeptus Minor",
+     "Adeptus Major",
+     "Adeptus Exemptus",
+     "Return in Light"
+    ],
+    "count": 10
+   }
+  },
+  {
+   "type": "vestment_color",
+   "name": "Fellowship vestment: Philosophus (Master)",
+   "source": "Complete Rosicrucian Initiations of the Fellowship of the Rosy Cross by Arthur Edward Waite (wizardforums.com).md",
+   "location": "PDF p.12",
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "detail_paraphrase": "green robe, black habit, red silk collar, Yod lamina; lion embroidered left"
+   },
+   "textile_relevance": "direct textile spec: robe/collar/cord colors + embroidered emblem placement"
+  },
+  {
+   "type": "vestment_color",
+   "name": "Fellowship vestment: Practicus (Warden)",
+   "source": "Complete Rosicrucian Initiations of the Fellowship of the Rosy Cross by Arthur Edward Waite (wizardforums.com).md",
+   "location": "PDF pp.11-13",
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "detail_paraphrase": "officer correspondence stated; vestment detail in pp.12-13 sequence"
+   },
+   "textile_relevance": "direct textile spec: robe/collar/cord colors + embroidered emblem placement"
+  },
+  {
+   "type": "vestment_color",
+   "name": "Fellowship vestment: Aquarius",
+   "source": "Complete Rosicrucian Initiations of the Fellowship of the Rosy Cross by Arthur Edward Waite (wizardforums.com).md",
+   "location": "PDF p.13",
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "detail_paraphrase": "blue surplice, orange silk collar, downward triangle lamina (Water)"
+   },
+   "textile_relevance": "direct textile spec: robe/collar/cord colors + embroidered emblem placement"
+  },
+  {
+   "type": "vestment_color",
+   "name": "Fellowship vestment: Neophyte",
+   "source": "Complete Rosicrucian Initiations of the Fellowship of the Rosy Cross by Arthur Edward Waite (wizardforums.com).md",
+   "location": "PDF pp.23,34",
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "detail_paraphrase": "black garment, brown cord interwoven red; crimson Calvary Cross jewel on white silk collar"
+   },
+   "textile_relevance": "direct textile spec: robe/collar/cord colors + embroidered emblem placement"
+  },
+  {
+   "type": "vestment_color",
+   "name": "Fellowship vestment: Adeptus Minor (Imperator clothing)",
+   "source": "Complete Rosicrucian Initiations of the Fellowship of the Rosy Cross by Arthur Edward Waite (wizardforums.com).md",
+   "location": "PDF p.167",
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "detail_paraphrase": "orange cassock and cloak, rose-cross jewel on blue silk ribbon"
+   },
+   "textile_relevance": "direct textile spec: robe/collar/cord colors + embroidered emblem placement"
+  },
+  {
+   "type": "vestment_color",
+   "name": "Fellowship vestment: Theoreticus girdle",
+   "source": "Complete Rosicrucian Initiations of the Fellowship of the Rosy Cross by Arthur Edward Waite (wizardforums.com).md",
+   "location": "PDF p.97",
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "detail_paraphrase": "blue girdle = Moon/Shekinah; grade element Air"
+   },
+   "textile_relevance": "direct textile spec: robe/collar/cord colors + embroidered emblem placement"
+  },
+  {
+   "type": "rosicrucian_grade",
+   "name": "Case grade Zelator (1=10)",
+   "source": "PaulFosterCase-TheTrueAndInvisibleRosicrucianOrder4thEd-1985.md",
+   "location": "PDF pp.6-7,162",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "data": {
+    "equation": "1=10",
+    "sephirah": "Malkuth (10th circle)",
+    "order_class": "First (10-7)"
+   },
+   "textile_relevance": "10-step color/grade progression cloth; sephirah colors from cluster H, not this source"
+  },
+  {
+   "type": "rosicrucian_grade",
+   "name": "Case grade Theoricus (2=9)",
+   "source": "PaulFosterCase-TheTrueAndInvisibleRosicrucianOrder4thEd-1985.md",
+   "location": "PDF pp.6-7,162",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "data": {
+    "equation": "2=9",
+    "sephirah": "Yesod",
+    "order_class": "First (10-7)"
+   },
+   "textile_relevance": "10-step color/grade progression cloth; sephirah colors from cluster H, not this source"
+  },
+  {
+   "type": "rosicrucian_grade",
+   "name": "Case grade Practicus (3=8)",
+   "source": "PaulFosterCase-TheTrueAndInvisibleRosicrucianOrder4thEd-1985.md",
+   "location": "PDF pp.6-7,162",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "data": {
+    "equation": "3=8",
+    "sephirah": "Hod",
+    "order_class": "First (10-7)"
+   },
+   "textile_relevance": "10-step color/grade progression cloth; sephirah colors from cluster H, not this source"
+  },
+  {
+   "type": "rosicrucian_grade",
+   "name": "Case grade Philosophus (4=7)",
+   "source": "PaulFosterCase-TheTrueAndInvisibleRosicrucianOrder4thEd-1985.md",
+   "location": "PDF pp.6-7,162",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "data": {
+    "equation": "4=7",
+    "sephirah": "Netzach",
+    "order_class": "First (10-7)"
+   },
+   "textile_relevance": "10-step color/grade progression cloth; sephirah colors from cluster H, not this source"
+  },
+  {
+   "type": "rosicrucian_grade",
+   "name": "Case grade Lesser Adept (5=6)",
+   "source": "PaulFosterCase-TheTrueAndInvisibleRosicrucianOrder4thEd-1985.md",
+   "location": "PDF pp.6-7,162",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "data": {
+    "equation": "5=6",
+    "sephirah": "Tiphereth",
+    "order_class": "Second (6-4)"
+   },
+   "textile_relevance": "10-step color/grade progression cloth; sephirah colors from cluster H, not this source"
+  },
+  {
+   "type": "rosicrucian_grade",
+   "name": "Case grade Greater Adept (6=5)",
+   "source": "PaulFosterCase-TheTrueAndInvisibleRosicrucianOrder4thEd-1985.md",
+   "location": "PDF pp.6-7,162",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "data": {
+    "equation": "6=5",
+    "sephirah": "Geburah",
+    "order_class": "Second (6-4)"
+   },
+   "textile_relevance": "10-step color/grade progression cloth; sephirah colors from cluster H, not this source"
+  },
+  {
+   "type": "rosicrucian_grade",
+   "name": "Case grade Exempt Adept (7=4)",
+   "source": "PaulFosterCase-TheTrueAndInvisibleRosicrucianOrder4thEd-1985.md",
+   "location": "PDF pp.6-7,162",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "data": {
+    "equation": "7=4",
+    "sephirah": "Chesed",
+    "order_class": "Second (6-4)"
+   },
+   "textile_relevance": "10-step color/grade progression cloth; sephirah colors from cluster H, not this source"
+  },
+  {
+   "type": "rosicrucian_grade",
+   "name": "Case grade Magister Templi (8=3)",
+   "source": "PaulFosterCase-TheTrueAndInvisibleRosicrucianOrder4thEd-1985.md",
+   "location": "PDF pp.6-7,162",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "data": {
+    "equation": "8=3",
+    "sephirah": "Binah",
+    "order_class": "Third (3-1)"
+   },
+   "textile_relevance": "10-step color/grade progression cloth; sephirah colors from cluster H, not this source"
+  },
+  {
+   "type": "rosicrucian_grade",
+   "name": "Case grade Magus (9=2)",
+   "source": "PaulFosterCase-TheTrueAndInvisibleRosicrucianOrder4thEd-1985.md",
+   "location": "PDF pp.6-7,162",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "data": {
+    "equation": "9=2",
+    "sephirah": "Chokmah",
+    "order_class": "Third (3-1)"
+   },
+   "textile_relevance": "10-step color/grade progression cloth; sephirah colors from cluster H, not this source"
+  },
+  {
+   "type": "rosicrucian_grade",
+   "name": "Case grade Ipsissimus (10=1)",
+   "source": "PaulFosterCase-TheTrueAndInvisibleRosicrucianOrder4thEd-1985.md",
+   "location": "PDF pp.6-7,162",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "data": {
+    "equation": "10=1",
+    "sephirah": "Kether",
+    "order_class": "Third (3-1)"
+   },
+   "textile_relevance": "10-step color/grade progression cloth; sephirah colors from cluster H, not this source"
+  },
+  {
+   "type": "vault_schema",
+   "name": "Case: seven-sided enclosure alchemical operations",
+   "source": "PaulFosterCase-TheTrueAndInvisibleRosicrucianOrder4thEd-1985.md",
+   "location": "PDF p.115",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ],
+   "data": {
+    "corner_words_clockwise": [
+     "Dissolution",
+     "Purification",
+     "Azoth Pondus",
+     "Solution",
+     "Multiplication",
+     "Fermentation",
+     "Projection"
+    ],
+    "gate_motto_label": "Non omnibus (not for all)"
+   },
+   "textile_relevance": "7-word ring text for heptagon border"
+  },
+  {
+   "type": "color_schema",
+   "name": "Case: Chokmah grey = white+black / complementary balance",
+   "source": "PaulFosterCase-TheTrueAndInvisibleRosicrucianOrder4thEd-1985.md",
+   "location": "PDF p.290",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ],
+   "data": {
+    "color": "grey",
+    "derivation": "equal white (Kether) + black (Binah); also red+green, blue+orange, yellow+violet complements"
+   },
+   "textile_relevance": "dye-mixing rule: complementary pairs neutralize to grey (test empirically with actual dyes)"
+  },
+  {
+   "type": "training_schema",
+   "name": "Bardon 10 steps x 3 trainings",
+   "source": "Initiation Into Hermetics - A Course of Instruction of Magic Theory Practice by Bardon, Franz (wizardforums.com).md",
+   "location": "PDF pp.2-5 (contents)",
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "data": {
+    "steps": 10,
+    "tracks": [
+     "mental",
+     "psychic",
+     "physical"
+    ],
+    "cells": 30
+   },
+   "textile_relevance": "30-cell practice tracker grid (labels only)"
+  },
+  {
+   "type": "plane_scheme",
+   "name": "Bardon planes + akasa",
+   "source": "Initiation Into Hermetics - A Course of Instruction of Magic Theory Practice by Bardon, Franz (wizardforums.com).md",
+   "location": "PDF p.6 (theory contents ch.7,10-14)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "planes": [
+     "material",
+     "astral (soul)",
+     "mental (spirit)"
+    ],
+    "principle": "akasa/ethereal principle as origin of elements"
+   }
+  },
+  {
+   "type": "element_color",
+   "name": "Bardon element color Fire = red",
+   "source": "Initiation Into Hermetics - A Course of Instruction of Magic Theory Practice by Bardon, Franz (wizardforums.com).md",
+   "location": "PDF p.9 (Tarot-card figure description)",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ],
+   "data": {
+    "element": "Fire",
+    "color": "red",
+    "activity": "active"
+   },
+   "textile_relevance": "element palette; conflicts with other element-color schemes in clusters A/T — keep separate"
+  },
+  {
+   "type": "element_color",
+   "name": "Bardon element color Air = blue",
+   "source": "Initiation Into Hermetics - A Course of Instruction of Magic Theory Practice by Bardon, Franz (wizardforums.com).md",
+   "location": "PDF p.9 (Tarot-card figure description)",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ],
+   "data": {
+    "element": "Air",
+    "color": "blue",
+    "activity": "active"
+   },
+   "textile_relevance": "element palette; conflicts with other element-color schemes in clusters A/T — keep separate"
+  },
+  {
+   "type": "element_color",
+   "name": "Bardon element color Water = green",
+   "source": "Initiation Into Hermetics - A Course of Instruction of Magic Theory Practice by Bardon, Franz (wizardforums.com).md",
+   "location": "PDF p.9 (Tarot-card figure description)",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ],
+   "data": {
+    "element": "Water",
+    "color": "green",
+    "activity": "passive"
+   },
+   "textile_relevance": "element palette; conflicts with other element-color schemes in clusters A/T — keep separate"
+  },
+  {
+   "type": "element_color",
+   "name": "Bardon element color Earth = yellow",
+   "source": "Initiation Into Hermetics - A Course of Instruction of Magic Theory Practice by Bardon, Franz (wizardforums.com).md",
+   "location": "PDF p.9 (Tarot-card figure description)",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ],
+   "data": {
+    "element": "Earth",
+    "color": "yellow",
+    "activity": "passive"
+   },
+   "textile_relevance": "element palette; conflicts with other element-color schemes in clusters A/T — keep separate"
+  },
+  {
+   "type": "fluid_color",
+   "name": "Bardon electric/magnetic fluids",
+   "source": "Initiation Into Hermetics - A Course of Instruction of Magic Theory Practice by Bardon, Franz (wizardforums.com).md",
+   "location": "PDF p.9",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "data": {
+    "electric": "red",
+    "magnetic": "blue",
+    "center": "dark purple (magician-to-globe axis)"
+   },
+   "textile_relevance": "red/blue polarity pair + purple center for symmetric designs"
+  },
+  {
+   "type": "taxonomy",
+   "name": "Faivre criteria for Western esotericism (via Brown)",
+   "source": "HERMETICISM - Modern Hermeticism - Erich Brown.md",
+   "location": "PDF p.22",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "data": {
+    "intrinsic_4": [
+     "correspondence (sympatheia)",
+     "living nature",
+     "imagination as organ of perception",
+     "transformation"
+    ],
+    "nonintrinsic_2": [
+     "transmission/initiation lineages",
+     "concordance/praxis (as summarized in source)"
+    ]
+   }
+  },
+  {
+   "type": "taxonomy",
+   "name": "Brown Modern Hermeticism structure",
+   "source": "HERMETICISM - Modern Hermeticism - Erich Brown.md",
+   "location": "PDF pp.8-9 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "data": {
+    "parts": [
+     "Foundations (ch.1-7)",
+     "Developing a Practice (ch.8-14)",
+     "Rituals and Rites (ch.15-25)"
+    ],
+    "chapters": 25
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Plane count/names",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "see constituent records",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "description": "Kybalion 3 great planes (7 minor physical) vs Theosophy 7 planes x7 subplanes vs Bardon 3 planes+akasa vs Hindu 7 lokas; plane names differ by source (Wenger explicit). Adi/atomic/atmic naming variants preserved."
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Human constitution 7s",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "see constituent records",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "description": "Judge Rupa..Atma (4+3) vs course sheaths Atmic..Physical (causal/etheric bodies) — same count, different members; do not merge."
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Grade counts",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "see constituent records",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "description": "SRIA 9 grades (no Neophyte/Portal/Ipsissimus) vs Case 10 grades 1=10..10=1 vs Waite Fellowship 10 ceremonies incl. Neophyte 0=0, Portal, Return in Light."
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Grade/element colors",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "see constituent records",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "description": "SRIA robe sequence scarlet-blue-yellow-green vs Waite officer colors (green Philosophus, orange Adeptus Minor, blue Theoreticus girdle) vs Bardon element colors fire-red/air-blue/water-green/earth-yellow — three distinct systems."
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Kybalion antiquity",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "see constituent records",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "description": "Kybalion presents principles as ancient Hermetic teaching; Corpus editor dates Hermetic texts to Roman Egypt 1st-3rd c. CE and heterogeneous — Kybalion (1908-era, centenary ed.) is modern synthesis, not primary Hermetica."
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Secret Doctrine provenance",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "see constituent records",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "description": "Drive file M5-1-The Secret Doctrine.md is Saraydarian University 24-lesson study course quoting/summarizing Blavatsky/Bailey/Roerich, NOT Blavatsky's 1888 text. All its records tagged course-compilation."
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Occult chemistry vs physics",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "see constituent records",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "description": "H=18 ultimate atoms, occultum/kalon claims contradict empirical atomic structure/periodic table; SPECULATIVE only."
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Akasha location",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "see constituent records",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "description": "Early Theosophy: akasha = astral light; later: mental-plane matter; Leadbeater: records beyond astral, astral = distorted reflection."
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Rosenkreuz historicity/secrecy",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "see constituent records",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "description": "Trilogy editor: myth/hoax/spiritual phenomenon depending on speaker; Fama 100-year secrecy vs 120-year vault sealing vs legendary 1378 birth/1604 opening."
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Root-race doctrine",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "see constituent records",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "description": "Judge/course period racial-evolution claims (incl. sixth race in Americas) are historical-speculative doctrine, not empirical anthropology; app must label, never endorse."
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Septenary vs triad",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "see constituent records",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "description": "Theosophy/Kybalion septenary schemes vs Waite 3-2-1 triad vs Bardon 3 planes — rival organizing numbers preserved."
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Fama garb rule vs grade robes",
+   "source": "The Kybalion_ Centenary Edition - The Three Initiates (wizardforums.com).md",
+   "location": "see constituent records",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "data": {
+    "description": "Fama article 2 forbids distinctive garb; SRIA/Waite grade systems prescribe elaborate robe/collar colors — direct practice conflict."
+   }
+  }
+ ]
+}

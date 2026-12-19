@@ -4,7 +4,7 @@
  "sources": [
   {
    "name": "Agrippa, Of Geomancy (Turner 1655)",
-   "drive_id": "1fjIziCK_PLUzWjqLKq9HunA9SxfAOHfL",
+   "drive_id": "[redacted: Drive file ID removed for publication]",
    "format": "md",
    "chars": 60888,
    "epistemic": [
@@ -13,7 +13,7 @@
   },
   {
    "name": "Farrell, Notes on Geomancy (2009)",
-   "drive_id": "1IGK30eg7DvzcvrTUcq8AlcuCEEWV7VV3",
+   "drive_id": "[redacted: Drive file ID removed for publication]",
    "format": "md",
    "chars": 160696,
    "note": "geomancy final_nick farrell.md (158628 chars) is same text minus back-matter ads; counted once",
@@ -24,7 +24,7 @@
   },
   {
    "name": "Webster, Geomancy for Beginners",
-   "drive_id": "1_VZGWh3dCRsLAm-F5VJlTZN8Ium8WTr6",
+   "drive_id": "[redacted: Drive file ID removed for publication]",
    "format": "md",
    "chars": 280314,
    "note": "OCR systematically renders Carcer as 'Career'",
@@ -34,7 +34,7 @@
   },
   {
    "name": "Gerald Cremonensis, Astronomical Geomancy",
-   "drive_id": "1RgCF4n-7lK6MljgbZX8Vh6wnWJb9c3md",
+   "drive_id": "[redacted: Drive file ID removed for publication]",
    "format": "md",
    "chars": 39884,
    "epistemic": [
@@ -43,7 +43,7 @@
   },
   {
    "name": "Greer, Art and Practice of Geomancy (2009)",
-   "drive_id": "1A2ZhPee8HvdMCFaoHccHgYzTLVXJ-7-9",
+   "drive_id": "[redacted: Drive file ID removed for publication]",
    "format": "pdf 258pp 4181881B, pdftotext OCR",
    "chars": 429985,
    "epistemic": [
@@ -54,7 +54,7 @@
   },
   {
    "name": "Greer, Geomancer's Handbook (1999-2006)",
-   "drive_id": "18mZy0yMXXx_v33YlkWJEHwNCQ7fpB6lI",
+   "drive_id": "[redacted: Drive file ID removed for publication]",
    "format": "pdf 123pp 2249023B, pdftotext OCR",
    "chars": 205272,
    "note": "earlier same-author version; figure scheme corroborates Art, not counted as independent witness",
@@ -64,7 +64,7 @@
   },
   {
    "name": "Hartmann, Principles of Astrological Geomancy",
-   "drive_id": "1zUASe47Yv_7-EmWYycvnE3rbua6D_Gun",
+   "drive_id": "[redacted: Drive file ID removed for publication]",
    "format": "pdf 150pp 2061891B",
    "chars": 3178,
    "status": "BLOCKER OCR-queue: scanned, no text layer; both .md editions are 2992-char Google Books front page only",

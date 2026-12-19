@@ -1,0 +1,1733 @@
+{
+ "cluster": "W",
+ "title": "Shamanism / Healing / Reiki",
+ "generated": "2026-12-19",
+ "search_pattern": "shaman|reiki|energy healing|pranic|qigong|chi kung|healing touch|soul retrieval|power animal|medicine wheel|core shamanism",
+ "bounded_healing_note": "Plain 'healing' excluded from primary pattern (126 index hits, 110 extra beyond pattern, mostly chakra/crystal/astrology/sound wings already mined or out of scope); only 'energy healing' included. Term hits: shaman 64, reiki 8, qigong 9, pranic 4, energy healing 2, soul retrieval 2, chi kung/healing touch/power animal/medicine wheel/core shamanism 0 in filenames.",
+ "index_matches": 86,
+ "book_format_matches": 71,
+ "unique_titles_after_dedupe_approx": 37,
+ "sources_read": [
+  {
+   "file": "Thomas A. DuBois - An Introduction to Shamanism.md",
+   "role": "academic survey: cosmologies, healing models, drum",
+   "words": 108733
+  },
+  {
+   "file": "RONALD HUTTON - Mapping the Boundaries Shamanism.md",
+   "role": "scholarly boundary/definition critique",
+   "words": 2239
+  },
+  {
+   "file": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "role": "modern/core-style journeying, worlds, directions/colors",
+   "words": 50431
+  },
+  {
+   "file": "Alberto Villoldo - Shaman Healer Sage.md",
+   "role": "Andean-inspired reinterpretation: direction animals, luminous field",
+   "words": 81031
+  },
+  {
+   "file": "SHAMANISM - Journeying Between the Worlds - Eagle Skyfire.md",
+   "role": "journeying realms, guardian/power/counterbalance animals",
+   "words": 54210
+  },
+  {
+   "file": "SHAMANISM - By Land, Sky And Sea_ Three Realms Of Shamanic Witchcraft -- Fio Gede Parma.md",
+   "role": "Celtic three realms land/sky/sea, world tree",
+   "words": 52958
+  },
+  {
+   "file": "Phil_Hine_-_Techniques_of_Modern_Shamanism_Vol_II_Two_Worlds_And_Inbetween_cd2_id1139847660_size97.md",
+   "role": "modern shamanism power objects: rattle/flute/drum",
+   "words": 14040
+  },
+  {
+   "file": "Jan Fries - Visual Magick_ A Manual of Freestyle Shamanism.md",
+   "role": "freestyle shamanism, trance/drum context",
+   "words": 55871
+  },
+  {
+   "file": "HOLISTIC - Sacred path of Reiki _ healing as a spiritual discipline.md",
+   "role": "Reiki history/principles/degrees (Reiki Warrior synthesis)",
+   "words": 89071
+  },
+  {
+   "file": "REIKI MASTER.md",
+   "role": "Reiki/Seichim manual: degrees, symbol names, hand-position appendix",
+   "words": 16605
+  },
+  {
+   "file": "Reiki Shamanism - A Guide to Out-of-Body Healing.md",
+   "role": "Reiki-shamanism synthesis, three main symbols",
+   "words": 46738
+  },
+  {
+   "file": "Choa  Kok Sui - Pranic Healing.md",
+   "role": "pranic healing levels, auras, 11 chakras, color prana",
+   "words": 78210
+  },
+  {
+   "file": "The_Root_of_Chinese_Qigong_by_Yang_Jwing_Ming_1997.md",
+   "role": "qigong theory/categories/regulating schema",
+   "words": 127475
+  },
+  {
+   "file": "the book of soul retrieval how to use magick to heal your soul by petrucelly enoch-pdf.md",
+   "role": "soul-retrieval fragmentation model (speculative)",
+   "words": 35634
+  }
+ ],
+ "ocr_queue": [
+  {
+   "file": "Chinese Shamanic Cosmic Orbit Qigong _ Esoteric Talismans, -- Zhongxian Wu -- Jessica Kingsley Publishers, London, 2011 -- Singing Dragon -- isbn13 9780857010599 -- 771b4b858254eabf9d05e496a483b157 -- Anna’s Archive.epub",
+   "reason": "epub-only unique title, not downloaded this wave"
+  },
+  {
+   "file": "Exploring Our Multidimensional Selves- A Shamanic -- Evelyn C. Rysdyk, C. Allie Knowiton -- ( WeLib.org ).pdf",
+   "reason": "PDF-only, not downloaded this wave"
+  },
+  {
+   "file": "Practical Shamanism by Katie Weatherup.pdf",
+   "reason": "PDF-only, not downloaded this wave"
+  },
+  {
+   "file": "Sacred Travel- Practical Shamanism for Your Vacations and Vision Quests.pdf",
+   "reason": "PDF-only (2 copies), not downloaded this wave"
+  },
+  {
+   "file": "Shamanic Creativity.pdf",
+   "reason": "PDF-only, not downloaded this wave"
+  },
+  {
+   "file": "Spirit Walking_ A Course in Shamanic Power.pdf",
+   "reason": "PDF-only, not downloaded this wave"
+  },
+  {
+   "file": "The Nepalese shamanic path - practices for negotiating the -- Evelyn C. Rysdyk, Bhola Nath Banstola, Sandra Ingerman -- ( WeLib.org ).pdf",
+   "reason": "PDF-only, not downloaded this wave"
+  },
+  {
+   "file": "The Shaman_s Book of Extraordinary Practices.pdf",
+   "reason": "PDF-only, not downloaded this wave"
+  }
+ ],
+ "records": [
+  {
+   "type": "world_schema",
+   "name": "Three worlds + axis mundi (Nelson)",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "PDF p.11",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "tradition_attribution": "modern Western/core-shamanic synthesis (author's framing, not universal)",
+   "data": {
+    "upper": "ethereal; human-like teaching spirits",
+    "middle": "physical reality + spiritual aspect; ghosts/noncompassionate spirits noted",
+    "lower": "ancestral spirits and power animals; explicitly not Hell",
+    "connector": "world tree / axis mundi"
+   },
+   "textile_app_relevance": "Vertical triptych / spine-axis layout; upper-middle-lower garment zones"
+  },
+  {
+   "type": "world_schema",
+   "name": "Three kingdoms/realms (Skyfire)",
+   "source": "SHAMANISM - Journeying Between the Worlds - Eagle Skyfire.md",
+   "location": "PDF pp.70-85",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "tradition_attribution": "author's journeying tradition (Native American-influenced framing in text)",
+   "data": {
+    "lower": "Lower Kingdom / Realm of Deeper Earth; nature connection, personal sacred space",
+    "middle": "Middle Kingdom / Home Realm; earth spirits, souls in transition",
+    "upper": "Sky Realm / upper world; divine beings, higher counsel"
+   },
+   "textile_app_relevance": "Same triptych geometry, different labels than Nelson — scheme switcher"
+  },
+  {
+   "type": "world_schema",
+   "name": "Celtic three realms land/sky/sea (Parma)",
+   "source": "SHAMANISM - By Land, Sky And Sea_ Three Realms Of Shamanic Witchcraft -- Fio Gede Parma.md",
+   "location": "PDF pp.11-12",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "Celtic three-realm cosmology as presented by Parma; book also draws Greek/Hawaiian/Hindu/Stregheria/Wiccan material",
+   "data": {
+    "land": "~earth correspondence (author notes similarity, not identity)",
+    "sky": "~air",
+    "sea": "~water",
+    "fire": "not negated: illumination/warmth/inspiration",
+    "connector": "world tree: roots=underworld, trunk=middleworld, branches=upperworld"
+   },
+   "textile_app_relevance": "Horizontal tri-band (sea/land/sky) vs vertical worlds — distinct fold/layout"
+  },
+  {
+   "type": "world_schema",
+   "name": "Daur Mongol layered cosmology (via DuBois)",
+   "source": "Thomas A. DuBois - An Introduction to Shamanism.md",
+   "location": "PDF p.60",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "Daur Mongol, informant Urgunge via Humphrey 1996 as cited",
+   "data": {
+    "threefold_reading": "overworld (good dead) / middle (living) / underworld (bad dead)",
+    "layered_reading": "nine distinct layers of sky also described"
+   },
+   "textile_app_relevance": "Layer-count parameter 3 vs 9 — do not collapse"
+  },
+  {
+   "type": "world_schema",
+   "name": "Subterranean levels example (via DuBois)",
+   "source": "Thomas A. DuBois - An Introduction to Shamanism.md",
+   "location": "PDF p.62",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "specific tradition discussed in DuBois ch. on cosmology (see source context)",
+   "data": {
+    "visible_world": "human world",
+    "below": [
+     "ground-people world",
+     "water-people world",
+     "third subterranean level"
+    ],
+    "note": "each level source of both illness and potential cures in that account"
+   },
+   "textile_app_relevance": "Stacked-band count variant"
+  },
+  {
+   "type": "world_schema",
+   "name": "Seven archetypes / three worlds initiation schema (Villoldo)",
+   "source": "Alberto Villoldo - Shaman Healer Sage.md",
+   "location": "PDF p.44",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL",
+    "SPECULATIVE"
+   ],
+   "tradition_attribution": "Villoldo's Andean/Inka-inspired reinterpretation (author states contemporary reinterpretation, PDF p.11)",
+   "data": {
+    "lower_four_chakras": [
+     "serpent",
+     "jaguar",
+     "hummingbird",
+     "condor"
+    ],
+    "upper_chakras": "three luminous beings = organizing principles of lower/middle/upper worlds",
+    "also": "bands of power (protection schema)",
+    "initiation_levels_claimed": 7
+   },
+   "textile_app_relevance": "4+3 body-zone motif stack; efficacy claims SPECULATIVE"
+  },
+  {
+   "type": "world_schema",
+   "name": "Definition boundary: no agreed meaning (Hutton)",
+   "source": "RONALD HUTTON - Mapping the Boundaries Shamanism.md",
+   "location": "PDF p.1",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "Western scholarship / contemporary British usage (Hutton)",
+   "data": {
+    "claim": "'shamanism' as semantic field (Harvey 2003 reader, as cited); no agreed-on meaning; term created by Western scholarship"
+   },
+   "textile_app_relevance": "App must label tradition per scheme, never 'shamanism' as one system"
+  },
+  {
+   "type": "world_schema",
+   "name": "Hine three arenas",
+   "source": "Phil_Hine_-_Techniques_of_Modern_Shamanism_Vol_II_Two_Worlds_And_Inbetween_cd2_id1139847660_size97.md",
+   "location": "PDF p.5",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "modern Western shamanism (Hine)",
+   "data": {
+    "arenas": [
+     "social experience",
+     "mythic experience",
+     "personal experience (interwoven)"
+    ]
+   },
+   "textile_app_relevance": "Design-intent tag set"
+  },
+  {
+   "type": "direction",
+   "name": "east = air/yellow (Nelson western)",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "PDF pp.65-66",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "Western four-element convention as tabulated by Nelson — NOT a universal/Native medicine-wheel scheme",
+   "data": {
+    "direction": "east",
+    "element": "air",
+    "color": "yellow",
+    "time": "dawn",
+    "season": "spring",
+    "keywords": [
+     "beginnings",
+     "communication",
+     "creativity",
+     "inspiration",
+     "intellect",
+     "vision"
+    ]
+   },
+   "textile_app_relevance": "Quartered cloth / medicine-wheel-style fold geometry with this palette, labelled Western"
+  },
+  {
+   "type": "direction",
+   "name": "south = fire/red (Nelson western)",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "PDF pp.65-66",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "Western four-element convention as tabulated by Nelson — NOT a universal/Native medicine-wheel scheme",
+   "data": {
+    "direction": "south",
+    "element": "fire",
+    "color": "red",
+    "time": "midday",
+    "season": "summer",
+    "keywords": [
+     "courage",
+     "leadership",
+     "power",
+     "purification",
+     "success",
+     "transformation"
+    ]
+   },
+   "textile_app_relevance": "Quartered cloth / medicine-wheel-style fold geometry with this palette, labelled Western"
+  },
+  {
+   "type": "direction",
+   "name": "west = water/blue (Nelson western)",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "PDF pp.65-66",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "Western four-element convention as tabulated by Nelson — NOT a universal/Native medicine-wheel scheme",
+   "data": {
+    "direction": "west",
+    "element": "water",
+    "color": "blue",
+    "time": "dusk",
+    "season": "autumn",
+    "keywords": [
+     "dreams",
+     "emotions",
+     "psychic abilities",
+     "purification",
+     "reflection",
+     "sleep"
+    ]
+   },
+   "textile_app_relevance": "Quartered cloth / medicine-wheel-style fold geometry with this palette, labelled Western"
+  },
+  {
+   "type": "direction",
+   "name": "north = earth/black (Nelson western)",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "PDF pp.65-66",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "Western four-element convention as tabulated by Nelson — NOT a universal/Native medicine-wheel scheme",
+   "data": {
+    "direction": "north",
+    "element": "earth",
+    "color": "black",
+    "time": "midnight",
+    "season": "winter",
+    "keywords": [
+     "abundance",
+     "death and rebirth",
+     "fertility",
+     "grounding",
+     "wealth"
+    ]
+   },
+   "textile_app_relevance": "Quartered cloth / medicine-wheel-style fold geometry with this palette, labelled Western"
+  },
+  {
+   "type": "direction",
+   "name": "center = spirit/green (Nelson)",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "PDF p.66",
+   "epistemic_tags": [
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "Western fivefold variant (Nelson)",
+   "data": {
+    "direction": "center",
+    "element": "spirit",
+    "color": "green",
+    "time": "timelessness/eternity"
+   },
+   "textile_app_relevance": "Center medallion color"
+  },
+  {
+   "type": "direction_system",
+   "name": "Direction-count variants 4/6/7/8 (Nelson)",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "PDF p.64",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "cross-cultural survey in Nelson",
+   "data": {
+    "counts": {
+     "4": "cardinal",
+     "6": "cardinal + above + below",
+     "7": "six + center",
+     "8": "cardinal + cross-quarter"
+    },
+    "symbol": "encircled cross = four directions"
+   },
+   "textile_app_relevance": "Fold symmetry selector: 4/6/7(center)/8 sectors"
+  },
+  {
+   "type": "direction_system",
+   "name": "Element-system variants (Nelson)",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "PDF p.64",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "multiple traditions, kept separate",
+   "data": {
+    "western_4": [
+     "air",
+     "fire",
+     "water",
+     "earth"
+    ],
+    "western_5": "+ spirit",
+    "chinese_5": [
+     "fire",
+     "water",
+     "earth",
+     "metal",
+     "wood"
+    ],
+    "three_element": "air omitted in some; wind replaces air in others"
+   },
+   "textile_app_relevance": "Palette-system switcher; Chinese five ≠ Western four+spirit"
+  },
+  {
+   "type": "direction_system",
+   "name": "Seven Directions / Four Directions (Skyfire)",
+   "source": "SHAMANISM - Journeying Between the Worlds - Eagle Skyfire.md",
+   "location": "PDF p.38",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "tradition_attribution": "author's stated Native American tradition framing — attribute to source, do not generalize to all Native nations",
+   "data": {
+    "seven": "Seven Directions (number seven)",
+    "four": "Four Directions honored by count of four; stability"
+   },
+   "textile_app_relevance": "Sector counts 4 vs 7"
+  },
+  {
+   "type": "direction_system",
+   "name": "Medicine-wheel canvas zones (Nelson)",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "PDF p.82",
+   "epistemic_tags": [
+    "RITUAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "modern divination-canvas method (Nelson)",
+   "data": {
+    "canvas_types": [
+     "four areas (directions/elements/energy bodies/body parts)",
+     "wheel: multiple zones = medicine wheel directions or other attributes, meaning per segment",
+     "perspective must be declared (whose viewpoint interprets zones)"
+    ]
+   },
+   "textile_app_relevance": "Direct textile relevance: zoned circular cloth layout with per-segment meaning + declared perspective"
+  },
+  {
+   "type": "power_animal_direction",
+   "name": "south = serpent (Villoldo)",
+   "source": "Alberto Villoldo - Shaman Healer Sage.md",
+   "location": "PDF p.148",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "tradition_attribution": "Villoldo's Andean-inspired scheme; author notes archetypes vary among Native cultures in the Americas (PDF p.146)",
+   "data": {
+    "direction": "south",
+    "animal": "serpent",
+    "qualities": [
+     "knowledge",
+     "sexuality/creative life force",
+     "healing (gradual/incremental)"
+    ]
+   },
+   "textile_app_relevance": "Quarter motifs; pair with Nelson colors only as user-chosen cross-scheme, flagged as mixed"
+  },
+  {
+   "type": "power_animal_direction",
+   "name": "west = jaguar (Villoldo)",
+   "source": "Alberto Villoldo - Shaman Healer Sage.md",
+   "location": "PDF pp.148-151",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "tradition_attribution": "Villoldo's Andean-inspired scheme; author notes archetypes vary among Native cultures in the Americas (PDF p.146)",
+   "data": {
+    "direction": "west",
+    "animal": "jaguar",
+    "qualities": [
+     "sudden transformation",
+     "life/death",
+     "chaos-order cycle",
+     "protection of ceremonial space"
+    ]
+   },
+   "textile_app_relevance": "Quarter motifs; pair with Nelson colors only as user-chosen cross-scheme, flagged as mixed"
+  },
+  {
+   "type": "power_animal_direction",
+   "name": "north = hummingbird (Villoldo)",
+   "source": "Alberto Villoldo - Shaman Healer Sage.md",
+   "location": "PDF pp.151-152",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "tradition_attribution": "Villoldo's Andean-inspired scheme; author notes archetypes vary among Native cultures in the Americas (PDF p.146)",
+   "data": {
+    "direction": "north",
+    "animal": "hummingbird",
+    "qualities": [
+     "courage",
+     "epic journey",
+     "return to source"
+    ]
+   },
+   "textile_app_relevance": "Quarter motifs; pair with Nelson colors only as user-chosen cross-scheme, flagged as mixed"
+  },
+  {
+   "type": "power_animal_direction",
+   "name": "east = eagle/condor (Villoldo)",
+   "source": "Alberto Villoldo - Shaman Healer Sage.md",
+   "location": "PDF pp.152-153",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "tradition_attribution": "Villoldo's Andean-inspired scheme; author notes archetypes vary among Native cultures in the Americas (PDF p.146)",
+   "data": {
+    "direction": "east",
+    "animal": "eagle/condor",
+    "qualities": [
+     "vision",
+     "clarity",
+     "foresight",
+     "self-transcendence"
+    ]
+   },
+   "textile_app_relevance": "Quarter motifs; pair with Nelson colors only as user-chosen cross-scheme, flagged as mixed"
+  },
+  {
+   "type": "power_animal_direction",
+   "name": "North animal variant: hummingbird vs buffalo",
+   "source": "Alberto Villoldo - Shaman Healer Sage.md",
+   "location": "PDF p.146",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "Villoldo vs certain North American Indigenous peoples (as stated by Villoldo, unnamed)",
+   "data": {
+    "villoldo_north": "hummingbird",
+    "variant_north": "buffalo",
+    "author_claim": "properties/organizing principles same, representations vary — author's claim, preserved not endorsed"
+   },
+   "textile_app_relevance": "Conflict badge on north motif"
+  },
+  {
+   "type": "direction_system",
+   "name": "Sacred-space direction set (Villoldo)",
+   "source": "Alberto Villoldo - Shaman Healer Sage.md",
+   "location": "PDF pp.145-146",
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "tradition_attribution": "Villoldo's own invocation (author: not learned from anyone; elements shared by many Native American peoples)",
+   "data": {
+    "components": [
+     "four directions",
+     "Heaven (creative force)",
+     "Earth (receptive force)"
+    ],
+    "form": "healing sphere/cupola over area"
+   },
+   "textile_app_relevance": "6-point layout: 4 quarters + above/below center axis"
+  },
+  {
+   "type": "power_animal",
+   "name": "Power animal role (Nelson)",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "PDF p.13",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "tradition_attribution": "modern journeying (Nelson)",
+   "data": {
+    "definition": "helping spirit that provides power",
+    "other_spirit_types": [
+     "teaching spirits",
+     "ancestral helping spirits",
+     "tricksters (teachers/allies)",
+     "noncompassionate/ghost spirits (middle world)"
+    ]
+   },
+   "textile_app_relevance": "Motif-role tags"
+  },
+  {
+   "type": "power_animal",
+   "name": "Guardian + power + counterbalance triad (Skyfire)",
+   "source": "SHAMANISM - Journeying Between the Worlds - Eagle Skyfire.md",
+   "location": "PDF pp.9,77-85",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "tradition_attribution": "Skyfire's tradition",
+   "data": {
+    "guardians_collective": [
+     "Guardian Spirit",
+     "Power Animal",
+     "Counterbalance Power Animal"
+    ],
+    "validation_sign": "power animal appears four times honoring Four Directions (author's tradition)"
+   },
+   "textile_app_relevance": "Three-motif composition schema"
+  },
+  {
+   "type": "power_animal",
+   "name": "Spirit merging / extraction role (Nelson)",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "PDF p.46",
+   "epistemic_tags": [
+    "RITUAL",
+    "SPECULATIVE"
+   ],
+   "tradition_attribution": "modern journeying (Nelson)",
+   "data": {
+    "merging": "usually one spirit at a time, often specialist; extraction healing involves merging with power animal in physical reality",
+    "efficacy": "SPECULATIVE — no medical claim"
+   },
+   "textile_app_relevance": "Intent metadata only"
+  },
+  {
+   "type": "journey_schema",
+   "name": "Journey intention/question rules (Nelson)",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "PDF pp.24-26",
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "tradition_attribution": "modern journeying (Nelson)",
+   "data": {
+    "intention_example_types": [
+     "lower world to meet power animal",
+     "upper world helping spirit for teaching"
+    ],
+    "question_rules": "open-ended, precise, positive; start what/how/where/who; avoid when/why",
+    "return": "drumbeat change = callback"
+   },
+   "textile_app_relevance": "Session/intent metadata schema"
+  },
+  {
+   "type": "journey_schema",
+   "name": "Initiation motifs (Nelson)",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "PDF p.15",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "cross-cultural motif survey (Nelson)",
+   "data": {
+    "motifs": [
+     "descent to lower world / ancestors",
+     "ascent to upper world / teachers",
+     "facing fears incl. death",
+     "suffering/tests",
+     "symbolic death: dismembered/boiled/burned then remade"
+    ]
+   },
+   "textile_app_relevance": "Motif library, historical label"
+  },
+  {
+   "type": "healing_model",
+   "name": "Soul loss vs soul invasion (DuBois/Sami discussion)",
+   "source": "Thomas A. DuBois - An Introduction to Shamanism.md",
+   "location": "PDF pp.186-187",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "Sami shamanism discussion via Backman & Hultkrantz 1977 as cited; generalized in text",
+   "data": {
+    "soul_loss": "errant soul tracked and restored, often blown back into body",
+    "soul_invasion": "intrusive entity/spirit to be removed (extraction-type)",
+    "efficacy": "historical belief model; efficacy SPECULATIVE"
+   },
+   "textile_app_relevance": "Two opposed design intents: restore/add vs remove/clear"
+  },
+  {
+   "type": "healing_model",
+   "name": "Naming/diagnosis as therapeutic step (DuBois)",
+   "source": "Thomas A. DuBois - An Introduction to Shamanism.md",
+   "location": "PDF pp.189-190",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "comparative: shamanic healing, psychotherapy, Japanese itako (Sasamori 1997 as cited)",
+   "data": {
+    "schema": "name cause (why) -> prescribed actions/offerings -> patient agency/control",
+    "itako_note": "clients ask why afflicted more than what illness is"
+   },
+   "textile_app_relevance": "Intent/affirmation text layer structure"
+  },
+  {
+   "type": "healing_model",
+   "name": "Luminous Energy Field model (Villoldo)",
+   "source": "Alberto Villoldo - Shaman Healer Sage.md",
+   "location": "PDF pp.11,39",
+   "epistemic_tags": [
+    "SPECULATIVE",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "Villoldo reinterpretation",
+   "data": {
+    "model": "field/matrix surrounding body maintains health/vibrancy; illumination + extraction processes",
+    "efficacy": "SPECULATIVE, never empirical"
+   },
+   "textile_app_relevance": "Layered aura/overdye stack metaphor"
+  },
+  {
+   "type": "healing_model",
+   "name": "Soul fragmentation model (Petrucelly)",
+   "source": "the book of soul retrieval how to use magick to heal your soul by petrucelly enoch-pdf.md",
+   "location": "PDF p.44",
+   "epistemic_tags": [
+    "SPECULATIVE"
+   ],
+   "tradition_attribution": "modern occult soul-retrieval (author's claims)",
+   "data": {
+    "model": "soul fragments taken during sleep by beings author calls Controllers; retrieval rites needed",
+    "efficacy": "SPECULATIVE; alien-abduction framing is author's, not historical shamanism"
+   },
+   "textile_app_relevance": "Keep separate from historical soul-loss record"
+  },
+  {
+   "type": "healing_model",
+   "name": "Extraction vs illumination (Villoldo contents)",
+   "source": "Alberto Villoldo - Shaman Healer Sage.md",
+   "location": "PDF p.9 (contents)",
+   "epistemic_tags": [
+    "RITUAL",
+    "SPECULATIVE"
+   ],
+   "tradition_attribution": "Villoldo",
+   "data": {
+    "processes": [
+     "Illumination Process (ch.7)",
+     "Extraction Process (ch.8)",
+     "sacred space (ch.6)",
+     "way of seeing (ch.5)"
+    ]
+   },
+   "textile_app_relevance": "Process-name tags only"
+  },
+  {
+   "type": "drum_rattle",
+   "name": "Drum as cosmos/horse/lake/sun (DuBois)",
+   "source": "Thomas A. DuBois - An Introduction to Shamanism.md",
+   "location": "PDF p.251",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "North Asian shamanic traditions (DuBois)",
+   "data": {
+    "representations": [
+     "sun",
+     "lake",
+     "horse",
+     "reindeer"
+    ],
+    "structure": "wooden construction links to World Tree; parts associated with realm passages / boats / horses",
+    "textile_note": "spreading cloth to create ritual space also noted PDF p.13 (rival shamans soul-recovery account)"
+   },
+   "textile_app_relevance": "Circular drum-head motif = sun/lake/wheel; cloth-as-ritual-space precedent"
+  },
+  {
+   "type": "drum_rattle",
+   "name": "Rattle as axis/world-tree (Hine)",
+   "source": "Phil_Hine_-_Techniques_of_Modern_Shamanism_Vol_II_Two_Worlds_And_Inbetween_cd2_id1139847660_size97.md",
+   "location": "PDF p.37",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "some shamanic cultures (Hine); Warao (Venezuela) example",
+   "data": {
+    "handle": "vertical handle = central axis / world-tree ascended in trance",
+    "head": "sky realm of spirits/ancestors",
+    "fire_link": "in some cultures symbolizes fire/purification; Warao sacred rattle spark phenomenon described",
+    "community_note": "Warao community usually possesses one sacred rattle"
+   },
+   "textile_app_relevance": "Axis + circle-head motif geometry"
+  },
+  {
+   "type": "drum_rattle",
+   "name": "Drum rhythm functions (Hine)",
+   "source": "Phil_Hine_-_Techniques_of_Modern_Shamanism_Vol_II_Two_Worlds_And_Inbetween_cd2_id1139847660_size97.md",
+   "location": "PDF p.38",
+   "epistemic_tags": [
+    "RITUAL",
+    "SPECULATIVE"
+   ],
+   "tradition_attribution": "modern/cross-cultural (Hine)",
+   "data": {
+    "functions": [
+     "enter ecstatic/trance states",
+     "beat changes shift trance awareness to different ritual parts",
+     "culture-specific rhythm batteries per ritual/deity (e.g. Haitian Vodou schools as cited)"
+    ],
+    "numeric_bpm": "none given in sampled text — do not invent"
+   },
+   "textile_app_relevance": "Rhythm/repeat-count generator needs external sourced BPM before use"
+  },
+  {
+   "type": "drum_rattle",
+   "name": "Journey drumbeat + callback (Nelson/Skyfire)",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "PDF p.26; Skyfire PDF p.47",
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "tradition_attribution": "modern journeying",
+   "data": {
+    "nelson": "change in drumbeat signals return/callback",
+    "skyfire": "drumbeat or flute music to journey and call back; recorded soundtrack acceptable for beginners",
+    "numeric_bpm": "none given in either sampled source"
+   },
+   "textile_app_relevance": "Audio-parameter placeholder, unsourced BPM flagged"
+  },
+  {
+   "type": "drum_rattle",
+   "name": "Flute schema (Hine)",
+   "source": "Phil_Hine_-_Techniques_of_Modern_Shamanism_Vol_II_Two_Worlds_And_Inbetween_cd2_id1139847660_size97.md",
+   "location": "PDF pp.37-38",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "multiple cultures (Hine)",
+   "data": {
+    "materials": [
+     "bone",
+     "bamboo",
+     "reeds",
+     "sacred woods"
+    ],
+    "associations": [
+     "spirit voices",
+     "bird spirits",
+     "gendered taboos vary by culture (New Guinea / Thompson River examples)",
+     "paired male/female flutes in some cultures",
+     "length up to five/six feet in some cases"
+    ]
+   },
+   "textile_app_relevance": "Motif/material attribution"
+  },
+  {
+   "type": "drum_rattle",
+   "name": "Power objects taxonomy (Hine)",
+   "source": "Phil_Hine_-_Techniques_of_Modern_Shamanism_Vol_II_Two_Worlds_And_Inbetween_cd2_id1139847660_size97.md",
+   "location": "PDF pp.36-39",
+   "epistemic_tags": [
+    "RITUAL",
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "modern shamanism terminology (Hine)",
+   "data": {
+    "types": [
+     "quartz crystals",
+     "drums",
+     "bullroarers",
+     "rattles",
+     "flute",
+     "bone",
+     "found objects"
+    ],
+    "ethics_note": "source warns re rare-bird hunting for 'authentic' objects and crystal mining labor conditions; making/found objects endorsed"
+   },
+   "textile_app_relevance": "Materials ethics label for app sourcing notes"
+  },
+  {
+   "type": "drum_rattle",
+   "name": "Nepalese chant/drum trance (Fries)",
+   "source": "Jan Fries - Visual Magick_ A Manual of Freestyle Shamanism.md",
+   "location": "PDF p.64",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "tradition_attribution": "Nepalese shamans as described by Fries",
+   "data": {
+    "method_label": "chant and drum into trance; described travel with guardian beasts over village/river/passes",
+    "note": "label only, no procedure extracted"
+   },
+   "textile_app_relevance": "—"
+  },
+  {
+   "type": "reiki_degree",
+   "name": "Reiki first degree (1st / Shoden)",
+   "source": "HOLISTIC - Sacred path of Reiki _ healing as a spiritual discipline.md",
+   "location": "PDF p.19",
+   "epistemic_tags": [
+    "RITUAL",
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "Usui Reiki lineages (variants exist); attunement required per sources — initiation steps NOT extracted",
+   "data": {
+    "degree": "1st / Shoden",
+    "focus": "grounding, self-healing, form connection; chakra map introduced (Reiki Warrior framing)",
+    "attunement": "required to practice properly per Sacred Path PDF p.15"
+   },
+   "textile_app_relevance": "Level tag metadata only"
+  },
+  {
+   "type": "reiki_degree",
+   "name": "Reiki second degree (2nd / Okuden)",
+   "source": "HOLISTIC - Sacred path of Reiki _ healing as a spiritual discipline.md",
+   "location": "PDF p.28",
+   "epistemic_tags": [
+    "RITUAL",
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "Usui Reiki lineages (variants exist); attunement required per sources — initiation steps NOT extracted",
+   "data": {
+    "degree": "2nd / Okuden",
+    "focus": "symbols learned; advanced healing; sending through time/space",
+    "attunement": "required to practice properly per Sacred Path PDF p.15"
+   },
+   "textile_app_relevance": "Level tag metadata only"
+  },
+  {
+   "type": "reiki_degree",
+   "name": "Reiki master degree (Master / Shinpiden)",
+   "source": "REIKI MASTER.md",
+   "location": "PDF pp.2,22",
+   "epistemic_tags": [
+    "RITUAL",
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "Usui Reiki lineages (variants exist); attunement required per sources — initiation steps NOT extracted",
+   "data": {
+    "degree": "Master / Shinpiden",
+    "focus": "master symbol; initiation transmission role (name/structure only)",
+    "attunement": "required to practice properly per Sacred Path PDF p.15"
+   },
+   "textile_app_relevance": "Level tag metadata only"
+  },
+  {
+   "type": "reiki_degree",
+   "name": "Degree names Shoden/Okuden/Shinpiden + Seichim master",
+   "source": "REIKI MASTER.md",
+   "location": "PDF p.2 (contents)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "RITUAL"
+   ],
+   "tradition_attribution": "Reiki Master/Seichim manual v1.1 (2002-2003)",
+   "data": {
+    "degrees": [
+     "1st Shoden",
+     "2nd Okuden",
+     "Master Shinpiden",
+     "Seichim Master (separate)"
+    ],
+    "also": "time-between-attunements question treated as lineage-variable (FAQ p.10)"
+   },
+   "textile_app_relevance": "—"
+  },
+  {
+   "type": "reiki_symbol",
+   "name": "Cho Ku Rei",
+   "source": "REIKI MASTER.md",
+   "location": "PDF p.20",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL",
+    "SPECULATIVE"
+   ],
+   "tradition_attribution": "Western Reiki/Seichim manual; symbol glyphs NOT reproduced, names/aliases only",
+   "data": {
+    "alias": "Power Symbol",
+    "claimed_function": "energizing/protection/cleansing; empowers other symbols; sealing",
+    "efficacy": "SPECULATIVE"
+   },
+   "textile_app_relevance": "Name-label motif slot; do not render glyph from memory — needs licensed/sourced glyph + lineage note"
+  },
+  {
+   "type": "reiki_symbol",
+   "name": "Sei He Ki",
+   "source": "REIKI MASTER.md",
+   "location": "PDF p.21",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL",
+    "SPECULATIVE"
+   ],
+   "tradition_attribution": "Western Reiki/Seichim manual; symbol glyphs NOT reproduced, names/aliases only",
+   "data": {
+    "alias": "Mental/Emotional Symbol",
+    "claimed_function": "emotional/mental focus; balance/harmony claims",
+    "efficacy": "SPECULATIVE"
+   },
+   "textile_app_relevance": "Name-label motif slot; do not render glyph from memory — needs licensed/sourced glyph + lineage note"
+  },
+  {
+   "type": "reiki_symbol",
+   "name": "Hon Sha Ze Sho Nen",
+   "source": "REIKI MASTER.md",
+   "location": "PDF p.20",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL",
+    "SPECULATIVE"
+   ],
+   "tradition_attribution": "Western Reiki/Seichim manual; symbol glyphs NOT reproduced, names/aliases only",
+   "data": {
+    "alias": "Distance Symbol",
+    "claimed_function": "universal connection; transcends time/space for distant healing claims",
+    "efficacy": "SPECULATIVE"
+   },
+   "textile_app_relevance": "Name-label motif slot; do not render glyph from memory — needs licensed/sourced glyph + lineage note"
+  },
+  {
+   "type": "reiki_symbol",
+   "name": "Dai Ko Myo",
+   "source": "REIKI MASTER.md",
+   "location": "PDF p.22",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL",
+    "SPECULATIVE"
+   ],
+   "tradition_attribution": "Western Reiki/Seichim manual; symbol glyphs NOT reproduced, names/aliases only",
+   "data": {
+    "alias": "Master Symbol",
+    "claimed_function": "master-only; soul-level healing claims; key to transmit initiations (structure only)",
+    "efficacy": "SPECULATIVE"
+   },
+   "textile_app_relevance": "Name-label motif slot; do not render glyph from memory — needs licensed/sourced glyph + lineage note"
+  },
+  {
+   "type": "reiki_symbol",
+   "name": "Tam-A-Ra-Sha",
+   "source": "REIKI MASTER.md",
+   "location": "PDF p.21",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL",
+    "SPECULATIVE"
+   ],
+   "tradition_attribution": "Western Reiki/Seichim manual; symbol glyphs NOT reproduced, names/aliases only",
+   "data": {
+    "alias": "Balancing Factor",
+    "claimed_function": "grounding/balancing/unblocking claims (Seichim-adjacent in manual)",
+    "efficacy": "SPECULATIVE"
+   },
+   "textile_app_relevance": "Name-label motif slot; do not render glyph from memory — needs licensed/sourced glyph + lineage note"
+  },
+  {
+   "type": "reiki_symbol",
+   "name": "Three main symbols set (Reiki Shamanism)",
+   "source": "Reiki Shamanism - A Guide to Out-of-Body Healing.md",
+   "location": "PDF p.58",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "RITUAL"
+   ],
+   "tradition_attribution": "Reiki-shamanism synthesis",
+   "data": {
+    "symbols": [
+     "Cho Ku Rei = power",
+     "Sei He Ki = mental/emotional harmony",
+     "Hon Sha Ze Sho Nen = distance"
+    ],
+    "note": "three-symbol set excludes master symbol in this framing vs manual's four+"
+   },
+   "textile_app_relevance": "Set-size variant"
+  },
+  {
+   "type": "reiki_symbol",
+   "name": "Seichim additional symbols (names only)",
+   "source": "REIKI MASTER.md",
+   "location": "PDF pp.23,64 (contents)",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "tradition_attribution": "Seichim (manual)",
+   "data": {
+    "examples": [
+     "Infinity (Flowing of Creation)",
+     "Mai-Yur-Ma (The Heart)"
+    ],
+    "shared_with_reiki": [
+     "Cho Ku Rei",
+     "Hon Sha Ze Sho Nen",
+     "Dai Ko Myo"
+    ],
+    "variation_note": "many variations/versions of each symbol; intent emphasized by manual"
+   },
+   "textile_app_relevance": "Name tags only"
+  },
+  {
+   "type": "reiki_principle",
+   "name": "Principle 1: do not anger (just for today)",
+   "source": "HOLISTIC - Sacred path of Reiki _ healing as a spiritual discipline.md",
+   "location": "PDF pp.40-45",
+   "epistemic_tags": [
+    "RITUAL",
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "Usui principles as presented in Sacred Path; wording varies by lineage (PDF p.45)",
+   "data": {
+    "principle": "do not anger (just for today)",
+    "count": 5
+   },
+   "textile_app_relevance": "Text-band / five-panel layout"
+  },
+  {
+   "type": "reiki_principle",
+   "name": "Principle 2: do not worry (just for today)",
+   "source": "HOLISTIC - Sacred path of Reiki _ healing as a spiritual discipline.md",
+   "location": "PDF pp.40-45",
+   "epistemic_tags": [
+    "RITUAL",
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "Usui principles as presented in Sacred Path; wording varies by lineage (PDF p.45)",
+   "data": {
+    "principle": "do not worry (just for today)",
+    "count": 5
+   },
+   "textile_app_relevance": "Text-band / five-panel layout"
+  },
+  {
+   "type": "reiki_principle",
+   "name": "Principle 3: honor parents/teachers/elders",
+   "source": "HOLISTIC - Sacred path of Reiki _ healing as a spiritual discipline.md",
+   "location": "PDF pp.40-45",
+   "epistemic_tags": [
+    "RITUAL",
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "Usui principles as presented in Sacred Path; wording varies by lineage (PDF p.45)",
+   "data": {
+    "principle": "honor parents/teachers/elders",
+    "count": 5
+   },
+   "textile_app_relevance": "Text-band / five-panel layout"
+  },
+  {
+   "type": "reiki_principle",
+   "name": "Principle 4: earn living honestly",
+   "source": "HOLISTIC - Sacred path of Reiki _ healing as a spiritual discipline.md",
+   "location": "PDF pp.40-45",
+   "epistemic_tags": [
+    "RITUAL",
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "Usui principles as presented in Sacred Path; wording varies by lineage (PDF p.45)",
+   "data": {
+    "principle": "earn living honestly",
+    "count": 5
+   },
+   "textile_app_relevance": "Text-band / five-panel layout"
+  },
+  {
+   "type": "reiki_principle",
+   "name": "Principle 5: show gratitude to every living thing",
+   "source": "HOLISTIC - Sacred path of Reiki _ healing as a spiritual discipline.md",
+   "location": "PDF pp.40-45",
+   "epistemic_tags": [
+    "RITUAL",
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "Usui principles as presented in Sacred Path; wording varies by lineage (PDF p.45)",
+   "data": {
+    "principle": "show gratitude to every living thing",
+    "count": 5
+   },
+   "textile_app_relevance": "Text-band / five-panel layout"
+  },
+  {
+   "type": "reiki_principle",
+   "name": "Sixth principle addition (author's)",
+   "source": "HOLISTIC - Sacred path of Reiki _ healing as a spiritual discipline.md",
+   "location": "PDF p.45",
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "tradition_attribution": "Reiki Warrior philosophy (Koda) — author-added, not traditional",
+   "data": {
+    "added": "just for today, be aware",
+    "traditional_count": 5
+   },
+   "textile_app_relevance": "Conflict: 5 vs 6"
+  },
+  {
+   "type": "reiki_history",
+   "name": "Usui/Hayashi lineage schema",
+   "source": "HOLISTIC - Sacred path of Reiki _ healing as a spiritual discipline.md",
+   "location": "PDF p.35",
+   "epistemic_tags": [
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "Reiki history as presented in Sacred Path",
+   "data": {
+    "usui": "died March 9, 1926 (as stated); trained sixteen teachers (as stated)",
+    "hayashi": "student of Usui; broke from Gakkai, formed clinic; developed hand positions for illnesses + handbook; Hayashi Reiki Ryoho Kenkyukai",
+    "note": "history claims as sourced; other lineages differ"
+   },
+   "textile_app_relevance": "Provenance label"
+  },
+  {
+   "type": "hand_position",
+   "name": "Typical session parameters (manual)",
+   "source": "REIKI MASTER.md",
+   "location": "PDF p.56",
+   "epistemic_tags": [
+    "RITUAL",
+    "SPECULATIVE"
+   ],
+   "tradition_attribution": "Reiki Master manual appendix A",
+   "data": {
+    "duration_minutes": "30-60",
+    "client": "fully clothed, sitting or lying",
+    "manipulation": "none (no skin/muscle manipulation)",
+    "claimed_targets": [
+     "major organs & glands",
+     "joints",
+     "chakras"
+    ],
+    "frequency_claim": "fortnightly general session usually suffices (manual claim)",
+    "efficacy": "SPECULATIVE"
+   },
+   "textile_app_relevance": "Session metadata; body-zone overlay"
+  },
+  {
+   "type": "hand_position",
+   "name": "Hand-position systems variant note",
+   "source": "HOLISTIC - Sacred path of Reiki _ healing as a spiritual discipline.md",
+   "location": "PDF pp.19,35",
+   "epistemic_tags": [
+    "RITUAL",
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "Hayashi system vs Reiki Warrior unique positions vs intuitive placement (manual p.52)",
+   "data": {
+    "variants": [
+     "Hayashi illness-specific positions",
+     "Reiki Warrior unique positions (any level)",
+     "intuitive placement option"
+    ],
+    "note": "no single canonical position list across sources sampled"
+   },
+   "textile_app_relevance": "Body-map scheme switcher, source-labelled"
+  },
+  {
+   "type": "hand_position",
+   "name": "Japanese technique name taxonomy (manual appendices)",
+   "source": "REIKI MASTER.md",
+   "location": "PDF p.2 (contents)",
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "tradition_attribution": "Reiki Master manual appendices D-L (names only, no procedures)",
+   "data": {
+    "techniques": [
+     "Tanden Chiryo",
+     "Reiji-Ho",
+     "Joshin Kokyu Ho",
+     "Gassho meditation",
+     "Byosen scanning",
+     "Jacki-Kiri Joka-Ho",
+     "Koki-Ho",
+     "Gyoshi-Ho",
+     "Gedoku-Ho"
+    ]
+   },
+   "textile_app_relevance": "Name-tag taxonomy"
+  },
+  {
+   "type": "pranic_schema",
+   "name": "Levels 1-4 structure",
+   "source": "Choa  Kok Sui - Pranic Healing.md",
+   "location": "PDF pp.7-8 (contents)",
+   "epistemic_tags": [
+    "RITUAL",
+    "SPECULATIVE"
+   ],
+   "tradition_attribution": "Pranic Healing (Choa Kok Sui)",
+   "data": {
+    "levels": {
+     "1": "Elementary: cleansing and energizing",
+     "2": "Intermediate: drawing in prana, eleven major chakras, self-healing",
+     "3": "Absent/distant healing",
+     "4": "Advanced: color pranic healing, advanced treatments"
+    },
+    "also": "Meditation on Twin Hearts / illumination technique (names only)"
+   },
+   "textile_app_relevance": "Level tags"
+  },
+  {
+   "type": "pranic_schema",
+   "name": "Three sources of prana",
+   "source": "Choa  Kok Sui - Pranic Healing.md",
+   "location": "PDF p.13",
+   "epistemic_tags": [
+    "SPECULATIVE",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "Pranic Healing",
+   "data": {
+    "sources": {
+     "solar": "from sun; potent, excess can harm (source caution)",
+     "air/ozone": "via deep slow rhythmic breathing + chakras",
+     "ground": "third source (earth/ground prana in system)"
+    },
+    "cross_terms_claimed": {
+     "greek": "pneuma",
+     "polynesian": "mana",
+     "jewish": "ruah"
+    },
+    "efficacy": "SPECULATIVE"
+   },
+   "textile_app_relevance": "Three-source color/intent tags; solar caution label"
+  },
+  {
+   "type": "pranic_schema",
+   "name": "Eleven major chakras list",
+   "source": "Choa  Kok Sui - Pranic Healing.md",
+   "location": "PDF pp.9,113",
+   "epistemic_tags": [
+    "SYMBOLIC",
+    "SPECULATIVE"
+   ],
+   "tradition_attribution": "Pranic Healing (vs seven-chakra teaching noted by author)",
+   "data": {
+    "chakras": [
+     "basic",
+     "sex",
+     "navel",
+     "meng mein",
+     "spleen",
+     "solar plexus",
+     "front heart",
+     "back heart",
+     "throat",
+     "ajna",
+     "forehead",
+     "crown"
+    ],
+    "count_note": "list as plated (front/back heart counted in plates); chapter title says eleven major — preserve as sourced",
+    "gland_claims": "SPECULATIVE (e.g. crown-pineal claim p.113)"
+   },
+   "textile_app_relevance": "Body-zone variant vs cluster T seven; front/back split useful for garment front/back"
+  },
+  {
+   "type": "pranic_schema",
+   "name": "Aura layers + cleansing/energizing pair",
+   "source": "Choa  Kok Sui - Pranic Healing.md",
+   "location": "PDF pp.7,36-37",
+   "epistemic_tags": [
+    "SPECULATIVE"
+   ],
+   "tradition_attribution": "Pranic Healing",
+   "data": {
+    "auras": [
+     "inner aura",
+     "outer aura",
+     "health aura (system terminology)"
+    ],
+    "two_operations": [
+     "cleansing/sweeping",
+     "energizing"
+    ],
+    "stabilizing": "blue/light-blue prana finish claimed (PDF p.70)",
+    "efficacy": "SPECULATIVE — disease claims in source not extracted as facts"
+   },
+   "textile_app_relevance": "Clear-then-add overdye sequence metaphor; blue finish band"
+  },
+  {
+   "type": "pranic_schema",
+   "name": "Color prana (advanced level label)",
+   "source": "Choa  Kok Sui - Pranic Healing.md",
+   "location": "PDF pp.8,70",
+   "epistemic_tags": [
+    "SPECULATIVE",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "Pranic Healing level 4",
+   "data": {
+    "concept": "colored prana types with claimed differential effects; blue = stabilizing in sampled text",
+    "note": "full color table not extracted this wave; do not invent mappings"
+   },
+   "textile_app_relevance": "Color-intent tags pending table extraction"
+  },
+  {
+   "type": "qigong_schema",
+   "name": "Three Treasures + Dan Tian schema",
+   "source": "The_Root_of_Chinese_Qigong_by_Yang_Jwing_Ming_1997.md",
+   "location": "PDF pp.2-3 (contents),53",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "Chinese qigong (Yang Jwing-Ming)",
+   "data": {
+    "three_treasures": [
+     "Jing",
+     "Qi",
+     "Shen"
+    ],
+    "concepts": [
+     "Yi and Xin",
+     "Dan Tian (near navel/center of gravity in text)",
+     "San Hua Ju Ding (Three Flowers Reach the Top)",
+     "Wu Qi Chao Yuan (Five Qi Toward Origins)"
+    ]
+   },
+   "textile_app_relevance": "Center-point motif (Dan Tian) placement"
+  },
+  {
+   "type": "qigong_schema",
+   "name": "Wai Dan vs Nei Dan",
+   "source": "The_Root_of_Chinese_Qigong_by_Yang_Jwing_Ming_1997.md",
+   "location": "PDF p.3 (contents, ch.6)",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "Chinese qigong theory",
+   "data": {
+    "wai_dan": "External Elixir",
+    "nei_dan": "Internal Elixir"
+   },
+   "textile_app_relevance": "Outer/inner layer schema"
+  },
+  {
+   "type": "qigong_schema",
+   "name": "Five regulating schema (Tiao)",
+   "source": "The_Root_of_Chinese_Qigong_by_Yang_Jwing_Ming_1997.md",
+   "location": "PDF pp.3-4 (contents ch.8-13)",
+   "epistemic_tags": [
+    "RITUAL",
+    "HISTORICAL"
+   ],
+   "tradition_attribution": "Chinese qigong training keys",
+   "data": {
+    "regulating": [
+     "body (Tiao Shen)",
+     "breath (Tiao Xi) incl. six stages",
+     "emotional mind (Tiao Xin)",
+     "essence (Tiao Jing)",
+     "qi (Tiao Qi)",
+     "spirit (Tiao Shen, distinct character)"
+    ]
+   },
+   "textile_app_relevance": "Six-panel intent schema"
+  },
+  {
+   "type": "qigong_schema",
+   "name": "Qigong progression + categories",
+   "source": "The_Root_of_Chinese_Qigong_by_Yang_Jwing_Ming_1997.md",
+   "location": "PDF p.101",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SPECULATIVE"
+   ],
+   "tradition_attribution": "Chinese qigong (Yang)",
+   "data": {
+    "progression": [
+     "physical science (strengthen body)",
+     "energy science (Qi)",
+     "mental science (neutralize mind)",
+     "spiritual science (enlightenment)"
+    ],
+    "religion_role": "Eastern religions major in development (author)",
+    "efficacy": "health claims SPECULATIVE unless independently sourced"
+   },
+   "textile_app_relevance": "Stage tags"
+  },
+  {
+   "type": "qigong_schema",
+   "name": "Twelve channels + five phases",
+   "source": "The_Root_of_Chinese_Qigong_by_Yang_Jwing_Ming_1997.md",
+   "location": "PDF pp.152,311",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "Chinese medicine as presented in Yang",
+   "data": {
+    "channels": "twelve primary Qi channels (Jing/meridians), paired mirror-image left/right",
+    "five_phases_wu_xing_example": "lungs=metal, heart=fire (footnote example)",
+    "evidence_note": "source itself (PDF p.18) notes replicable hard-science physiology of Qi largely lacking, anecdotal material dominates — preserve this caution"
+   },
+   "textile_app_relevance": "Bilateral symmetry lines; evidence caution badge"
+  },
+  {
+   "type": "conflict",
+   "name": "Direction animal north: hummingbird vs buffalo",
+   "source": "Alberto Villoldo - Shaman Healer Sage.md",
+   "location": "multi-source; see data.detail",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "rival schemes preserved side by side",
+   "data": {
+    "detail": "Villoldo PDF p.146 vs unnamed North American Indigenous variant as reported by Villoldo"
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Direction colors: Nelson western yellow/red/blue/black/green-center is one Western convention; Villoldo scheme gives animals without those colors; Skyfire gives counts without color table — no universal medicine-wheel color table in sampled sources",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "multi-source; see data.detail",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "rival schemes preserved side by side",
+   "data": {
+    "detail": "Nelson pp.65-66; Villoldo pp.146-153; Skyfire p.38"
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "World count/labels: upper/middle/lower (Nelson, Skyfire kingdoms) vs land/sky/sea (Parma Celtic) vs 9 sky layers (Daur) vs Hine social/mythic/personal arenas",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "multi-source; see data.detail",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "rival schemes preserved side by side",
+   "data": {
+    "detail": "Nelson p.11; Skyfire pp.70-85; Parma pp.11-12; DuBois p.60; Hine p.5"
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Lower world valence: explicitly not Hell/netherworld (Nelson, Skyfire) vs underworld-of-bad-dead reading (Daur threefold) vs Parma underworld roots",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "multi-source; see data.detail",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "rival schemes preserved side by side",
+   "data": {
+    "detail": "Nelson p.11; Skyfire p.71; DuBois p.60; Parma p.12"
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Reiki principles 5 traditional vs 6 with author-added awareness",
+   "source": "HOLISTIC - Sacred path of Reiki _ healing as a spiritual discipline.md",
+   "location": "multi-source; see data.detail",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "rival schemes preserved side by side",
+   "data": {
+    "detail": "Sacred Path p.45"
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Reiki symbol set: three main (Reiki Shamanism) vs four+ incl. master + Tam-A-Ra-Sha + Seichim extras (manual)",
+   "source": "Reiki Shamanism - A Guide to Out-of-Body Healing.md",
+   "location": "multi-source; see data.detail",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "rival schemes preserved side by side",
+   "data": {
+    "detail": "Reiki Shamanism p.58; REIKI MASTER pp.20-23"
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Chakra count in healing systems: 7 (Reiki Warrior map) vs 11 major (Pranic) vs 8th above-crown claim (Reiki Shamanism p.37)",
+   "source": "HOLISTIC - Sacred path of Reiki _ healing as a spiritual discipline.md",
+   "location": "multi-source; see data.detail",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "rival schemes preserved side by side",
+   "data": {
+    "detail": "Sacred Path p.19; Pranic pp.9,113; Reiki Shamanism p.37"
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Soul-loss etiology: historical soul loss/invasion (DuBois) vs fragmentation by Controllers (Petrucelly speculative) — different epistemic classes, never merge",
+   "source": "Thomas A. DuBois - An Introduction to Shamanism.md",
+   "location": "multi-source; see data.detail",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "rival schemes preserved side by side",
+   "data": {
+    "detail": "DuBois pp.186-187; Soul Retrieval p.44"
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Hand positions: Hayashi illness-specific vs Reiki Warrior unique vs intuitive — no canonical list",
+   "source": "HOLISTIC - Sacred path of Reiki _ healing as a spiritual discipline.md",
+   "location": "multi-source; see data.detail",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "rival schemes preserved side by side",
+   "data": {
+    "detail": "Sacred Path pp.19,35; REIKI MASTER p.52"
+   }
+  },
+  {
+   "type": "conflict",
+   "name": "Definition of shamanism itself contested/no agreed meaning (Hutton) vs practitioner books using term as settled",
+   "source": "RONALD HUTTON - Mapping the Boundaries Shamanism.md",
+   "location": "multi-source; see data.detail",
+   "epistemic_tags": [
+    "HISTORICAL",
+    "SYMBOLIC"
+   ],
+   "tradition_attribution": "rival schemes preserved side by side",
+   "data": {
+    "detail": "Hutton p.1 vs Nelson/Skyfire usage"
+   }
+  },
+  {
+   "type": "safety_label",
+   "name": "Plant-medicine/entheogen material: label-only by name; no dosages/preparation/so",
+   "source": "Thomas A. DuBois - An Introduction to Shamanism.md",
+   "location": "index + DuBois Castaneda discussion PDF p.339 (label only)",
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "tradition_attribution": "safety/attribution",
+   "data": {
+    "label": "Plant-medicine/entheogen material: label-only by name; no dosages/preparation/sourcing extracted. Psychedelic Shamanism (DeKorne) in index not mined this wave for this reason + scope."
+   }
+  },
+  {
+   "type": "safety_label",
+   "name": "Healing efficacy: all Reiki/pranic/qigong/shamanic healing claims SPECULATIVE, n",
+   "source": "Choa  Kok Sui - Pranic Healing.md",
+   "location": "cluster-wide rule",
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "tradition_attribution": "safety/attribution",
+   "data": {
+    "label": "Healing efficacy: all Reiki/pranic/qigong/shamanic healing claims SPECULATIVE, never medical/empirical; app must not present as treatment."
+   }
+  },
+  {
+   "type": "safety_label",
+   "name": "Fasting/austerities title in index (Indonesian Shamanic Methods) not mined; fast",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "index only",
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "tradition_attribution": "safety/attribution",
+   "data": {
+    "label": "Fasting/austerities title in index (Indonesian Shamanic Methods) not mined; fasting = safety-labelled practice."
+   }
+  },
+  {
+   "type": "safety_label",
+   "name": "Solar prana excess caution in source; breath practices in qigong/pranic sources ",
+   "source": "Choa  Kok Sui - Pranic Healing.md",
+   "location": "PDF p.13",
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "tradition_attribution": "safety/attribution",
+   "data": {
+    "label": "Solar prana excess caution in source; breath practices in qigong/pranic sources not extracted as instructions."
+   }
+  },
+  {
+   "type": "safety_label",
+   "name": "Cultural appropriation guardrails in sources: Nelson tool note (e.g. pipe only f",
+   "source": "Nelson, Mark - Shamanism - Your Personal Journey to Healing and Self-Discovery - 2022, Llewellyn Worldwide.md",
+   "location": "PDF p.63",
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "tradition_attribution": "safety/attribution",
+   "data": {
+    "label": "Cultural appropriation guardrails in sources: Nelson tool note (e.g. pipe only for pipe carriers, PDF p.63); Hine ethics re animal parts/crystal labor (PDF p.36); Villoldo archetype variation note (PDF p.146). App: attribution per tradition, no universalizing."
+   }
+  },
+  {
+   "type": "safety_label",
+   "name": "Toxic plants: none extracted this wave; any future herbal/shamanic plant records",
+   "source": "Thomas A. DuBois - An Introduction to Shamanism.md",
+   "location": "cluster rule",
+   "epistemic_tags": [
+    "RITUAL"
+   ],
+   "tradition_attribution": "safety/attribution",
+   "data": {
+    "label": "Toxic plants: none extracted this wave; any future herbal/shamanic plant records flagged toxic where applicable, label-only."
+   }
+  }
+ ]
+}

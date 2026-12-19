@@ -1,5 +1,5 @@
 {
- "cluster": "L \u2014 Crystals / Minerals",
+ "cluster": "L — Crystals / Minerals",
  "generated": "2026-12-18",
  "method": "Programmatic structured-field extraction from Drive .md conversions downloaded to /tmp only. Short factual values/keywords only; no copyrighted prose. Rival correspondences preserved per source, never collapsed.",
  "epistemic_legend": {
@@ -44,105 +44,105 @@
  "sources": [
   {
    "key": "hall",
-   "title": "Hall, Judy \u2014 The Crystal Bible (2003)",
+   "title": "Hall, Judy — The Crystal Bible (2003)",
    "bytes": 536881,
    "lines": 14570,
    "stone_records_parsed": 0
   },
   {
    "key": "lembo",
-   "title": "Lembo \u2014 Essential Guide to Crystals, Minerals and Stones (2013)",
+   "title": "Lembo — Essential Guide to Crystals, Minerals and Stones (2013)",
    "bytes": 641092,
    "lines": 15847,
    "stone_records_parsed": 123
   },
   {
    "key": "cunningham",
-   "title": "Cunningham \u2014 Encyclopedia of Crystal, Gem, and Metal Magic",
+   "title": "Cunningham — Encyclopedia of Crystal, Gem, and Metal Magic",
    "bytes": 401623,
    "lines": 10005,
    "stone_records_parsed": 84
   },
   {
    "key": "kynes_magic",
-   "title": "Kynes \u2014 Crystal Magic",
+   "title": "Kynes — Crystal Magic",
    "bytes": 391819,
    "lines": 9408,
    "stone_records_parsed": 0
   },
   {
    "key": "kenner",
-   "title": "Kenner \u2014 Crystals for Beginners",
+   "title": "Kenner — Crystals for Beginners",
    "bytes": 293090,
    "lines": 5877,
    "stone_records_parsed": 0
   },
   {
    "key": "chen",
-   "title": "Chen \u2014 Enchanted Crystal Magic",
+   "title": "Chen — Enchanted Crystal Magic",
    "bytes": 311618,
    "lines": 6258,
    "stone_records_parsed": 0
   },
   {
    "key": "webster",
-   "title": "Webster \u2014 How to Use a Crystal",
+   "title": "Webster — How to Use a Crystal",
    "bytes": 331343,
    "lines": 6966,
    "stone_records_parsed": 0
   },
   {
    "key": "bowman_awareness",
-   "title": "Bowman \u2014 Crystal Awareness",
+   "title": "Bowman — Crystal Awareness",
    "bytes": 210390,
    "lines": 6567,
    "stone_records_parsed": 0
   },
   {
    "key": "bowman_ascension",
-   "title": "Bowman \u2014 Crystal Ascension",
+   "title": "Bowman — Crystal Ascension",
    "bytes": 195012,
    "lines": 5812,
    "stone_records_parsed": 0
   },
   {
    "key": "healing_gemstones",
-   "title": "Anonymous \u2014 Healing Gemstones and Crystals",
+   "title": "Anonymous — Healing Gemstones and Crystals",
    "bytes": 130291,
    "lines": 2057,
    "stone_records_parsed": 251
   },
   {
    "key": "mira_ray",
-   "title": "Mira Ray \u2014 Minerals and Gems in Indian Alchemy (STUB only)",
+   "title": "Mira Ray — Minerals and Gems in Indian Alchemy (STUB only)",
    "bytes": 1063,
    "lines": 26,
    "stone_records_parsed": 0
   },
   {
    "key": "lembo_beyond",
-   "title": "Lembo \u2014 Crystals Beyond Beginners",
+   "title": "Lembo — Crystals Beyond Beginners",
    "bytes": 377981,
    "lines": 9013,
    "stone_records_parsed": 123
   },
   {
    "key": "amber_stone",
-   "title": "Amber K \u2014 Stone Witchery & Divination (2025)",
+   "title": "Amber K — Stone Witchery & Divination (2025)",
    "bytes": 342499,
    "lines": 6743,
    "stone_records_parsed": 0
   },
   {
    "key": "charman",
-   "title": "Charman \u2014 Crystal Shamanism (2023)",
+   "title": "Charman — Crystal Shamanism (2023)",
    "bytes": 327994,
    "lines": 6286,
    "stone_records_parsed": 0
   },
   {
    "key": "mason_grids",
-   "title": "Mason \u2014 Crystal Grids",
+   "title": "Mason — Crystal Grids",
    "bytes": 283331,
    "lines": 6023,
    "stone_records_parsed": 0
@@ -156,7 +156,7 @@
   },
   {
    "key": "selman",
-   "title": "Selman \u2014 Crystal Resonance",
+   "title": "Selman — Crystal Resonance",
    "bytes": 440628,
    "lines": 9163,
    "stone_records_parsed": 0
@@ -170,21 +170,21 @@
   },
   {
    "key": "kynes_365",
-   "title": "Kynes \u2014 365 Days of Crystal Magic",
+   "title": "Kynes — 365 Days of Crystal Magic",
    "bytes": 265812,
    "lines": 6822,
    "stone_records_parsed": 0
   },
   {
    "key": "pagan_stones",
-   "title": "Anonymous \u2014 Pagan Stones and Gems",
+   "title": "Anonymous — Pagan Stones and Gems",
    "bytes": 29841,
    "lines": 538,
    "stone_records_parsed": 251
   },
   {
    "key": "celestial_gems",
-   "title": "Hess & Warnock \u2014 Celestial Gems & Sigils",
+   "title": "Hess & Warnock — Celestial Gems & Sigils",
    "bytes": 286105,
    "lines": 5036,
    "stone_records_parsed": 0
@@ -347,7 +347,7 @@
    "fields": {
     "color": "Green, blue, red, brown, peach",
     "appearance": "Opaque, speckled with shiny particles, all sizes, often tumbled",
-    "rarity": "Readily available \u00b7\u00b7-\u00b7---- --\u00b7- - --",
+    "rarity": "Readily available ··-·---- --·- - --",
     "source": "Italy, Brazil, China, India, Russia, Tibet. Nepal"
    },
    "epistemic_tags": {
@@ -396,7 +396,7 @@
    "stone": "Beryl",
    "source": "Hall Crystal Bible (2003)",
    "fields": {
-    "color": "Pink, golden, yellow, green, white, \u0568lue",
+    "color": "Pink, golden, yellow, green, white, ըlue",
     "appearance": "Prismatic crystals, may be transparent and pyramidal, all sizes",
     "rarity": "Readily available in most forms but may be expensive",
     "source": "United States, Russia, Australia, Brazil, Czech Republic, France, Norway"
@@ -703,7 +703,7 @@
    "fields": {
     "color": "Metallic gray-li lac",
     "appearance": "Small shiny mass or larger granular and knobbly",
-    "rarity": "Avai lable from special ist outlets \u00b7 \" . -- ..",
+    "rarity": "Avai lable from special ist outlets · \" . -- ..",
     "source": "United States, Britain, Russia"
    },
    "epistemic_tags": {
@@ -1375,7 +1375,7 @@
    }
   },
   {
-   "stone": "Quartz: \u00b7Snow Quartz",
+   "stone": "Quartz: ·Snow Quartz",
    "source": "Hall Crystal Bible (2003)",
    "fields": {
     "color": "Clear with dark stra nds",
@@ -2323,7 +2323,7 @@
    "stone": "Calkgite Dogho@Em",
    "source": "Lembo Essential Guide (2013)",
    "fields": {
-    "colors": "golden-yellow \u2014 and green Cuakra(s)",
+    "colors": "golden-yellow — and green Cuakra(s)",
     "planets": [
      "Sun",
      "Mercury",
@@ -6250,7 +6250,7 @@
    "source": "Crystal Power: 12 Essential Crystals",
    "fields": {
     "purpose_keywords": "Power, energy, clarity",
-    "composition": "SiO2\u2014silicon (Si) and oxygen (O)",
+    "composition": "SiO2—silicon (Si) and oxygen (O)",
     "colors": "Colorless, transparent",
     "chakra": "Clear quartz is attuned to the seventh (crown) chakra, for",
     "planet": "Sun",
@@ -6338,7 +6338,7 @@
    "source": "Crystal Power: 12 Essential Crystals",
    "fields": {
     "purpose_keywords": "Clarity, purpose, order",
-    "composition": "CaF\u2082 (calcium fluoride)",
+    "composition": "CaF₂ (calcium fluoride)",
     "colors": "Includes a spectrum of colors",
     "chakra": "Fourth (heart) chakra",
     "planet": "Neptune",
@@ -6382,7 +6382,7 @@
    "source": "Crystal Power: 12 Essential Crystals",
    "fields": {
     "purpose_keywords": "Abundance, love, balance",
-    "composition": "Ca\u2082(Mg, Fe)5Si8O22(OH)2 (calcium magnesium iron",
+    "composition": "Ca₂(Mg, Fe)5Si8O22(OH)2 (calcium magnesium iron",
     "colors": "Various",
     "chakra": "Fourth (heart) chakra",
     "planet": "Mercury",
@@ -6404,7 +6404,7 @@
    "source": "Crystal Power: 12 Essential Crystals",
    "fields": {
     "purpose_keywords": "Protection, energy, serenity",
-    "composition": "CuAl6(PO4)4(OH)8 \u2022 4H2O (a hydrated basic copper",
+    "composition": "CuAl6(PO4)4(OH)8 • 4H2O (a hydrated basic copper",
     "colors": "Blue to green, opaque",
     "chakra": "Fifth (throat) chakra",
     "planet": "Jupiter",
@@ -6470,7 +6470,7 @@
    "source": "Crystal Power: 12 Essential Crystals",
    "fields": {
     "purpose_keywords": "Truth, inner power, organization",
-    "composition": "The essential ingredient (25\u201340%) of lapis lazuli is",
+    "composition": "The essential ingredient (25–40%) of lapis lazuli is",
     "colors": "Blue or purple, mottled with white calcite",
     "chakra": "Sixth (third eye) chakra",
     "planet": "Jupiter",
@@ -10408,7 +10408,7 @@
     "Hematite",
     "Selenite",
     "Labradorite",
-    "Tiger\u2019s Eye",
+    "Tiger’s Eye",
     "Malachite",
     "Turquoise",
     "Lodestone"
@@ -10427,7 +10427,7 @@
    {
     "color": "Black",
     "color_keywords": "Night, limitations, structure, authority, protection",
-    "stones_text": "Apache tear, hematite, jet, magnetite/lodestone, nuummite, obsidian, shungite, dark smoky quartz, tektite; the following stones sometimes come in black: agate, chalcedony, diamond, garnet/melanite, jade, jasper, labradorite, marble, onyx, petrified wood, sapphire, spinel, tiger\u2019s eye, black tourmaline, zircon; pearl",
+    "stones_text": "Apache tear, hematite, jet, magnetite/lodestone, nuummite, obsidian, shungite, dark smoky quartz, tektite; the following stones sometimes come in black: agate, chalcedony, diamond, garnet/melanite, jade, jasper, labradorite, marble, onyx, petrified wood, sapphire, spinel, tiger’s eye, black tourmaline, zircon; pearl",
     "line": 5650
    },
    {
@@ -10451,7 +10451,7 @@
    {
     "color": "Yellow/Gold",
     "color_keywords": "Light, warmth, expansion, power",
-    "stones_text": "Amber, bumblebee jasper, citrine, golden beryl/heliodor, lemon quartz, pyrite, tiger\u2019s eye; the following stones sometimes come in canary or yellow: aventurine, calcite, chrysoberyl, danburite, diamond, garnet, jade, jasper, opal, pietersite, sapphire, topaz, tourmaline, zircon",
+    "stones_text": "Amber, bumblebee jasper, citrine, golden beryl/heliodor, lemon quartz, pyrite, tiger’s eye; the following stones sometimes come in canary or yellow: aventurine, calcite, chrysoberyl, danburite, diamond, garnet, jade, jasper, opal, pietersite, sapphire, topaz, tourmaline, zircon",
     "line": 5677
    },
    {
@@ -10487,13 +10487,13 @@
    {
     "color": "Gray/Silver",
     "color_keywords": "The moon, intuition, dreams, psychic sensitivity",
-    "stones_text": "Boji stones, hawk\u2019s eye or eagle eye, hematite, larvikite, meteorite, sillimanite, smoky quartz; the following stones sometimes come in gray to silver: beryl, chalcedony, diamond, flint, granite (hydrogrossular), jade, jasper, labradorite, moonstone, obsidian, onyx, opal, sapphire, sardonyx, serpentine, spodumene, spinel, tanzanite, topaz, tourmaline, zircon; pearl, shell",
+    "stones_text": "Boji stones, hawk’s eye or eagle eye, hematite, larvikite, meteorite, sillimanite, smoky quartz; the following stones sometimes come in gray to silver: beryl, chalcedony, diamond, flint, granite (hydrogrossular), jade, jasper, labradorite, moonstone, obsidian, onyx, opal, sapphire, sardonyx, serpentine, spodumene, spinel, tanzanite, topaz, tourmaline, zircon; pearl, shell",
     "line": 5715
    },
    {
     "color": "Striped Or Patterned",
     "color_keywords": "Varies, depending on colors and",
-    "stones_text": "Botswana agate, calligraphy stone, cave onyx, chevron amethyst, flint, fluorite, K2, lace agate, malachite, mookaite, moss agate, petrified wood, rhodochrosite, sardonyx, serpentine, tiger\u2019s eye, tiger iron, zebra agate; the following stones sometimes appear as striped or patterned: various other agates, jaspers, and onyxes; coral, Petoskey stone [contents]",
+    "stones_text": "Botswana agate, calligraphy stone, cave onyx, chevron amethyst, flint, fluorite, K2, lace agate, malachite, mookaite, moss agate, petrified wood, rhodochrosite, sardonyx, serpentine, tiger’s eye, tiger iron, zebra agate; the following stones sometimes appear as striped or patterned: various other agates, jaspers, and onyxes; coral, Petoskey stone [contents]",
     "line": 5722
    }
   ],
@@ -10592,13 +10592,13 @@
     "purpose": "Animals (to work with)",
     "stones": [
      "Agate",
-     "Cat\u2019s-Eye",
+     "Cat’s-Eye",
      "Diopside",
-     "Hawk\u2019s-Eye",
+     "Hawk’s-Eye",
      "Jasper",
      "Labradorite",
      "Serpentine",
-     "Tiger\u2019s-Eye"
+     "Tiger’s-Eye"
     ],
     "line": 8075
    },
@@ -10628,7 +10628,7 @@
      "Celestine",
      "Cerussite",
      "Fluorite",
-     "Hawk\u2019s-Eye",
+     "Hawk’s-Eye",
      "Hematite",
      "Iolite",
      "Jasper",
@@ -10649,13 +10649,13 @@
      "Angelite",
      "Azurite",
      "Calcite",
-     "Cat\u2019s-Eye",
+     "Cat’s-Eye",
      "Celestine",
      "Cerussite",
      "Chrysocolla",
      "Danburite",
      "Epidote",
-     "Hawk\u2019s-Eye",
+     "Hawk’s-Eye",
      "Labradorite",
      "Moldavite",
      "Obsidian",
@@ -10682,7 +10682,7 @@
      "Dioptase",
      "Dolomite",
      "Garnet",
-     "Hawk\u2019s-Eye",
+     "Hawk’s-Eye",
      "Jasper",
      "Jet",
      "Labradorite",
@@ -10732,7 +10732,7 @@
      "Bloodstone",
      "Emerald",
      "Malachite",
-     "Tiger\u2019s-Eye"
+     "Tiger’s-Eye"
     ],
     "line": 8111
    },
@@ -10768,7 +10768,7 @@
      "Selenite",
      "Smithsonite",
      "Sodalite",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Topaz"
     ],
     "line": 8112
@@ -10821,7 +10821,7 @@
      "Danburite",
      "Diamond",
      "Dumortierite",
-     "Hawk\u2019s-Eye",
+     "Hawk’s-Eye",
      "Hematite",
      "Kyanite",
      "Labradorite",
@@ -10866,7 +10866,7 @@
      "Quartz",
      "Sard onyx",
      "Selenite",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Topaz",
      "Turquoise",
      "Zoisite"
@@ -10932,7 +10932,7 @@
      "Lodestone",
      "Onyx",
      "Rhodonite",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Tourmaline",
      "Zircon",
      "Zoisite"
@@ -10973,7 +10973,7 @@
      "Aventurine",
      "Calcite",
      "Carnelian",
-     "Cat\u2019s-Eye",
+     "Cat’s-Eye",
      "Chrysocolla",
      "Citrine",
      "Cuprite",
@@ -10992,7 +10992,7 @@
      "Smoky Quartz",
      "Spinel",
      "Staurolite",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Tourmaline",
      "Turquoise"
     ],
@@ -11005,7 +11005,7 @@
      "Malachite",
      "Obsidian",
      "Sard",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Topaz"
     ],
     "line": 8181
@@ -11104,7 +11104,7 @@
      "Obsidian",
      "Pyrite",
      "Quartz",
-     "Tiger\u2019s- Eye",
+     "Tiger’s- Eye",
      "Topaz"
     ],
     "line": 8194
@@ -11239,7 +11239,7 @@
      "Sapphire",
      "Sodalite",
      "Sunstone",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Topaz",
      "Tourmaline",
      "Zoisite"
@@ -11419,7 +11419,7 @@
      "Azurite",
      "Beryl",
      "Calcite",
-     "Cat\u2019s-Eye",
+     "Cat’s-Eye",
      "Celestine",
      "Charoite",
      "Chrysoprase",
@@ -11481,7 +11481,7 @@
      "Aquamarine",
      "Aventurine",
      "Blue Lace Agate",
-     "Cat\u2019s-Eye",
+     "Cat’s-Eye",
      "Chrysoprase",
      "Citrine",
      "Garnet",
@@ -11547,7 +11547,7 @@
      "Dioptase",
      "Fluorite",
      "Garnet",
-     "Hawk\u2019s-Eye",
+     "Hawk’s-Eye",
      "Hematite",
      "Hiddenite",
      "Jasper",
@@ -11653,15 +11653,15 @@
      "Aventurine",
      "Azurite",
      "Calcite",
-     "Cat\u2019s-Eye",
+     "Cat’s-Eye",
      "Dumortierite",
-     "Hawk\u2019s-Eye",
+     "Hawk’s-Eye",
      "Jasper",
      "Moldavite",
      "Opal",
      "Sodalite",
      "Spinel",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Topaz",
      "Tourmaline",
      "Zoisite"
@@ -11685,7 +11685,7 @@
      "Ruby",
      "Selenite",
      "Serpentine",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Topaz",
      "Tourmaline",
      "White Quartz",
@@ -11703,7 +11703,7 @@
      "Moldavite",
      "Phenacite",
      "Smoky Quartz",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Topaz",
      "Tourmaline"
     ],
@@ -11719,7 +11719,7 @@
      "Aragonite",
      "Azurite",
      "Calcite",
-     "Cat\u2019s-Eye",
+     "Cat’s-Eye",
      "Diopside",
      "Fluorite",
      "Labradorite",
@@ -11760,7 +11760,7 @@
      "Apatite",
      "Apophyllite",
      "Beryl",
-     "Cat\u2019s-Eye",
+     "Cat’s-Eye",
      "Charoite",
      "Dumortierite",
      "Epidote",
@@ -11768,7 +11768,7 @@
      "Phenacite",
      "Sodalite",
      "Sphene",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Tourmaline"
     ],
     "line": 8315
@@ -11855,7 +11855,7 @@
      "Andalusite",
      "Aventurine",
      "Bloodstone",
-     "Cat\u2019s-Eye",
+     "Cat’s-Eye",
      "Chrysoprase",
      "Citrine",
      "Diamond",
@@ -11874,7 +11874,7 @@
      "Smoky Quartz",
      "Staurolite",
      "Sunstone",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Topaz"
     ],
     "line": 8333
@@ -11955,7 +11955,7 @@
      "Pearl",
      "Pyrite",
      "Staurolite",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Topaz",
      "Tourmaline"
     ],
@@ -11982,7 +11982,7 @@
      "Dolomite",
      "Epidote",
      "Garnet",
-     "Hawk\u2019s- Eye",
+     "Hawk’s- Eye",
      "Hematite",
      "Hiddenite",
      "Jade",
@@ -12015,7 +12015,7 @@
     "stones": [
      "Agate",
      "Beryl",
-     "Cat\u2019s-Eye",
+     "Cat’s-Eye",
      "Chrysoberyl",
      "Citrine",
      "Dolomite",
@@ -12106,7 +12106,7 @@
      "Alexandrite",
      "Aventurine",
      "Calcite",
-     "Cat\u2019s- Eye",
+     "Cat’s- Eye",
      "Diamond",
      "Dioptase",
      "Emerald",
@@ -12119,7 +12119,7 @@
      "Ruby",
      "Salt",
      "Spinel",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Tourmaline"
     ],
     "line": 8400
@@ -12136,7 +12136,7 @@
      "Aventurine",
      "Calcite",
      "Carnelian",
-     "Cat\u2019s-Eye",
+     "Cat’s-Eye",
      "Charoite",
      "Citrine",
      "Cuprite",
@@ -12166,7 +12166,7 @@
      "Spinel",
      "Staurolite",
      "Sunstone",
-     "Tiger\u2019s- Eye",
+     "Tiger’s- Eye",
      "Topaz",
      "Tourmaline",
      "Turquoise",
@@ -12196,7 +12196,7 @@
      "Diamond",
      "Dumortierite",
      "Emerald",
-     "Hawk\u2019s-Eye",
+     "Hawk’s-Eye",
      "Herkimer Diamond",
      "Hiddenite",
      "Iolite",
@@ -12221,7 +12221,7 @@
      "Smoky Quartz",
      "Sodalite",
      "Sugilite",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Tourmaline",
      "Zoisite"
     ],
@@ -12335,7 +12335,7 @@
      "Chrysoberyl",
      "Citrine",
      "Garnet",
-     "Hawk\u2019s-Eye",
+     "Hawk’s-Eye",
      "Hematite",
      "Kyanite",
      "Moldavite",
@@ -12414,7 +12414,7 @@
      "Serpentine",
      "Smoky Quartz",
      "Spinel",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Topaz",
      "Zircon",
      "Zoisite"
@@ -12554,7 +12554,7 @@
      "Rose Quartz",
      "Ruby",
      "Sard onyx",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Tourmaline",
      "Zircon"
     ],
@@ -12613,7 +12613,7 @@
      "Spinel",
      "Staurolite",
      "Sunstone",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Turquoise",
      "Zircon"
     ],
@@ -12628,7 +12628,7 @@
      "Apophyllite",
      "Azurite",
      "Blue Lace Agate",
-     "Cat\u2019s-Eye",
+     "Cat’s-Eye",
      "Cerussite",
      "Chrysocolla",
      "Labradorite",
@@ -12679,7 +12679,7 @@
      "Emerald",
      "Pyrite",
      "Spinel",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Turquoise",
      "Zoisite"
     ],
@@ -12718,7 +12718,7 @@
     "purpose": "Willpower",
     "stones": [
      "Beryl",
-     "Cat\u2019s-Eye",
+     "Cat’s-Eye",
      "Chrysoprase",
      "Citrine",
      "Fluorite",
@@ -12766,7 +12766,7 @@
      "Smoky Quartz",
      "Spinel",
      "Sugilite",
-     "Tiger\u2019s-Eye",
+     "Tiger’s-Eye",
      "Topaz",
      "Turquoise"
     ],
@@ -12790,7 +12790,7 @@
    },
    {
     "chakra": "Solar plexus chakra",
-    "crystals": "Citrine, tiger\u2019s eye, apatite, yellow fluorite, amber, pyrite, copper, gold",
+    "crystals": "Citrine, tiger’s eye, apatite, yellow fluorite, amber, pyrite, copper, gold",
     "keywords": "Joy, manifesting, clarity, abundance, confidence, concentration, manifesting, alertness, sunniness, happiness",
     "line": 888,
     "page": 36
@@ -13018,7 +13018,7 @@
  "safety_flags": [
   {
    "stone": "Crocidolite (blue asbestos)",
-   "flag": "toxic fibres/particles \u2014 do not inhale; do not grind/cut in dye workshop",
+   "flag": "toxic fibres/particles — do not inhale; do not grind/cut in dye workshop",
    "tag": "[EMPIRICAL]",
    "sourced": "Amber K Stone Witchery, line ~1659"
   },
@@ -13043,7 +13043,7 @@
     "Hematite",
     "Selenite",
     "Labradorite",
-    "Tiger\u2019s Eye",
+    "Tiger’s Eye",
     "Malachite",
     "Turquoise",
     "Lodestone"
@@ -13054,32 +13054,32 @@
   },
   {
    "stone": "Malachite / Azurite",
-   "flag": "copper carbonate: dust toxic, acid/soda-ash reactive \u2014 no grinding, no dye-bath immersion, wash hands",
+   "flag": "copper carbonate: dust toxic, acid/soda-ash reactive — no grinding, no dye-bath immersion, wash hands",
    "tag": "[EMPIRICAL-standard, not Drive-sourced]"
   },
   {
    "stone": "Cinnabar",
-   "flag": "mercury sulfide \u2014 highly toxic dust/vapour; exclude from workshop handling",
+   "flag": "mercury sulfide — highly toxic dust/vapour; exclude from workshop handling",
    "tag": "[EMPIRICAL-standard, not Drive-sourced]"
   },
   {
    "stone": "Realgar / Orpiment",
-   "flag": "arsenic sulfides, light-sensitive \u2014 toxic dust; exclude",
+   "flag": "arsenic sulfides, light-sensitive — toxic dust; exclude",
    "tag": "[EMPIRICAL-standard, not Drive-sourced]"
   },
   {
    "stone": "Galena",
-   "flag": "lead sulfide \u2014 toxic dust, wash hands; also in Webster not-in-water list",
+   "flag": "lead sulfide — toxic dust, wash hands; also in Webster not-in-water list",
    "tag": "[EMPIRICAL-standard + Webster]"
   },
   {
    "stone": "Selenite / Halite",
-   "flag": "water-soluble/soft \u2014 dissolve or degrade in dye baths and soda-ash soak",
+   "flag": "water-soluble/soft — dissolve or degrade in dye baths and soda-ash soak",
    "tag": "[EMPIRICAL-standard + Webster]"
   },
   {
    "stone": "Fluorite, Amethyst, Rose Quartz, Kunzite",
-   "flag": "photosensitive fading in prolonged sunlight \u2014 relevant to sun-drying dyed cloth with stones attached",
+   "flag": "photosensitive fading in prolonged sunlight — relevant to sun-drying dyed cloth with stones attached",
    "tag": "[EMPIRICAL-standard, not Drive-sourced]"
   },
   {
@@ -13106,10 +13106,10 @@
   }
  ],
  "gaps": [
-  "Mira Ray Minerals/Gems in Indian Alchemy .md is a 1,063-byte stub (unrelated book-list page) \u2014 PDF needs OCR/text extraction; 0 records.",
+  "Mira Ray Minerals/Gems in Indian Alchemy .md is a 1,063-byte stub (unrelated book-list page) — PDF needs OCR/text extraction; 0 records.",
   "Lembo sidebar OCR scrambles field order: Mohs values almost entirely lost (1/125), numbers 10/125, colours 51/125; planets/elements/chakras recovered by window keyword scan (may include keyword-line mentions). PDF figure/sidebar re-OCR needed for full fidelity.",
   "Hall directory: 108 entries parsed of ~116 COLOR anchors; remaining anchors are SPECIFIC COLORS sub-entries or header-OCR failures. ATTRIBUTES/POSITION prose deliberately not extracted.",
-  "Kenner, Bowman x2, Selman, Charman, Chen (main text), Webster (main text), Book of Crystal Spells, Kynes 365, Lembo Beyond (172 affirmations), Celestial Gems: prose narrative with no per-stone field schema in .md conversion \u2014 tables extracted where present, prose not copied; per-stone mining would need manual/LLM structured summarisation per entry.",
+  "Kenner, Bowman x2, Selman, Charman, Chen (main text), Webster (main text), Book of Crystal Spells, Kynes 365, Lembo Beyond (172 affirmations), Celestial Gems: prose narrative with no per-stone field schema in .md conversion — tables extracted where present, prose not copied; per-stone mining would need manual/LLM structured summarisation per entry.",
   "Crystal Pomeroy excluded (person, false positive). .md.md duplicates deduped; PDFs not downloaded."
  ]
 }

@@ -1,1324 +1,1324 @@
 {
-  "cluster": "N",
-  "date": "2026-12-18",
-  "method": "Structured facts only; no copyrighted prose copied. Godwin/Waite/Matt from readable Drive .md to /tmp; Zohar Pritzker epub toc.ncx only (no full-text mining); Fulcanelli PDF OCR text layer bounded structural/motif counts.",
-  "epistemic_tags_legend": {
-    "HISTORICAL": "attested lineage/publication fact",
-    "SYMBOLIC": "correspondence/meaning scheme",
-    "RITUAL": "practice/use",
-    "SPECULATIVE": "unverified/interpretive claim",
-    "COMPUTATIONAL": "arithmetic/counts derived programmatically"
+ "cluster": "N",
+ "date": "2026-12-18",
+ "method": "Structured facts only; no copyrighted prose copied. Godwin/Waite/Matt from readable Drive .md to /tmp; Zohar Pritzker epub toc.ncx only (no full-text mining); Fulcanelli PDF OCR text layer bounded structural/motif counts.",
+ "epistemic_tags_legend": {
+  "HISTORICAL": "attested lineage/publication fact",
+  "SYMBOLIC": "correspondence/meaning scheme",
+  "RITUAL": "practice/use",
+  "SPECULATIVE": "unverified/interpretive claim",
+  "COMPUTATIONAL": "arithmetic/counts derived programmatically"
+ },
+ "sources": [
+  {
+   "id": "godwin",
+   "title": "Godwin's Cabalistic Encyclopedia, 3rd ed. enlarged/revised (Llewellyn, 1997; copyright 1979/1989/1994)",
+   "drive_file_id": "[redacted: Drive file ID removed for publication]",
+   "format": "text/markdown",
+   "bytes": 971827,
+   "lines": 48630,
+   "page_markers": 810,
+   "page_marker_range": "PDF pp.3-836",
+   "duplicates_in_index": "5 hits for Cabalistic Encyclopedia (1 PDF + 4 md variants); mined one md",
+   "tag": "HISTORICAL"
   },
-  "sources": [
-    {
-      "id": "godwin",
-      "title": "Godwin's Cabalistic Encyclopedia, 3rd ed. enlarged/revised (Llewellyn, 1997; copyright 1979/1989/1994)",
-      "drive_file_id": "1MGmuAyMuhEiBovwt-u14RW0NQYkoWqKd",
-      "format": "text/markdown",
-      "bytes": 971827,
-      "lines": 48630,
-      "page_markers": 810,
-      "page_marker_range": "PDF pp.3-836",
-      "duplicates_in_index": "5 hits for Cabalistic Encyclopedia (1 PDF + 4 md variants); mined one md",
-      "tag": "HISTORICAL"
-    },
-    {
-      "id": "zohar_pritzker",
-      "title": "The Zohar: Pritzker Edition, vols 1-12 (epub)",
-      "volumes": 12,
-      "translators": {
-        "Daniel C. Matt": "vols 1-9",
-        "Nathan Wolski": "vols 10,12",
-        "Joel Hecker": "vol 11"
-      },
-      "total_toc_entries": 245,
-      "mining_scope": "toc.ncx structural inventory only; translation is copyrighted, no prose extracted",
-      "tag": "HISTORICAL"
-    },
-    {
-      "id": "matt_enlightenment",
-      "title": "Daniel Chanan Matt (ed./trans.), Zohar: The Book of Enlightenment, Classics of Western Spirituality (Paulist Press)",
-      "drive_file_id": "1e4tekg5pziWm3kkhlGt3BCz9f7-WnP1i",
-      "format": "text/markdown",
-      "bytes": 612619,
-      "lines": 13772,
-      "page_markers": 321,
-      "tag": "HISTORICAL"
-    },
-    {
-      "id": "fulcanelli",
-      "title": "Fulcanelli, The Dwellings of the Philosophers, trans. Brigitte Donvez & Lionel Perrin, 39 illustrations by Julien Champagne (scan/OCR edition)",
-      "drive_file_id": "15QKN1o6yBnykJXFK2Rx1lPoHymEfDSXG",
-      "format": "application/pdf only (1 index hit)",
-      "bytes": 27887590,
-      "pages": 347,
-      "ocr_text_chars": 988478,
-      "ocr_lines": 12738,
-      "tag": "HISTORICAL"
-    },
-    {
-      "id": "waite_symbols",
-      "title": "A. E. Waite, The Pictorial Symbols of Alchemy (short essay)",
-      "drive_file_id": "1IA9PMdSVaPaU_ljof12JkMXlds39BE3v",
-      "format": "text/markdown (plates/images not present in md)",
-      "bytes": 19199,
-      "lines": 248,
-      "pages_in_md": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        7,
-        8,
-        10
-      ],
-      "tag": "HISTORICAL"
-    },
-    {
-      "id": "waite_pictorial_key",
-      "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), sacred-texts derived md",
-      "drive_file_id": "1GmITiA2jRGeARLggmjjWX9Jh_JKDECv6",
-      "format": "text/markdown",
-      "bytes": 230593,
-      "lines": 579,
-      "page_markers": 134,
-      "tag": "HISTORICAL"
-    }
+  {
+   "id": "zohar_pritzker",
+   "title": "The Zohar: Pritzker Edition, vols 1-12 (epub)",
+   "volumes": 12,
+   "translators": {
+    "Daniel C. Matt": "vols 1-9",
+    "Nathan Wolski": "vols 10,12",
+    "Joel Hecker": "vol 11"
+   },
+   "total_toc_entries": 245,
+   "mining_scope": "toc.ncx structural inventory only; translation is copyrighted, no prose extracted",
+   "tag": "HISTORICAL"
+  },
+  {
+   "id": "matt_enlightenment",
+   "title": "Daniel Chanan Matt (ed./trans.), Zohar: The Book of Enlightenment, Classics of Western Spirituality (Paulist Press)",
+   "drive_file_id": "[redacted: Drive file ID removed for publication]",
+   "format": "text/markdown",
+   "bytes": 612619,
+   "lines": 13772,
+   "page_markers": 321,
+   "tag": "HISTORICAL"
+  },
+  {
+   "id": "fulcanelli",
+   "title": "Fulcanelli, The Dwellings of the Philosophers, trans. Brigitte Donvez & Lionel Perrin, 39 illustrations by Julien Champagne (scan/OCR edition)",
+   "drive_file_id": "[redacted: Drive file ID removed for publication]",
+   "format": "application/pdf only (1 index hit)",
+   "bytes": 27887590,
+   "pages": 347,
+   "ocr_text_chars": 988478,
+   "ocr_lines": 12738,
+   "tag": "HISTORICAL"
+  },
+  {
+   "id": "waite_symbols",
+   "title": "A. E. Waite, The Pictorial Symbols of Alchemy (short essay)",
+   "drive_file_id": "[redacted: Drive file ID removed for publication]",
+   "format": "text/markdown (plates/images not present in md)",
+   "bytes": 19199,
+   "lines": 248,
+   "pages_in_md": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "tag": "HISTORICAL"
+  },
+  {
+   "id": "waite_pictorial_key",
+   "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), sacred-texts derived md",
+   "drive_file_id": "[redacted: Drive file ID removed for publication]",
+   "format": "text/markdown",
+   "bytes": 230593,
+   "lines": 579,
+   "page_markers": 134,
+   "tag": "HISTORICAL"
+  }
+ ],
+ "godwin": {
+  "structure_toc_book_pages": {
+   "Introduction": "xi",
+   "Section I Transliterated Hebrew and English": 1,
+   "Section II Hebrew": 353,
+   "Gematria (Section III Numerical Values)": 485,
+   "Appendix A Character Reading": 645,
+   "Appendix B Decanates of the Zodiac": 653,
+   "Appendix C A Different Tree": 657,
+   "Bibliography": 661,
+   "Sepher Sephiroth (Crowley)": 665
+  },
+  "section_counts_computational": {
+   "note": "OCR is spaced-letter heavy; em-dash lines are an entry-boundary proxy, headword regex is a strict lower bound. Neither is a clean entry census.",
+   "tag": "COMPUTATIONAL",
+   "section_I_pdf_pp_51_402": {
+    "pdf_pages": 352,
+    "lines": 18321,
+    "emdash_lines": 2234,
+    "see_or_qv_lines": 352,
+    "numeric_only_lines": 2875,
+    "strict_headword_regex_matches": 1602
+   },
+   "section_II_pdf_pp_403_534": {
+    "pdf_pages": 132,
+    "lines": 6394,
+    "emdash_lines": 2043,
+    "numeric_only_lines": 1858
+   },
+   "section_III_gematria_pdf_pp_535_694": {
+    "pdf_pages": 160,
+    "lines": 8079,
+    "emdash_lines": 3200,
+    "numeric_only_lines": 340
+   },
+   "appendices_pdf_pp_695_714": {
+    "pdf_pages": 20,
+    "lines": 1099
+   },
+   "sepher_sephiroth_pdf_pp_715_835": {
+    "pdf_pages": 121,
+    "lines": 12854,
+    "numeric_only_lines": 4090
+   }
+  },
+  "entry_schema_section_I": {
+   "tag": "SYMBOLIC",
+   "fields": [
+    "headword (English entries in ALL CAPS; Hebrew transliterated)",
+    "Hebrew spelling",
+    "numerical value(s), dual value when final letter counted large (e.g. '643 or 83')",
+    "short gloss",
+    "correspondences",
+    "cross-references (see / q.v.)"
+   ],
+   "zodiac_entry_fields_example": [
+    "angel/demon hierarchy",
+    "color",
+    "scent (Crowley 777)",
+    "tarot trump",
+    "decanate tarot cards",
+    "direction",
+    "tribe",
+    "apostle",
+    "geomantic figure",
+    "mystic number of path",
+    "ruling planet",
+    "exaltation",
+    "detriment",
+    "fall"
+   ],
+   "goetia_entry_fields_example": [
+    "rank",
+    "legions",
+    "form",
+    "powers/offices"
+   ]
+  },
+  "sephiroth": [
+   {
+    "n": 1,
+    "name": "Kether",
+    "english": "Crown",
+    "celestial": "Primum Mobile"
+   },
+   {
+    "n": 2,
+    "name": "Chokmah",
+    "english": "Wisdom",
+    "celestial": "Sphere of the Zodiac / Fixed Stars"
+   },
+   {
+    "n": 3,
+    "name": "Binah",
+    "english": "Understanding",
+    "celestial": "Saturn"
+   },
+   {
+    "n": 4,
+    "name": "Chesed",
+    "english": "Mercy",
+    "celestial": "Jupiter"
+   },
+   {
+    "n": 5,
+    "name": "Geburah",
+    "english": "Severity",
+    "celestial": "Mars"
+   },
+   {
+    "n": 6,
+    "name": "Tiphareth",
+    "english": "Beauty",
+    "celestial": "Sun"
+   },
+   {
+    "n": 7,
+    "name": "Netzach",
+    "english": "Victory",
+    "celestial": "Venus"
+   },
+   {
+    "n": 8,
+    "name": "Hod",
+    "english": "Splendor",
+    "celestial": "Mercury"
+   },
+   {
+    "n": 9,
+    "name": "Yesod",
+    "english": "Foundation",
+    "celestial": "Moon"
+   },
+   {
+    "n": 10,
+    "name": "Malkuth",
+    "english": "Kingdom",
+    "celestial": "Elements / Earth"
+   }
   ],
-  "godwin": {
-    "structure_toc_book_pages": {
-      "Introduction": "xi",
-      "Section I Transliterated Hebrew and English": 1,
-      "Section II Hebrew": 353,
-      "Gematria (Section III Numerical Values)": 485,
-      "Appendix A Character Reading": 645,
-      "Appendix B Decanates of the Zodiac": 653,
-      "Appendix C A Different Tree": 657,
-      "Bibliography": 661,
-      "Sepher Sephiroth (Crowley)": 665
-    },
-    "section_counts_computational": {
-      "note": "OCR is spaced-letter heavy; em-dash lines are an entry-boundary proxy, headword regex is a strict lower bound. Neither is a clean entry census.",
-      "tag": "COMPUTATIONAL",
-      "section_I_pdf_pp_51_402": {
-        "pdf_pages": 352,
-        "lines": 18321,
-        "emdash_lines": 2234,
-        "see_or_qv_lines": 352,
-        "numeric_only_lines": 2875,
-        "strict_headword_regex_matches": 1602
-      },
-      "section_II_pdf_pp_403_534": {
-        "pdf_pages": 132,
-        "lines": 6394,
-        "emdash_lines": 2043,
-        "numeric_only_lines": 1858
-      },
-      "section_III_gematria_pdf_pp_535_694": {
-        "pdf_pages": 160,
-        "lines": 8079,
-        "emdash_lines": 3200,
-        "numeric_only_lines": 340
-      },
-      "appendices_pdf_pp_695_714": {
-        "pdf_pages": 20,
-        "lines": 1099
-      },
-      "sepher_sephiroth_pdf_pp_715_835": {
-        "pdf_pages": 121,
-        "lines": 12854,
-        "numeric_only_lines": 4090
-      }
-    },
-    "entry_schema_section_I": {
-      "tag": "SYMBOLIC",
-      "fields": [
-        "headword (English entries in ALL CAPS; Hebrew transliterated)",
-        "Hebrew spelling",
-        "numerical value(s), dual value when final letter counted large (e.g. '643 or 83')",
-        "short gloss",
-        "correspondences",
-        "cross-references (see / q.v.)"
-      ],
-      "zodiac_entry_fields_example": [
-        "angel/demon hierarchy",
-        "color",
-        "scent (Crowley 777)",
-        "tarot trump",
-        "decanate tarot cards",
-        "direction",
-        "tribe",
-        "apostle",
-        "geomantic figure",
-        "mystic number of path",
-        "ruling planet",
-        "exaltation",
-        "detriment",
-        "fall"
-      ],
-      "goetia_entry_fields_example": [
-        "rank",
-        "legions",
-        "form",
-        "powers/offices"
-      ]
-    },
-    "sephiroth": [
-      {
-        "n": 1,
-        "name": "Kether",
-        "english": "Crown",
-        "celestial": "Primum Mobile"
-      },
-      {
-        "n": 2,
-        "name": "Chokmah",
-        "english": "Wisdom",
-        "celestial": "Sphere of the Zodiac / Fixed Stars"
-      },
-      {
-        "n": 3,
-        "name": "Binah",
-        "english": "Understanding",
-        "celestial": "Saturn"
-      },
-      {
-        "n": 4,
-        "name": "Chesed",
-        "english": "Mercy",
-        "celestial": "Jupiter"
-      },
-      {
-        "n": 5,
-        "name": "Geburah",
-        "english": "Severity",
-        "celestial": "Mars"
-      },
-      {
-        "n": 6,
-        "name": "Tiphareth",
-        "english": "Beauty",
-        "celestial": "Sun"
-      },
-      {
-        "n": 7,
-        "name": "Netzach",
-        "english": "Victory",
-        "celestial": "Venus"
-      },
-      {
-        "n": 8,
-        "name": "Hod",
-        "english": "Splendor",
-        "celestial": "Mercury"
-      },
-      {
-        "n": 9,
-        "name": "Yesod",
-        "english": "Foundation",
-        "celestial": "Moon"
-      },
-      {
-        "n": 10,
-        "name": "Malkuth",
-        "english": "Kingdom",
-        "celestial": "Elements / Earth"
-      }
-    ],
-    "veils": [
-      "Ain (Nothing)",
-      "Ain-Soph (Infinity)",
-      "Ain-Soph Aur (Limitless Light)"
-    ],
-    "veils_crowley_numbering": [
-      "0",
-      "00",
-      "000"
-    ],
-    "four_worlds": [
-      {
-        "name": "Atziluth",
-        "english": "Nobility/archetypes",
-        "sephirah_association": "God-names"
-      },
-      {
-        "name": "Briah",
-        "english": "Creation",
-        "sephirah_association": "archangels"
-      },
-      {
-        "name": "Yetzirah",
-        "english": "Formation",
-        "sephirah_association": "angelic choirs"
-      },
-      {
-        "name": "Assiah",
-        "english": "Action",
-        "sephirah_association": "physical/celestial spheres"
-      }
-    ],
-    "hebrew_alphabet": [
-      {
-        "letter": "Aleph",
-        "correspondence_gd": "Air",
-        "value": 1,
-        "final_value": null,
-        "class": "mother"
-      },
-      {
-        "letter": "Beth",
-        "correspondence_gd": "Mercury",
-        "value": 2,
-        "final_value": null,
-        "class": "double"
-      },
-      {
-        "letter": "Gimel",
-        "correspondence_gd": "Moon",
-        "value": 3,
-        "final_value": null,
-        "class": "double"
-      },
-      {
-        "letter": "Daleth",
-        "correspondence_gd": "Venus",
-        "value": 4,
-        "final_value": null,
-        "class": "double"
-      },
-      {
-        "letter": "Heh",
-        "correspondence_gd": "Aries",
-        "value": 5,
-        "final_value": null,
-        "class": "single"
-      },
-      {
-        "letter": "Vav",
-        "correspondence_gd": "Taurus",
-        "value": 6,
-        "final_value": null,
-        "class": "single"
-      },
-      {
-        "letter": "Zayin",
-        "correspondence_gd": "Gemini",
-        "value": 7,
-        "final_value": null,
-        "class": "single"
-      },
-      {
-        "letter": "Cheth",
-        "correspondence_gd": "Cancer",
-        "value": 8,
-        "final_value": null,
-        "class": "single"
-      },
-      {
-        "letter": "Teth",
-        "correspondence_gd": "Leo",
-        "value": 9,
-        "final_value": null,
-        "class": "single"
-      },
-      {
-        "letter": "Yod",
-        "correspondence_gd": "Virgo",
-        "value": 10,
-        "final_value": null,
-        "class": "single"
-      },
-      {
-        "letter": "Kaph",
-        "correspondence_gd": "Jupiter",
-        "value": 20,
-        "final_value": 500,
-        "class": "double"
-      },
-      {
-        "letter": "Lamed",
-        "correspondence_gd": "Libra",
-        "value": 30,
-        "final_value": null,
-        "class": "single"
-      },
-      {
-        "letter": "Mem",
-        "correspondence_gd": "Water",
-        "value": 40,
-        "final_value": 600,
-        "class": "mother"
-      },
-      {
-        "letter": "Nun",
-        "correspondence_gd": "Scorpio",
-        "value": 50,
-        "final_value": 700,
-        "class": "single"
-      },
-      {
-        "letter": "Samekh",
-        "correspondence_gd": "Sagittarius",
-        "value": 60,
-        "final_value": null,
-        "class": "single"
-      },
-      {
-        "letter": "Ayin",
-        "correspondence_gd": "Capricorn",
-        "value": 70,
-        "final_value": null,
-        "class": "single"
-      },
-      {
-        "letter": "Peh",
-        "correspondence_gd": "Mars",
-        "value": 80,
-        "final_value": 800,
-        "class": "double"
-      },
-      {
-        "letter": "Tzaddi",
-        "correspondence_gd": "Aquarius",
-        "value": 90,
-        "final_value": 900,
-        "class": "single"
-      },
-      {
-        "letter": "Qoph",
-        "correspondence_gd": "Pisces",
-        "value": 100,
-        "final_value": null,
-        "class": "single"
-      },
-      {
-        "letter": "Resh",
-        "correspondence_gd": "Sun",
-        "value": 200,
-        "final_value": null,
-        "class": "double"
-      },
-      {
-        "letter": "Shin",
-        "correspondence_gd": "Fire",
-        "value": 300,
-        "final_value": null,
-        "class": "mother"
-      },
-      {
-        "letter": "Tau",
-        "correspondence_gd": "Saturn",
-        "value": 400,
-        "final_value": null,
-        "class": "double"
-      }
-    ],
-    "letter_classes": {
-      "mother_3": [
-        "Aleph=Air",
-        "Mem=Water",
-        "Shin=Fire"
-      ],
-      "double_7_planets": [
-        "Beth",
-        "Gimel",
-        "Daleth",
-        "Kaph",
-        "Peh",
-        "Resh",
-        "Tau"
-      ],
-      "single_12_zodiac": [
-        "Heh",
-        "Vav",
-        "Zayin",
-        "Cheth",
-        "Teth",
-        "Yod",
-        "Lamed",
-        "Nun",
-        "Samekh",
-        "Ayin",
-        "Tzaddi",
-        "Qoph"
-      ]
-    },
-    "rival_path_attributions": {
-      "source": "Godwin Appendix C table, book p.660",
-      "tag": "HISTORICAL",
-      "note": "Preserve side by side; do not collapse. Yetzirah column is a later addendum, not original Sepher Yetzirah; planetary variants also exist (Beth-Moon, Gimel-Mars, Daleth-Sun, Kaph-Venus, Peh-Mercury, Resh-Saturn, Tau-Jupiter). Luria tree: mothers horizontal, doubles vertical, singles diagonal; only one path to Malkuth (from Yesod); extra paths Chokmah-Geburah and Binah-Chesed. Achad rival: letters reversed bottom-to-top (Aleph=32nd path, Tau=11th). Zain (1936) rival: tarot-keyed, ignores mother/double/single astrology. Levi tarot-letter scheme differs from GD in every point (Godwin intro).",
-      "rows": [
-        {
-          "letter": "Aleph",
-          "golden_dawn": "Air",
-          "gd_path": 11,
-          "yetzirah_luria": "Air",
-          "yetzirah_path": 19
-        },
-        {
-          "letter": "Beth",
-          "golden_dawn": "Mercury",
-          "gd_path": 12,
-          "yetzirah_luria": "Saturn",
-          "yetzirah_path": 16
-        },
-        {
-          "letter": "Gimel",
-          "golden_dawn": "Moon",
-          "gd_path": 13,
-          "yetzirah_luria": "Jupiter",
-          "yetzirah_path": 18
-        },
-        {
-          "letter": "Daleth",
-          "golden_dawn": "Venus",
-          "gd_path": 14,
-          "yetzirah_luria": "Mars",
-          "yetzirah_path": 13
-        },
-        {
-          "letter": "Heh",
-          "golden_dawn": "Aries",
-          "gd_path": 15,
-          "yetzirah_luria": "Aries",
-          "yetzirah_path": 11
-        },
-        {
-          "letter": "Vav",
-          "golden_dawn": "Taurus",
-          "gd_path": 16,
-          "yetzirah_luria": "Taurus",
-          "yetzirah_path": 12
-        },
-        {
-          "letter": "Zayin",
-          "golden_dawn": "Gemini",
-          "gd_path": 17,
-          "yetzirah_luria": "Gemini",
-          "yetzirah_path": "2-5 (Chokmah-Geburah)"
-        },
-        {
-          "letter": "Cheth",
-          "golden_dawn": "Cancer",
-          "gd_path": 18,
-          "yetzirah_luria": "Cancer",
-          "yetzirah_path": 20
-        },
-        {
-          "letter": "Teth",
-          "golden_dawn": "Leo",
-          "gd_path": 19,
-          "yetzirah_luria": "Leo",
-          "yetzirah_path": 15
-        },
-        {
-          "letter": "Yod",
-          "golden_dawn": "Virgo",
-          "gd_path": 20,
-          "yetzirah_luria": "Virgo",
-          "yetzirah_path": 24
-        },
-        {
-          "letter": "Kaph",
-          "golden_dawn": "Jupiter",
-          "gd_path": 21,
-          "yetzirah_luria": "Sun",
-          "yetzirah_path": 21
-        },
-        {
-          "letter": "Lamed",
-          "golden_dawn": "Libra",
-          "gd_path": 22,
-          "yetzirah_luria": "Libra",
-          "yetzirah_path": 30
-        },
-        {
-          "letter": "Mem",
-          "golden_dawn": "Water",
-          "gd_path": 23,
-          "yetzirah_luria": "Water",
-          "yetzirah_path": 27
-        },
-        {
-          "letter": "Nun",
-          "golden_dawn": "Scorpio",
-          "gd_path": 24,
-          "yetzirah_luria": "Scorpio",
-          "yetzirah_path": 28
-        },
-        {
-          "letter": "Samekh",
-          "golden_dawn": "Sagittarius",
-          "gd_path": 25,
-          "yetzirah_luria": "Sagittarius",
-          "yetzirah_path": 26
-        },
-        {
-          "letter": "Ayin",
-          "golden_dawn": "Capricorn",
-          "gd_path": 26,
-          "yetzirah_luria": "Capricorn",
-          "yetzirah_path": 17
-        },
-        {
-          "letter": "Peh",
-          "golden_dawn": "Mars",
-          "gd_path": 27,
-          "yetzirah_luria": "Venus",
-          "yetzirah_path": 23
-        },
-        {
-          "letter": "Tzaddi",
-          "golden_dawn": "Aquarius",
-          "gd_path": 28,
-          "yetzirah_luria": "Aquarius",
-          "yetzirah_path": 22
-        },
-        {
-          "letter": "Qoph",
-          "golden_dawn": "Pisces",
-          "gd_path": 29,
-          "yetzirah_luria": "Pisces",
-          "yetzirah_path": "3-4 (Binah-Chesed)"
-        },
-        {
-          "letter": "Resh",
-          "golden_dawn": "Sun",
-          "gd_path": 30,
-          "yetzirah_luria": "Mercury",
-          "yetzirah_path": 25
-        },
-        {
-          "letter": "Shin",
-          "golden_dawn": "Fire",
-          "gd_path": 31,
-          "yetzirah_luria": "Fire",
-          "yetzirah_path": 14
-        },
-        {
-          "letter": "Tau",
-          "golden_dawn": "Saturn",
-          "gd_path": 32,
-          "yetzirah_luria": "Moon",
-          "yetzirah_path": 32
-        }
-      ]
-    },
-    "gematria_rules": [
-      {
-        "rule": "word value = sum of letter values",
-        "tag": "COMPUTATIONAL"
-      },
-      {
-        "rule": "final letters (Kaph/Mem/Nun/Peh/Tzaddi) may count large (500/600/700/800/900); Section III marks large-final counts with asterisk; Godwin notes large-final counting appears to be a late innovation",
-        "tag": "HISTORICAL"
-      },
-      {
-        "rule": "equal values = related, not identical/synonymous",
-        "tag": "SYMBOLIC"
-      },
-      {
-        "rule": "no reduction to single digit; every number keeps its own meaning (explicitly against popular numerology)",
-        "tag": "SYMBOLIC"
-      },
-      {
-        "rule": "prefixes add: Beth +2 in/by/at/with, Heh +5 the, Vav +6 and/but, Kaph +20 as/like, Lamed +30 to/for, Mem +40 from/of, Shin +300 who/which/that/because",
-        "tag": "COMPUTATIONAL"
-      },
-      {
-        "rule": "English-name methods (Appendix A, rival, preserve all): Hebrew Phonetic, Hebrew Origin (letter-descent), Popular Numerology (digit-reduced), English Numerology Method A (A=1..Z=26), Method B (extended values, e.g. V=400 W=500 X=600 Y=700 Z=800); Godwin rates only Phonetic and Origin as cabalistically valuable",
-        "tag": "SYMBOLIC"
-      },
-      {
-        "rule": "vowel points have no numerical value; Aleph/Vav/Yod sometimes substituted for A/U-O/I; doubled consonant counted once in Hebrew spelling but may count twice letter-by-letter (ambiguity preserved)",
-        "tag": "COMPUTATIONAL"
-      }
-    ],
-    "gematria_examples_short_values": [
-      {
-        "value": 13,
-        "pair": "Ahbah (love) / Achad (unity)"
-      },
-      {
-        "value": 26,
-        "pair": "YHVH; also English 'God' at A=1..Z=26"
-      },
-      {
-        "value": 74,
-        "pair": "English 'Jesus' / 'Messiah' at A=1..Z=26 (Godwin's cautionary example)"
-      },
-      {
-        "value": 418,
-        "pair": "several Crowley-linked names (Heru-Ra-Ha etc.)"
-      },
-      {
-        "value": 777,
-        "pair": "achath ruach Elohim chayyim / Olam ha-Qlippoth"
-      },
-      {
-        "value": 913,
-        "pair": "Bereshith / 'in the law it was made' phrase"
-      },
-      {
-        "value": 1190,
-        "pair": "Seraphim / Seirim"
-      }
-    ],
-    "magic_square_numbers": [
-      {
-        "planet": "Saturn",
-        "order": 3,
-        "cells": 9,
-        "line_sum": 15,
-        "total": 45
-      },
-      {
-        "planet": "Jupiter",
-        "order": 4,
-        "cells": 16,
-        "line_sum": 34,
-        "total": 136
-      },
-      {
-        "planet": "Mars",
-        "order": 5,
-        "cells": 25,
-        "line_sum": 65,
-        "total": 325
-      },
-      {
-        "planet": "Sun",
-        "order": 6,
-        "cells": 36,
-        "line_sum": 111,
-        "total": 666
-      },
-      {
-        "planet": "Venus",
-        "order": 7,
-        "cells": 49,
-        "line_sum": 175,
-        "total": 1225
-      },
-      {
-        "planet": "Mercury",
-        "order": 8,
-        "cells": 64,
-        "line_sum": 260,
-        "total": 2080
-      },
-      {
-        "planet": "Moon",
-        "order": 9,
-        "cells": 81,
-        "line_sum": 369,
-        "total": 3321
-      }
-    ],
-    "talisman_schema": {
-      "tag": "RITUAL",
-      "fields": [
-        "sephirah/planet by purpose",
-        "God-name",
-        "archangel",
-        "angelic choir",
-        "planetary sphere name",
-        "spirit + intelligence of sphere",
-        "Hebrew inscription",
-        "appropriate metal (e.g. copper-Venus, gold-Sun, tin-Jupiter)",
-        "personal name enumerated to a harmonious (not disharmonious) number",
-        "magic-square numbers"
-      ]
-    },
-    "correspondence_provenance": {
-      "tag": "HISTORICAL",
-      "scheme": "Golden Dawn + Crowley additions (Regardie Golden Dawn; Crowley Liber 777)",
-      "conflict_rule": "Crowley vs Regardie Hebrew spellings: Godwin chose Crowley, noted Regardie variant; 72 Shem ha-Mephorash spellings verifiable from Exodus; 36 decanate angels only in Crowley/Regardie and they disagree",
-      "zodiac_start_rival": "GD/Goetia/Shem attributions start 0 Leo (Regulus) vs conventional 0 Aries; Aurum Solis Goetia attributions differ, Shem same as GD"
-    },
-    "appendix_B_decanates": {
-      "tag": "SYMBOLIC",
-      "schema": "36 decanates (12 signs x 3 x 10 degrees); columns: sign/decanate, GD ruling planet, traditional ruling planet, tarot card; outer-planet alternates flagged (Uranus/Pluto/Neptune). OCR column order is scrambled in md; do not ingest row values without PDF figure/table check."
-    }
-  },
-  "zohar": {
-    "pritzker_volumes": [
-      {
-        "volume": 1,
-        "coverage": "Genesis",
-        "translator": "Daniel C. Matt",
-        "toc_entries": 20,
-        "contents": [
-          "Haqdamat Sefer ha-Zohar",
-          "Be-Reshit",
-          "Noah"
-        ]
-      },
-      {
-        "volume": 2,
-        "coverage": "Genesis",
-        "translator": "Daniel C. Matt",
-        "toc_entries": 17,
-        "contents": [
-          "Lekh Lekha",
-          "Va-Yera",
-          "Hayyei Sarah",
-          "Toledot",
-          "Va-Yetse"
-        ]
-      },
-      {
-        "volume": 3,
-        "coverage": "Genesis",
-        "translator": "Daniel C. Matt",
-        "toc_entries": 18,
-        "contents": [
-          "Va-Yishlah",
-          "Va-Yeshev",
-          "Mi-Qets",
-          "Va-Yiggash",
-          "Va-Yhi"
-        ]
-      },
-      {
-        "volume": 4,
-        "coverage": "Exodus (title page generic in TOC)",
-        "translator": "Daniel C. Matt",
-        "toc_entries": 18,
-        "contents": [
-          "Shemot",
-          "Va-Era",
-          "Bo",
-          "Be-Shallah",
-          "Yitro"
-        ]
-      },
-      {
-        "volume": 5,
-        "coverage": "Exodus",
-        "translator": "Daniel C. Matt",
-        "toc_entries": 17,
-        "contents": [
-          "Mishpatim",
-          "Sava de-Mishpatim",
-          "Terumah",
-          "Sifra di-Tsni'uta"
-        ]
-      },
-      {
-        "volume": 6,
-        "coverage": "Exodus",
-        "translator": "Daniel C. Matt",
-        "toc_entries": 17,
-        "contents": [
-          "Tetsavveh",
-          "Ki Tissa",
-          "Va-Yaqhel",
-          "Pequdei"
-        ]
-      },
-      {
-        "volume": 7,
-        "coverage": "Leviticus",
-        "translator": "Daniel C. Matt",
-        "toc_entries": 19,
-        "contents": [
-          "Va-Yiqra",
-          "Tsav",
-          "Shemini",
-          "Tazri'a",
-          "Metsora",
-          "Aharei Mot"
-        ]
-      },
-      {
-        "volume": 8,
-        "coverage": "Leviticus-Numbers",
-        "translator": "Daniel C. Matt",
-        "toc_entries": 22,
-        "contents": [
-          "Emor",
-          "Qedoshim",
-          "Be-Har",
-          "Be-Huqqotai",
-          "Be-Midbar",
-          "Naso",
-          "Idra Rabba",
-          "Be-Ha'alotekha"
-        ]
-      },
-      {
-        "volume": 9,
-        "coverage": "Numbers-Deuteronomy",
-        "translator": "Daniel C. Matt",
-        "toc_entries": 27,
-        "contents": [
-          "Shelah Lekha",
-          "Rav Metivta",
-          "Qorah",
-          "Huqqat",
-          "Balaq",
-          "Yanuqa",
-          "Pinehas",
-          "Va-Ethannan",
-          "Va-Yelekh",
-          "Ha'azinu",
-          "Idra Zuta"
-        ]
-      },
-      {
-        "volume": 10,
-        "coverage": "Midrash ha-Ne'lam",
-        "translator": "Nathan Wolski",
-        "toc_entries": 25,
-        "contents": [
-          "Be-Reshit",
-          "Noah",
-          "Lekh Lekha",
-          "Va-Yera",
-          "Hayyei Sarah",
-          "Toledot",
-          "Va-Yetse",
-          "Shemot",
-          "Ki Tetse",
-          "Addenda 1-3"
-        ]
-      },
-      {
-        "volume": 11,
-        "coverage": "Midrash ha-Ne'lam and Zoharic Compositions",
-        "translator": "Joel Hecker",
-        "toc_entries": 22,
-        "contents": [
-          "Midrash ha-Ne'lam al Shir ha-Shirim",
-          "Midrash ha-Ne'lam al Rut",
-          "Midrash ha-Ne'lam al Eikhah",
-          "Zohar al Shir ha-Shirim",
-          "Matnitin",
-          "Tosefta",
-          "Sitrei Torah"
-        ]
-      },
-      {
-        "volume": 12,
-        "coverage": "Zoharic Compositions",
-        "translator": "Nathan Wolski",
-        "toc_entries": 23,
-        "contents": [
-          "Heikhalot Be-Reshit",
-          "Heikhalot Pequdei",
-          "Piqqudin",
-          "Raza de-Razin",
-          "Sitrei Otiyyot (Secrets of Letters)",
-          "Qav ha-Middah",
-          "Merkevet Yehezqel",
-          "Zohar al ha-Parashot",
-          "Passages (Mis)Labeled as Tosefta"
-        ]
-      }
-    ],
-    "common_volume_apparatus": [
-      "Contents",
-      "Diagram of the Ten Sefirot",
-      "Preface (vol 1: Foreword + Translator's Introduction + Arthur Green Introduction; vol 2 TOC lists no Preface)",
-      "Abbreviations",
-      "Transliteration of Hebrew and Aramaic",
-      "Glossary",
-      "Bibliography",
-      "Index of Sources"
-    ],
-    "matt_enlightenment_structure": {
-      "anthology_sections": [
-        "Preface",
-        "Foreword",
-        "Introduction",
-        "The Ten Sefirot (chart, book p.35)",
-        "How To Look at Torah",
-        "Zohar on Genesis (Creation of Elohim; Hidden Light; Adam's Sin; Male and Female; After the Flood; Abram Soul-Breath; Abram's Descent; Openings; Offering; Binding; Jacob's Journey; Joseph's Dream; Seduction Above and Below; Jacob's Garment of Days)",
-        "Zohar on Exodus (Birth of Moses; Blazing Bush; Father-in-Law; Colors and Enlightenment; Pharaoh/Israel/God; Manna; Is There Anyone Like Moses; All Israel Saw the Letters; Old Man and Beautiful Maiden; Gift of Dwelling; Secret of Sabbath; Golden Calf)",
-        "Zohar on Leviticus/Numbers/Deuteronomy (Qorban/Olah; Guests in Sukkah; God/Israel/Shekhinah; Threshing Secrets; Child; Miracles; Wedding)",
-        "Notes",
-        "Appendix",
-        "Glossary",
-        "Bibliography",
-        "Index to Zohar Passages",
-        "Indexes"
-      ],
-      "tag": "HISTORICAL"
-    },
-    "sefirot_schema_matt": {
-      "tag": "SYMBOLIC",
-      "note": "Chart OCR (book p.35) is partially scrambled; only clearly-attached colors recorded, rest flagged uncertain. Do not present as a complete Zohar color table.",
-      "rows": [
-        {
-          "sefirah": "Keter",
-          "english": "Crown",
-          "aliases": [
-            "Will",
-            "Ayin/Nothingness"
-          ],
-          "color": null
-        },
-        {
-          "sefirah": "Hokhmah",
-          "english": "Wisdom",
-          "aliases": [
-            "Point",
-            "Beginning"
-          ],
-          "color": null
-        },
-        {
-          "sefirah": "Binah",
-          "english": "Understanding",
-          "aliases": [
-            "Womb",
-            "Divine Mother",
-            "Palace",
-            "Teshuvah/Return",
-            "Who"
-          ],
-          "color": null
-        },
-        {
-          "sefirah": "Hesed",
-          "english": "Love",
-          "aliases": [
-            "Gedullah/Greatness",
-            "Grace",
-            "Right Arm",
-            "Abraham"
-          ],
-          "color": "white"
-        },
-        {
-          "sefirah": "Gevurah",
-          "english": "Power",
-          "aliases": [
-            "Din/Judgment",
-            "Rigor",
-            "Left Arm",
-            "Isaac"
-          ],
-          "color": "red"
-        },
-        {
-          "sefirah": "Tif'eret",
-          "english": "Beauty",
-          "aliases": [
-            "Rahamim/Compassion",
-            "Harmony",
-            "King",
-            "Heaven/Sun",
-            "Jacob/Moses",
-            "Blessed Holy One",
-            "trunk of sefirotic body"
-          ],
-          "color": "green, purple"
-        },
-        {
-          "sefirah": "Nezah",
-          "english": "Endurance",
-          "aliases": [
-            "Prophecy",
-            "Right Leg",
-            "Moses"
-          ],
-          "color": null
-        },
-        {
-          "sefirah": "Hod",
-          "english": "Majesty",
-          "aliases": [
-            "Prophecy",
-            "Left Leg",
-            "Aaron"
-          ],
-          "color": null
-        },
-        {
-          "sefirah": "Yesod",
-          "english": "Foundation",
-          "aliases": [
-            "Covenant",
-            "Zaddiq/Righteous One",
-            "Joseph",
-            "axis mundi"
-          ],
-          "color": null
-        },
-        {
-          "sefirah": "Malkhut",
-          "english": "Kingdom",
-          "aliases": [
-            "Shekhinah/Presence",
-            "Earth/Moon",
-            "Matronita",
-            "Mirror",
-            "Rose",
-            "Throne of Glory",
-            "Justice",
-            "Garden of Eden",
-            "Holy Apple Orchard",
-            "King David",
-            "Community of Israel"
-          ],
-          "color": "blue, black (chart OCR also shows green nearby; attachment uncertain)"
-        }
-      ],
-      "groupings": [
-        "three triads + Shekhinah including all",
-        "head (Keter/Hokhmah/Binah) / arms (Hesed/Gevurah) / trunk (Tif'eret) / legs (Nezah/Hod) / Yesod / Malkhut",
-        "right=compassion, left=judgment, center=balance",
-        "Ein Sof (Infinite) -> sefirot emanation -> creation; reverse = ladder of ascent"
-      ]
-    },
-    "color_schemas": [
-      {
-        "name": "Creation spark (Matt anthology, Zohar on Genesis)",
-        "tag": "SYMBOLIC",
-        "schema": "formless cluster: not white, not black, not red, not green, no color; band/spark yields radiant colors below"
-      },
-      {
-        "name": "Colors and Enlightenment (book pp.107-110)",
-        "tag": "SYMBOLIC",
-        "schema": "revealed colors (El Shaddai, cosmic prism; Patriarchs) vs hidden/glowing colors (YHVH; Moses only); four lights: shining / glowing / purple absorbing all lights / non-shining that draws others in; three colors in the eye overshadowed by non-shining light; closed-eye/rolled-eyeball vision technique [RITUAL]"
-      },
-      {
-        "name": "Shema three colors (Intro, citing Zohar 2:43b)",
-        "tag": "SYMBOLIC",
-        "schema": "three names = middle triad of sefirot = three colors, yet one"
-      },
-      {
-        "name": "Garment/body/soul (How To Look at Torah)",
-        "tag": "SYMBOLIC",
-        "schema": "4 layers: garment (story/heavens) -> body (commandments/Community of Israel) -> soul (Beauty of Israel) -> soul of soul (Holy Ancient One)"
-      }
-    ],
-    "letter_symbolism_structural": {
-      "tag": "HISTORICAL",
-      "note": "Sitrei Otiyyot (Secrets of Letters) is in Pritzker vol 12; Matt anthology has 'All of Israel Saw the Letters' (Exodus section). Structural inventory only this cycle; letter-by-letter schemas not extracted from copyrighted translation prose."
-    },
-    "copyright_note": "Pritzker and Matt translations are modern copyrighted translations; underlying Zohar is medieval, but no translation prose is copied here. Diagram of the Ten Sefirot appears in every Pritzker volume (image; not extracted)."
-  },
-  "fulcanelli_waite": {
-    "fulcanelli_structure": {
-      "books": 2,
-      "book_one_chapters": [
-        "History and Monument",
-        "Middle Ages and Renaissance",
-        "Medieval Alchemy",
-        "The Legendary Laboratory",
-        "Chemistry and Philosophy",
-        "Hermetic Cabala",
-        "Alchemy and Spagyrics"
-      ],
-      "book_two_units": [
-        "Salamander of Lisieux I-VII",
-        "Alchemical Myth of Adam and Eve",
-        "Louis d'Estissac I-VI (incl. Man of the Woods)",
-        "Castle of Dampierre I-XII (motto-by-motto)",
-        "Bodyguards of Francis II I-VII",
-        "Sundial of Holyrood Palace",
-        "Paradox of Unlimited Progress of Science",
-        "Reign of Man",
-        "Flood",
-        "Atlantis",
-        "Conflagration",
-        "Golden Age"
-      ],
-      "appendices": [
-        "Preface to First Edition"
-      ],
-      "illustrations_stated": 39,
-      "tag": "HISTORICAL"
-    },
-    "fulcanelli_motif_counts_computational": {
-      "tag": "COMPUTATIONAL",
-      "note": "OCR word counts, whole text; frequency != importance",
-      "counts": {
-        "mercury": 372,
-        "gold": 258,
-        "sulphur": 191,
-        "sun": 111,
-        "cross": 83,
-        "red": 80,
-        "salt": 79,
-        "white": 77,
-        "silver": 76,
-        "green": 74,
-        "dragon": 70,
-        "black": 65,
-        "iron": 61,
-        "star": 49,
-        "moon": 48,
-        "philosophical mercury (phrase)": 44,
-        "lead": 40,
-        "rose": 38,
-        "salamander": 33,
-        "vessel": 32,
-        "copper": 32,
-        "yellow": 28,
-        "serpent": 25,
-        "phoenix": 20,
-        "egg": 18,
-        "sulfur": 17,
-        "crow": 16,
-        "shell": 16,
-        "furnace": 13,
-        "hermetic cabala (phrase)": 13,
-        "athanor": 9,
-        "blue": 8,
-        "purple": 8,
-        "tin": 8,
-        "green lion (phrase)": 7,
-        "blackness": 7,
-        "violet": 6,
-        "phonetic cabala (phrase)": 6,
-        "scallop": 4,
-        "swan": 4,
-        "redness": 3,
-        "raven": 2,
-        "red lion (phrase)": 1,
-        "nigredo/albedo/rubedo/citrinitas": 0
-      }
-    },
-    "fulcanelli_schemas": [
-      {
-        "name": "phonetic/hermetic cabala",
-        "tag": "SPECULATIVE",
-        "schema": "wordplay/phonetic decoding of names, mottoes, and monument imagery as alchemical instruction; Dampierre chapters proceed motto-by-motto (Latin/French/Spanish motto inventory in text)"
-      },
-      {
-        "name": "monument-as-text",
-        "tag": "SYMBOLIC",
-        "schema": "Gothic buildings, castles, sundials, and heraldry read as pictorial alchemical programs; site units: Lisieux, Estissac/Thiers, Dampierre, Holyrood"
-      },
-      {
-        "name": "color language without Latin stage names",
-        "tag": "SYMBOLIC",
-        "schema": "black/white/red/green color terms frequent; nigredo/albedo/rubedo/citrinitas absent (0 hits) in this translation OCR - do not attribute that terminology to Fulcanelli here"
-      }
-    ],
-    "waite_pictorial_symbols": {
-      "tag": "SYMBOLIC",
-      "note": "Short essay; plates absent from md, descriptions only. Waite explicitly presents pictures as curious specimens, not deep decoding; distinguishes spiritual vs physical alchemy, warns no unerring criterion yet exists.",
-      "motif_inventory": [
-        "Maier laboratory (Golden Tripod: Basil Valentine, Norton, Cremer + zelator tending graduated fire)",
-        "tria prima: philosophical Mercury/Sulphur/Salt (not common substances)",
-        "Twelve Keys / twelve doors to Stone",
-        "crowned philosophical Mercury: caduceus in each hand, shoulder wings (volatilized) + foot wings (fixed), Sun/Moon behind, Bird of Hermes, crowned serpent",
-        "Saturn as chief key / philosophical lead; King = stone in rubefaction (redness)",
-        "Lambspring putrefaction: knight destroys dragon (mystical death)",
-        "body-soul-spirit union: two fishes in sea (=body); stag + unicorn (spirit) in forest (=body); lion + lioness (spirit/soul)",
-        "soul/spirit on mountain of initiation (India; mountain in the vessel)",
-        "reunion by devouring; reborn body; father/son on one throne, spirit between in crimson robe (triadic union)"
-      ],
-      "planetary_banner_table": [
-        {
-          "planet": "King (Stone)",
-          "office": "King in rubefaction",
-          "banner": "crimson",
-          "figure": "Charity",
-          "figure_garments": "green",
-          "bearer": null
-        },
-        {
-          "planet": "Saturn",
-          "office": "Prefect of household",
-          "banner": "black",
-          "figure": "Faith",
-          "figure_garments": "yellow and red",
-          "bearer": "Astronomy"
-        },
-        {
-          "planet": "Jupiter",
-          "office": "Grand Marshal",
-          "banner": "grey",
-          "figure": "Hope",
-          "figure_garments": "party-coloured",
-          "bearer": "Rhetoric"
-        },
-        {
-          "planet": "Mars",
-          "office": "head of military affairs",
-          "banner": "crimson",
-          "figure": "Courage",
-          "figure_garments": "crimson cloak",
-          "bearer": "Geometry"
-        },
-        {
-          "planet": "Mercury",
-          "office": "Chancellor",
-          "banner": "rainbow",
-          "figure": "Temperance",
-          "figure_garments": "many-coloured",
-          "bearer": "Arithmetic"
-        },
-        {
-          "planet": "Sun",
-          "office": "Vice-Regent",
-          "banner": "yellow",
-          "figure": "Justice",
-          "figure_garments": "golden robe",
-          "bearer": "Grammar"
-        },
-        {
-          "planet": "Moon",
-          "office": "Queen in widowhood (office unnamed)",
-          "banner": "resplendent silver",
-          "figure": "Prudence",
-          "figure_garments": "sky-blue",
-          "bearer": "Dialectic"
-        },
-        {
-          "planet": "Venus",
-          "office": "Spouse of the King",
-          "banner": "none apart from King",
-          "figure": null,
-          "figure_garments": "gorgeous magnificence",
-          "bearer": null
-        }
-      ]
-    },
-    "waite_pictorial_key": {
-      "tag": "HISTORICAL",
-      "parts": 3,
-      "sections_detected": [
-        "1.1 Veil and its Symbols",
-        "1.2 Class I Trumps Major",
-        "1.3 Class II Four Suits",
-        "1.4 Tarot in History",
-        "2.1 Doctrine Behind the Veil",
-        "2.3 Conclusion as to Greater Keys",
-        "3.1 Greater vs Lesser Arcana",
-        "3.3 Greater Arcana divinatory meanings",
-        "3.4 Additional Lesser Arcana meanings",
-        "3.5 Recurrence of Cards",
-        "3.6 Art of Tarot Divination",
-        "3.7 Ancient Celtic Method",
-        "3.8 Alternative Method",
-        "3.9 Thirty-Five Cards"
-      ],
-      "note": "2.2/3.2 headings not matched by regex in this md; structure only, card meanings not re-extracted (tarot cluster E already mined)."
-    }
-  },
-  "blockers_and_gaps": [
-    "Godwin entry census is OCR-limited: spaced-letter OCR and Hebrew glyph corruption prevent a clean headword count; em-dash proxy + strict regex lower bound reported instead. Hebrew spellings in md are unreliable - never ingest them as data.",
-    "Godwin Appendix B decanate table column order scrambled in md; row values need PDF table check before ingestion.",
-    "Zohar Pritzker: structural TOC inventory only by design; Diagram of Ten Sefirot is an image in each volume, not extracted; Sitrei Otiyyot letter schemas not mined from copyrighted translation.",
-    "Matt Ten Sefirot chart OCR partially scrambled; only clearly attached colors recorded.",
-    "Fulcanelli: OCR text layer exists and was used for structure/counts; 39 plates not image-mined; translation copyright - no prose copied.",
-    "Waite Pictorial Symbols plates absent from md; motif inventory from Waite's descriptions only."
+  "veils": [
+   "Ain (Nothing)",
+   "Ain-Soph (Infinity)",
+   "Ain-Soph Aur (Limitless Light)"
   ],
-  "tool_implications": [
-    "Gematria Cloth: letter-value table + finals toggle (standard vs large-final) + prefix adder (+2/+5/+6/+20/+30/+40/+300) + 5 rival English methods side by side; value -> tie-count / fold-count / dye-zone mapping with no digit-reduction by default [COMPUTATIONAL].",
-    "Path Layouts: GD vs Yetzirah/Luria vs Achad-reversed vs Zain rival path attributions as switchable Tree geometries (horizontal/vertical/diagonal letter classes in Luria) for altar-cloth/lamen layouts; never collapse schemes.",
-    "Sefirot Color Layouts: Matt chart colors (Hesed white, Gevurah red, Tif'eret green/purple, Malkhut blue/black uncertain) + Zohar revealed-vs-hidden color schema (prism band over dark ground; purple absorbing light) as dye-gradient presets, tagged [SYMBOLIC] and rival to GD color scales from cluster A/H.",
-    "Planetary Banner Palette: Waite 7-banner table (banner + figure garment + bearer art) as a ready textile banner/pennant color schema.",
-    "Magic-Square Cloth: 7 planetary orders (3-9) with line sums/totals as grid-tie templates (kamea already in app; Godwin totals cross-check).",
-    "Motif Library: Fulcanelli/Waite motif inventories (dragon, salamander, green lion, crowned Mercury, stag/unicorn, fishes, mountain-in-vessel) as stencil/template subjects; Fulcanelli motto-by-motto Dampierre structure as a caption/motto band generator schema [SPECULATIVE decoding, tag it].",
-    "Garment Layers: Zohar garment/body/soul/soul-of-soul 4-layer schema maps directly to layered dye/resist passes."
-  ]
+  "veils_crowley_numbering": [
+   "0",
+   "00",
+   "000"
+  ],
+  "four_worlds": [
+   {
+    "name": "Atziluth",
+    "english": "Nobility/archetypes",
+    "sephirah_association": "God-names"
+   },
+   {
+    "name": "Briah",
+    "english": "Creation",
+    "sephirah_association": "archangels"
+   },
+   {
+    "name": "Yetzirah",
+    "english": "Formation",
+    "sephirah_association": "angelic choirs"
+   },
+   {
+    "name": "Assiah",
+    "english": "Action",
+    "sephirah_association": "physical/celestial spheres"
+   }
+  ],
+  "hebrew_alphabet": [
+   {
+    "letter": "Aleph",
+    "correspondence_gd": "Air",
+    "value": 1,
+    "final_value": null,
+    "class": "mother"
+   },
+   {
+    "letter": "Beth",
+    "correspondence_gd": "Mercury",
+    "value": 2,
+    "final_value": null,
+    "class": "double"
+   },
+   {
+    "letter": "Gimel",
+    "correspondence_gd": "Moon",
+    "value": 3,
+    "final_value": null,
+    "class": "double"
+   },
+   {
+    "letter": "Daleth",
+    "correspondence_gd": "Venus",
+    "value": 4,
+    "final_value": null,
+    "class": "double"
+   },
+   {
+    "letter": "Heh",
+    "correspondence_gd": "Aries",
+    "value": 5,
+    "final_value": null,
+    "class": "single"
+   },
+   {
+    "letter": "Vav",
+    "correspondence_gd": "Taurus",
+    "value": 6,
+    "final_value": null,
+    "class": "single"
+   },
+   {
+    "letter": "Zayin",
+    "correspondence_gd": "Gemini",
+    "value": 7,
+    "final_value": null,
+    "class": "single"
+   },
+   {
+    "letter": "Cheth",
+    "correspondence_gd": "Cancer",
+    "value": 8,
+    "final_value": null,
+    "class": "single"
+   },
+   {
+    "letter": "Teth",
+    "correspondence_gd": "Leo",
+    "value": 9,
+    "final_value": null,
+    "class": "single"
+   },
+   {
+    "letter": "Yod",
+    "correspondence_gd": "Virgo",
+    "value": 10,
+    "final_value": null,
+    "class": "single"
+   },
+   {
+    "letter": "Kaph",
+    "correspondence_gd": "Jupiter",
+    "value": 20,
+    "final_value": 500,
+    "class": "double"
+   },
+   {
+    "letter": "Lamed",
+    "correspondence_gd": "Libra",
+    "value": 30,
+    "final_value": null,
+    "class": "single"
+   },
+   {
+    "letter": "Mem",
+    "correspondence_gd": "Water",
+    "value": 40,
+    "final_value": 600,
+    "class": "mother"
+   },
+   {
+    "letter": "Nun",
+    "correspondence_gd": "Scorpio",
+    "value": 50,
+    "final_value": 700,
+    "class": "single"
+   },
+   {
+    "letter": "Samekh",
+    "correspondence_gd": "Sagittarius",
+    "value": 60,
+    "final_value": null,
+    "class": "single"
+   },
+   {
+    "letter": "Ayin",
+    "correspondence_gd": "Capricorn",
+    "value": 70,
+    "final_value": null,
+    "class": "single"
+   },
+   {
+    "letter": "Peh",
+    "correspondence_gd": "Mars",
+    "value": 80,
+    "final_value": 800,
+    "class": "double"
+   },
+   {
+    "letter": "Tzaddi",
+    "correspondence_gd": "Aquarius",
+    "value": 90,
+    "final_value": 900,
+    "class": "single"
+   },
+   {
+    "letter": "Qoph",
+    "correspondence_gd": "Pisces",
+    "value": 100,
+    "final_value": null,
+    "class": "single"
+   },
+   {
+    "letter": "Resh",
+    "correspondence_gd": "Sun",
+    "value": 200,
+    "final_value": null,
+    "class": "double"
+   },
+   {
+    "letter": "Shin",
+    "correspondence_gd": "Fire",
+    "value": 300,
+    "final_value": null,
+    "class": "mother"
+   },
+   {
+    "letter": "Tau",
+    "correspondence_gd": "Saturn",
+    "value": 400,
+    "final_value": null,
+    "class": "double"
+   }
+  ],
+  "letter_classes": {
+   "mother_3": [
+    "Aleph=Air",
+    "Mem=Water",
+    "Shin=Fire"
+   ],
+   "double_7_planets": [
+    "Beth",
+    "Gimel",
+    "Daleth",
+    "Kaph",
+    "Peh",
+    "Resh",
+    "Tau"
+   ],
+   "single_12_zodiac": [
+    "Heh",
+    "Vav",
+    "Zayin",
+    "Cheth",
+    "Teth",
+    "Yod",
+    "Lamed",
+    "Nun",
+    "Samekh",
+    "Ayin",
+    "Tzaddi",
+    "Qoph"
+   ]
+  },
+  "rival_path_attributions": {
+   "source": "Godwin Appendix C table, book p.660",
+   "tag": "HISTORICAL",
+   "note": "Preserve side by side; do not collapse. Yetzirah column is a later addendum, not original Sepher Yetzirah; planetary variants also exist (Beth-Moon, Gimel-Mars, Daleth-Sun, Kaph-Venus, Peh-Mercury, Resh-Saturn, Tau-Jupiter). Luria tree: mothers horizontal, doubles vertical, singles diagonal; only one path to Malkuth (from Yesod); extra paths Chokmah-Geburah and Binah-Chesed. Achad rival: letters reversed bottom-to-top (Aleph=32nd path, Tau=11th). Zain (1936) rival: tarot-keyed, ignores mother/double/single astrology. Levi tarot-letter scheme differs from GD in every point (Godwin intro).",
+   "rows": [
+    {
+     "letter": "Aleph",
+     "golden_dawn": "Air",
+     "gd_path": 11,
+     "yetzirah_luria": "Air",
+     "yetzirah_path": 19
+    },
+    {
+     "letter": "Beth",
+     "golden_dawn": "Mercury",
+     "gd_path": 12,
+     "yetzirah_luria": "Saturn",
+     "yetzirah_path": 16
+    },
+    {
+     "letter": "Gimel",
+     "golden_dawn": "Moon",
+     "gd_path": 13,
+     "yetzirah_luria": "Jupiter",
+     "yetzirah_path": 18
+    },
+    {
+     "letter": "Daleth",
+     "golden_dawn": "Venus",
+     "gd_path": 14,
+     "yetzirah_luria": "Mars",
+     "yetzirah_path": 13
+    },
+    {
+     "letter": "Heh",
+     "golden_dawn": "Aries",
+     "gd_path": 15,
+     "yetzirah_luria": "Aries",
+     "yetzirah_path": 11
+    },
+    {
+     "letter": "Vav",
+     "golden_dawn": "Taurus",
+     "gd_path": 16,
+     "yetzirah_luria": "Taurus",
+     "yetzirah_path": 12
+    },
+    {
+     "letter": "Zayin",
+     "golden_dawn": "Gemini",
+     "gd_path": 17,
+     "yetzirah_luria": "Gemini",
+     "yetzirah_path": "2-5 (Chokmah-Geburah)"
+    },
+    {
+     "letter": "Cheth",
+     "golden_dawn": "Cancer",
+     "gd_path": 18,
+     "yetzirah_luria": "Cancer",
+     "yetzirah_path": 20
+    },
+    {
+     "letter": "Teth",
+     "golden_dawn": "Leo",
+     "gd_path": 19,
+     "yetzirah_luria": "Leo",
+     "yetzirah_path": 15
+    },
+    {
+     "letter": "Yod",
+     "golden_dawn": "Virgo",
+     "gd_path": 20,
+     "yetzirah_luria": "Virgo",
+     "yetzirah_path": 24
+    },
+    {
+     "letter": "Kaph",
+     "golden_dawn": "Jupiter",
+     "gd_path": 21,
+     "yetzirah_luria": "Sun",
+     "yetzirah_path": 21
+    },
+    {
+     "letter": "Lamed",
+     "golden_dawn": "Libra",
+     "gd_path": 22,
+     "yetzirah_luria": "Libra",
+     "yetzirah_path": 30
+    },
+    {
+     "letter": "Mem",
+     "golden_dawn": "Water",
+     "gd_path": 23,
+     "yetzirah_luria": "Water",
+     "yetzirah_path": 27
+    },
+    {
+     "letter": "Nun",
+     "golden_dawn": "Scorpio",
+     "gd_path": 24,
+     "yetzirah_luria": "Scorpio",
+     "yetzirah_path": 28
+    },
+    {
+     "letter": "Samekh",
+     "golden_dawn": "Sagittarius",
+     "gd_path": 25,
+     "yetzirah_luria": "Sagittarius",
+     "yetzirah_path": 26
+    },
+    {
+     "letter": "Ayin",
+     "golden_dawn": "Capricorn",
+     "gd_path": 26,
+     "yetzirah_luria": "Capricorn",
+     "yetzirah_path": 17
+    },
+    {
+     "letter": "Peh",
+     "golden_dawn": "Mars",
+     "gd_path": 27,
+     "yetzirah_luria": "Venus",
+     "yetzirah_path": 23
+    },
+    {
+     "letter": "Tzaddi",
+     "golden_dawn": "Aquarius",
+     "gd_path": 28,
+     "yetzirah_luria": "Aquarius",
+     "yetzirah_path": 22
+    },
+    {
+     "letter": "Qoph",
+     "golden_dawn": "Pisces",
+     "gd_path": 29,
+     "yetzirah_luria": "Pisces",
+     "yetzirah_path": "3-4 (Binah-Chesed)"
+    },
+    {
+     "letter": "Resh",
+     "golden_dawn": "Sun",
+     "gd_path": 30,
+     "yetzirah_luria": "Mercury",
+     "yetzirah_path": 25
+    },
+    {
+     "letter": "Shin",
+     "golden_dawn": "Fire",
+     "gd_path": 31,
+     "yetzirah_luria": "Fire",
+     "yetzirah_path": 14
+    },
+    {
+     "letter": "Tau",
+     "golden_dawn": "Saturn",
+     "gd_path": 32,
+     "yetzirah_luria": "Moon",
+     "yetzirah_path": 32
+    }
+   ]
+  },
+  "gematria_rules": [
+   {
+    "rule": "word value = sum of letter values",
+    "tag": "COMPUTATIONAL"
+   },
+   {
+    "rule": "final letters (Kaph/Mem/Nun/Peh/Tzaddi) may count large (500/600/700/800/900); Section III marks large-final counts with asterisk; Godwin notes large-final counting appears to be a late innovation",
+    "tag": "HISTORICAL"
+   },
+   {
+    "rule": "equal values = related, not identical/synonymous",
+    "tag": "SYMBOLIC"
+   },
+   {
+    "rule": "no reduction to single digit; every number keeps its own meaning (explicitly against popular numerology)",
+    "tag": "SYMBOLIC"
+   },
+   {
+    "rule": "prefixes add: Beth +2 in/by/at/with, Heh +5 the, Vav +6 and/but, Kaph +20 as/like, Lamed +30 to/for, Mem +40 from/of, Shin +300 who/which/that/because",
+    "tag": "COMPUTATIONAL"
+   },
+   {
+    "rule": "English-name methods (Appendix A, rival, preserve all): Hebrew Phonetic, Hebrew Origin (letter-descent), Popular Numerology (digit-reduced), English Numerology Method A (A=1..Z=26), Method B (extended values, e.g. V=400 W=500 X=600 Y=700 Z=800); Godwin rates only Phonetic and Origin as cabalistically valuable",
+    "tag": "SYMBOLIC"
+   },
+   {
+    "rule": "vowel points have no numerical value; Aleph/Vav/Yod sometimes substituted for A/U-O/I; doubled consonant counted once in Hebrew spelling but may count twice letter-by-letter (ambiguity preserved)",
+    "tag": "COMPUTATIONAL"
+   }
+  ],
+  "gematria_examples_short_values": [
+   {
+    "value": 13,
+    "pair": "Ahbah (love) / Achad (unity)"
+   },
+   {
+    "value": 26,
+    "pair": "YHVH; also English 'God' at A=1..Z=26"
+   },
+   {
+    "value": 74,
+    "pair": "English 'Jesus' / 'Messiah' at A=1..Z=26 (Godwin's cautionary example)"
+   },
+   {
+    "value": 418,
+    "pair": "several Crowley-linked names (Heru-Ra-Ha etc.)"
+   },
+   {
+    "value": 777,
+    "pair": "achath ruach Elohim chayyim / Olam ha-Qlippoth"
+   },
+   {
+    "value": 913,
+    "pair": "Bereshith / 'in the law it was made' phrase"
+   },
+   {
+    "value": 1190,
+    "pair": "Seraphim / Seirim"
+   }
+  ],
+  "magic_square_numbers": [
+   {
+    "planet": "Saturn",
+    "order": 3,
+    "cells": 9,
+    "line_sum": 15,
+    "total": 45
+   },
+   {
+    "planet": "Jupiter",
+    "order": 4,
+    "cells": 16,
+    "line_sum": 34,
+    "total": 136
+   },
+   {
+    "planet": "Mars",
+    "order": 5,
+    "cells": 25,
+    "line_sum": 65,
+    "total": 325
+   },
+   {
+    "planet": "Sun",
+    "order": 6,
+    "cells": 36,
+    "line_sum": 111,
+    "total": 666
+   },
+   {
+    "planet": "Venus",
+    "order": 7,
+    "cells": 49,
+    "line_sum": 175,
+    "total": 1225
+   },
+   {
+    "planet": "Mercury",
+    "order": 8,
+    "cells": 64,
+    "line_sum": 260,
+    "total": 2080
+   },
+   {
+    "planet": "Moon",
+    "order": 9,
+    "cells": 81,
+    "line_sum": 369,
+    "total": 3321
+   }
+  ],
+  "talisman_schema": {
+   "tag": "RITUAL",
+   "fields": [
+    "sephirah/planet by purpose",
+    "God-name",
+    "archangel",
+    "angelic choir",
+    "planetary sphere name",
+    "spirit + intelligence of sphere",
+    "Hebrew inscription",
+    "appropriate metal (e.g. copper-Venus, gold-Sun, tin-Jupiter)",
+    "personal name enumerated to a harmonious (not disharmonious) number",
+    "magic-square numbers"
+   ]
+  },
+  "correspondence_provenance": {
+   "tag": "HISTORICAL",
+   "scheme": "Golden Dawn + Crowley additions (Regardie Golden Dawn; Crowley Liber 777)",
+   "conflict_rule": "Crowley vs Regardie Hebrew spellings: Godwin chose Crowley, noted Regardie variant; 72 Shem ha-Mephorash spellings verifiable from Exodus; 36 decanate angels only in Crowley/Regardie and they disagree",
+   "zodiac_start_rival": "GD/Goetia/Shem attributions start 0 Leo (Regulus) vs conventional 0 Aries; Aurum Solis Goetia attributions differ, Shem same as GD"
+  },
+  "appendix_B_decanates": {
+   "tag": "SYMBOLIC",
+   "schema": "36 decanates (12 signs x 3 x 10 degrees); columns: sign/decanate, GD ruling planet, traditional ruling planet, tarot card; outer-planet alternates flagged (Uranus/Pluto/Neptune). OCR column order is scrambled in md; do not ingest row values without PDF figure/table check."
+  }
+ },
+ "zohar": {
+  "pritzker_volumes": [
+   {
+    "volume": 1,
+    "coverage": "Genesis",
+    "translator": "Daniel C. Matt",
+    "toc_entries": 20,
+    "contents": [
+     "Haqdamat Sefer ha-Zohar",
+     "Be-Reshit",
+     "Noah"
+    ]
+   },
+   {
+    "volume": 2,
+    "coverage": "Genesis",
+    "translator": "Daniel C. Matt",
+    "toc_entries": 17,
+    "contents": [
+     "Lekh Lekha",
+     "Va-Yera",
+     "Hayyei Sarah",
+     "Toledot",
+     "Va-Yetse"
+    ]
+   },
+   {
+    "volume": 3,
+    "coverage": "Genesis",
+    "translator": "Daniel C. Matt",
+    "toc_entries": 18,
+    "contents": [
+     "Va-Yishlah",
+     "Va-Yeshev",
+     "Mi-Qets",
+     "Va-Yiggash",
+     "Va-Yhi"
+    ]
+   },
+   {
+    "volume": 4,
+    "coverage": "Exodus (title page generic in TOC)",
+    "translator": "Daniel C. Matt",
+    "toc_entries": 18,
+    "contents": [
+     "Shemot",
+     "Va-Era",
+     "Bo",
+     "Be-Shallah",
+     "Yitro"
+    ]
+   },
+   {
+    "volume": 5,
+    "coverage": "Exodus",
+    "translator": "Daniel C. Matt",
+    "toc_entries": 17,
+    "contents": [
+     "Mishpatim",
+     "Sava de-Mishpatim",
+     "Terumah",
+     "Sifra di-Tsni'uta"
+    ]
+   },
+   {
+    "volume": 6,
+    "coverage": "Exodus",
+    "translator": "Daniel C. Matt",
+    "toc_entries": 17,
+    "contents": [
+     "Tetsavveh",
+     "Ki Tissa",
+     "Va-Yaqhel",
+     "Pequdei"
+    ]
+   },
+   {
+    "volume": 7,
+    "coverage": "Leviticus",
+    "translator": "Daniel C. Matt",
+    "toc_entries": 19,
+    "contents": [
+     "Va-Yiqra",
+     "Tsav",
+     "Shemini",
+     "Tazri'a",
+     "Metsora",
+     "Aharei Mot"
+    ]
+   },
+   {
+    "volume": 8,
+    "coverage": "Leviticus-Numbers",
+    "translator": "Daniel C. Matt",
+    "toc_entries": 22,
+    "contents": [
+     "Emor",
+     "Qedoshim",
+     "Be-Har",
+     "Be-Huqqotai",
+     "Be-Midbar",
+     "Naso",
+     "Idra Rabba",
+     "Be-Ha'alotekha"
+    ]
+   },
+   {
+    "volume": 9,
+    "coverage": "Numbers-Deuteronomy",
+    "translator": "Daniel C. Matt",
+    "toc_entries": 27,
+    "contents": [
+     "Shelah Lekha",
+     "Rav Metivta",
+     "Qorah",
+     "Huqqat",
+     "Balaq",
+     "Yanuqa",
+     "Pinehas",
+     "Va-Ethannan",
+     "Va-Yelekh",
+     "Ha'azinu",
+     "Idra Zuta"
+    ]
+   },
+   {
+    "volume": 10,
+    "coverage": "Midrash ha-Ne'lam",
+    "translator": "Nathan Wolski",
+    "toc_entries": 25,
+    "contents": [
+     "Be-Reshit",
+     "Noah",
+     "Lekh Lekha",
+     "Va-Yera",
+     "Hayyei Sarah",
+     "Toledot",
+     "Va-Yetse",
+     "Shemot",
+     "Ki Tetse",
+     "Addenda 1-3"
+    ]
+   },
+   {
+    "volume": 11,
+    "coverage": "Midrash ha-Ne'lam and Zoharic Compositions",
+    "translator": "Joel Hecker",
+    "toc_entries": 22,
+    "contents": [
+     "Midrash ha-Ne'lam al Shir ha-Shirim",
+     "Midrash ha-Ne'lam al Rut",
+     "Midrash ha-Ne'lam al Eikhah",
+     "Zohar al Shir ha-Shirim",
+     "Matnitin",
+     "Tosefta",
+     "Sitrei Torah"
+    ]
+   },
+   {
+    "volume": 12,
+    "coverage": "Zoharic Compositions",
+    "translator": "Nathan Wolski",
+    "toc_entries": 23,
+    "contents": [
+     "Heikhalot Be-Reshit",
+     "Heikhalot Pequdei",
+     "Piqqudin",
+     "Raza de-Razin",
+     "Sitrei Otiyyot (Secrets of Letters)",
+     "Qav ha-Middah",
+     "Merkevet Yehezqel",
+     "Zohar al ha-Parashot",
+     "Passages (Mis)Labeled as Tosefta"
+    ]
+   }
+  ],
+  "common_volume_apparatus": [
+   "Contents",
+   "Diagram of the Ten Sefirot",
+   "Preface (vol 1: Foreword + Translator's Introduction + Arthur Green Introduction; vol 2 TOC lists no Preface)",
+   "Abbreviations",
+   "Transliteration of Hebrew and Aramaic",
+   "Glossary",
+   "Bibliography",
+   "Index of Sources"
+  ],
+  "matt_enlightenment_structure": {
+   "anthology_sections": [
+    "Preface",
+    "Foreword",
+    "Introduction",
+    "The Ten Sefirot (chart, book p.35)",
+    "How To Look at Torah",
+    "Zohar on Genesis (Creation of Elohim; Hidden Light; Adam's Sin; Male and Female; After the Flood; Abram Soul-Breath; Abram's Descent; Openings; Offering; Binding; Jacob's Journey; Joseph's Dream; Seduction Above and Below; Jacob's Garment of Days)",
+    "Zohar on Exodus (Birth of Moses; Blazing Bush; Father-in-Law; Colors and Enlightenment; Pharaoh/Israel/God; Manna; Is There Anyone Like Moses; All Israel Saw the Letters; Old Man and Beautiful Maiden; Gift of Dwelling; Secret of Sabbath; Golden Calf)",
+    "Zohar on Leviticus/Numbers/Deuteronomy (Qorban/Olah; Guests in Sukkah; God/Israel/Shekhinah; Threshing Secrets; Child; Miracles; Wedding)",
+    "Notes",
+    "Appendix",
+    "Glossary",
+    "Bibliography",
+    "Index to Zohar Passages",
+    "Indexes"
+   ],
+   "tag": "HISTORICAL"
+  },
+  "sefirot_schema_matt": {
+   "tag": "SYMBOLIC",
+   "note": "Chart OCR (book p.35) is partially scrambled; only clearly-attached colors recorded, rest flagged uncertain. Do not present as a complete Zohar color table.",
+   "rows": [
+    {
+     "sefirah": "Keter",
+     "english": "Crown",
+     "aliases": [
+      "Will",
+      "Ayin/Nothingness"
+     ],
+     "color": null
+    },
+    {
+     "sefirah": "Hokhmah",
+     "english": "Wisdom",
+     "aliases": [
+      "Point",
+      "Beginning"
+     ],
+     "color": null
+    },
+    {
+     "sefirah": "Binah",
+     "english": "Understanding",
+     "aliases": [
+      "Womb",
+      "Divine Mother",
+      "Palace",
+      "Teshuvah/Return",
+      "Who"
+     ],
+     "color": null
+    },
+    {
+     "sefirah": "Hesed",
+     "english": "Love",
+     "aliases": [
+      "Gedullah/Greatness",
+      "Grace",
+      "Right Arm",
+      "Abraham"
+     ],
+     "color": "white"
+    },
+    {
+     "sefirah": "Gevurah",
+     "english": "Power",
+     "aliases": [
+      "Din/Judgment",
+      "Rigor",
+      "Left Arm",
+      "Isaac"
+     ],
+     "color": "red"
+    },
+    {
+     "sefirah": "Tif'eret",
+     "english": "Beauty",
+     "aliases": [
+      "Rahamim/Compassion",
+      "Harmony",
+      "King",
+      "Heaven/Sun",
+      "Jacob/Moses",
+      "Blessed Holy One",
+      "trunk of sefirotic body"
+     ],
+     "color": "green, purple"
+    },
+    {
+     "sefirah": "Nezah",
+     "english": "Endurance",
+     "aliases": [
+      "Prophecy",
+      "Right Leg",
+      "Moses"
+     ],
+     "color": null
+    },
+    {
+     "sefirah": "Hod",
+     "english": "Majesty",
+     "aliases": [
+      "Prophecy",
+      "Left Leg",
+      "Aaron"
+     ],
+     "color": null
+    },
+    {
+     "sefirah": "Yesod",
+     "english": "Foundation",
+     "aliases": [
+      "Covenant",
+      "Zaddiq/Righteous One",
+      "Joseph",
+      "axis mundi"
+     ],
+     "color": null
+    },
+    {
+     "sefirah": "Malkhut",
+     "english": "Kingdom",
+     "aliases": [
+      "Shekhinah/Presence",
+      "Earth/Moon",
+      "Matronita",
+      "Mirror",
+      "Rose",
+      "Throne of Glory",
+      "Justice",
+      "Garden of Eden",
+      "Holy Apple Orchard",
+      "King David",
+      "Community of Israel"
+     ],
+     "color": "blue, black (chart OCR also shows green nearby; attachment uncertain)"
+    }
+   ],
+   "groupings": [
+    "three triads + Shekhinah including all",
+    "head (Keter/Hokhmah/Binah) / arms (Hesed/Gevurah) / trunk (Tif'eret) / legs (Nezah/Hod) / Yesod / Malkhut",
+    "right=compassion, left=judgment, center=balance",
+    "Ein Sof (Infinite) -> sefirot emanation -> creation; reverse = ladder of ascent"
+   ]
+  },
+  "color_schemas": [
+   {
+    "name": "Creation spark (Matt anthology, Zohar on Genesis)",
+    "tag": "SYMBOLIC",
+    "schema": "formless cluster: not white, not black, not red, not green, no color; band/spark yields radiant colors below"
+   },
+   {
+    "name": "Colors and Enlightenment (book pp.107-110)",
+    "tag": "SYMBOLIC",
+    "schema": "revealed colors (El Shaddai, cosmic prism; Patriarchs) vs hidden/glowing colors (YHVH; Moses only); four lights: shining / glowing / purple absorbing all lights / non-shining that draws others in; three colors in the eye overshadowed by non-shining light; closed-eye/rolled-eyeball vision technique [RITUAL]"
+   },
+   {
+    "name": "Shema three colors (Intro, citing Zohar 2:43b)",
+    "tag": "SYMBOLIC",
+    "schema": "three names = middle triad of sefirot = three colors, yet one"
+   },
+   {
+    "name": "Garment/body/soul (How To Look at Torah)",
+    "tag": "SYMBOLIC",
+    "schema": "4 layers: garment (story/heavens) -> body (commandments/Community of Israel) -> soul (Beauty of Israel) -> soul of soul (Holy Ancient One)"
+   }
+  ],
+  "letter_symbolism_structural": {
+   "tag": "HISTORICAL",
+   "note": "Sitrei Otiyyot (Secrets of Letters) is in Pritzker vol 12; Matt anthology has 'All of Israel Saw the Letters' (Exodus section). Structural inventory only this cycle; letter-by-letter schemas not extracted from copyrighted translation prose."
+  },
+  "copyright_note": "Pritzker and Matt translations are modern copyrighted translations; underlying Zohar is medieval, but no translation prose is copied here. Diagram of the Ten Sefirot appears in every Pritzker volume (image; not extracted)."
+ },
+ "fulcanelli_waite": {
+  "fulcanelli_structure": {
+   "books": 2,
+   "book_one_chapters": [
+    "History and Monument",
+    "Middle Ages and Renaissance",
+    "Medieval Alchemy",
+    "The Legendary Laboratory",
+    "Chemistry and Philosophy",
+    "Hermetic Cabala",
+    "Alchemy and Spagyrics"
+   ],
+   "book_two_units": [
+    "Salamander of Lisieux I-VII",
+    "Alchemical Myth of Adam and Eve",
+    "Louis d'Estissac I-VI (incl. Man of the Woods)",
+    "Castle of Dampierre I-XII (motto-by-motto)",
+    "Bodyguards of Francis II I-VII",
+    "Sundial of Holyrood Palace",
+    "Paradox of Unlimited Progress of Science",
+    "Reign of Man",
+    "Flood",
+    "Atlantis",
+    "Conflagration",
+    "Golden Age"
+   ],
+   "appendices": [
+    "Preface to First Edition"
+   ],
+   "illustrations_stated": 39,
+   "tag": "HISTORICAL"
+  },
+  "fulcanelli_motif_counts_computational": {
+   "tag": "COMPUTATIONAL",
+   "note": "OCR word counts, whole text; frequency != importance",
+   "counts": {
+    "mercury": 372,
+    "gold": 258,
+    "sulphur": 191,
+    "sun": 111,
+    "cross": 83,
+    "red": 80,
+    "salt": 79,
+    "white": 77,
+    "silver": 76,
+    "green": 74,
+    "dragon": 70,
+    "black": 65,
+    "iron": 61,
+    "star": 49,
+    "moon": 48,
+    "philosophical mercury (phrase)": 44,
+    "lead": 40,
+    "rose": 38,
+    "salamander": 33,
+    "vessel": 32,
+    "copper": 32,
+    "yellow": 28,
+    "serpent": 25,
+    "phoenix": 20,
+    "egg": 18,
+    "sulfur": 17,
+    "crow": 16,
+    "shell": 16,
+    "furnace": 13,
+    "hermetic cabala (phrase)": 13,
+    "athanor": 9,
+    "blue": 8,
+    "purple": 8,
+    "tin": 8,
+    "green lion (phrase)": 7,
+    "blackness": 7,
+    "violet": 6,
+    "phonetic cabala (phrase)": 6,
+    "scallop": 4,
+    "swan": 4,
+    "redness": 3,
+    "raven": 2,
+    "red lion (phrase)": 1,
+    "nigredo/albedo/rubedo/citrinitas": 0
+   }
+  },
+  "fulcanelli_schemas": [
+   {
+    "name": "phonetic/hermetic cabala",
+    "tag": "SPECULATIVE",
+    "schema": "wordplay/phonetic decoding of names, mottoes, and monument imagery as alchemical instruction; Dampierre chapters proceed motto-by-motto (Latin/French/Spanish motto inventory in text)"
+   },
+   {
+    "name": "monument-as-text",
+    "tag": "SYMBOLIC",
+    "schema": "Gothic buildings, castles, sundials, and heraldry read as pictorial alchemical programs; site units: Lisieux, Estissac/Thiers, Dampierre, Holyrood"
+   },
+   {
+    "name": "color language without Latin stage names",
+    "tag": "SYMBOLIC",
+    "schema": "black/white/red/green color terms frequent; nigredo/albedo/rubedo/citrinitas absent (0 hits) in this translation OCR - do not attribute that terminology to Fulcanelli here"
+   }
+  ],
+  "waite_pictorial_symbols": {
+   "tag": "SYMBOLIC",
+   "note": "Short essay; plates absent from md, descriptions only. Waite explicitly presents pictures as curious specimens, not deep decoding; distinguishes spiritual vs physical alchemy, warns no unerring criterion yet exists.",
+   "motif_inventory": [
+    "Maier laboratory (Golden Tripod: Basil Valentine, Norton, Cremer + zelator tending graduated fire)",
+    "tria prima: philosophical Mercury/Sulphur/Salt (not common substances)",
+    "Twelve Keys / twelve doors to Stone",
+    "crowned philosophical Mercury: caduceus in each hand, shoulder wings (volatilized) + foot wings (fixed), Sun/Moon behind, Bird of Hermes, crowned serpent",
+    "Saturn as chief key / philosophical lead; King = stone in rubefaction (redness)",
+    "Lambspring putrefaction: knight destroys dragon (mystical death)",
+    "body-soul-spirit union: two fishes in sea (=body); stag + unicorn (spirit) in forest (=body); lion + lioness (spirit/soul)",
+    "soul/spirit on mountain of initiation (India; mountain in the vessel)",
+    "reunion by devouring; reborn body; father/son on one throne, spirit between in crimson robe (triadic union)"
+   ],
+   "planetary_banner_table": [
+    {
+     "planet": "King (Stone)",
+     "office": "King in rubefaction",
+     "banner": "crimson",
+     "figure": "Charity",
+     "figure_garments": "green",
+     "bearer": null
+    },
+    {
+     "planet": "Saturn",
+     "office": "Prefect of household",
+     "banner": "black",
+     "figure": "Faith",
+     "figure_garments": "yellow and red",
+     "bearer": "Astronomy"
+    },
+    {
+     "planet": "Jupiter",
+     "office": "Grand Marshal",
+     "banner": "grey",
+     "figure": "Hope",
+     "figure_garments": "party-coloured",
+     "bearer": "Rhetoric"
+    },
+    {
+     "planet": "Mars",
+     "office": "head of military affairs",
+     "banner": "crimson",
+     "figure": "Courage",
+     "figure_garments": "crimson cloak",
+     "bearer": "Geometry"
+    },
+    {
+     "planet": "Mercury",
+     "office": "Chancellor",
+     "banner": "rainbow",
+     "figure": "Temperance",
+     "figure_garments": "many-coloured",
+     "bearer": "Arithmetic"
+    },
+    {
+     "planet": "Sun",
+     "office": "Vice-Regent",
+     "banner": "yellow",
+     "figure": "Justice",
+     "figure_garments": "golden robe",
+     "bearer": "Grammar"
+    },
+    {
+     "planet": "Moon",
+     "office": "Queen in widowhood (office unnamed)",
+     "banner": "resplendent silver",
+     "figure": "Prudence",
+     "figure_garments": "sky-blue",
+     "bearer": "Dialectic"
+    },
+    {
+     "planet": "Venus",
+     "office": "Spouse of the King",
+     "banner": "none apart from King",
+     "figure": null,
+     "figure_garments": "gorgeous magnificence",
+     "bearer": null
+    }
+   ]
+  },
+  "waite_pictorial_key": {
+   "tag": "HISTORICAL",
+   "parts": 3,
+   "sections_detected": [
+    "1.1 Veil and its Symbols",
+    "1.2 Class I Trumps Major",
+    "1.3 Class II Four Suits",
+    "1.4 Tarot in History",
+    "2.1 Doctrine Behind the Veil",
+    "2.3 Conclusion as to Greater Keys",
+    "3.1 Greater vs Lesser Arcana",
+    "3.3 Greater Arcana divinatory meanings",
+    "3.4 Additional Lesser Arcana meanings",
+    "3.5 Recurrence of Cards",
+    "3.6 Art of Tarot Divination",
+    "3.7 Ancient Celtic Method",
+    "3.8 Alternative Method",
+    "3.9 Thirty-Five Cards"
+   ],
+   "note": "2.2/3.2 headings not matched by regex in this md; structure only, card meanings not re-extracted (tarot cluster E already mined)."
+  }
+ },
+ "blockers_and_gaps": [
+  "Godwin entry census is OCR-limited: spaced-letter OCR and Hebrew glyph corruption prevent a clean headword count; em-dash proxy + strict regex lower bound reported instead. Hebrew spellings in md are unreliable - never ingest them as data.",
+  "Godwin Appendix B decanate table column order scrambled in md; row values need PDF table check before ingestion.",
+  "Zohar Pritzker: structural TOC inventory only by design; Diagram of Ten Sefirot is an image in each volume, not extracted; Sitrei Otiyyot letter schemas not mined from copyrighted translation.",
+  "Matt Ten Sefirot chart OCR partially scrambled; only clearly attached colors recorded.",
+  "Fulcanelli: OCR text layer exists and was used for structure/counts; 39 plates not image-mined; translation copyright - no prose copied.",
+  "Waite Pictorial Symbols plates absent from md; motif inventory from Waite's descriptions only."
+ ],
+ "tool_implications": [
+  "Gematria Cloth: letter-value table + finals toggle (standard vs large-final) + prefix adder (+2/+5/+6/+20/+30/+40/+300) + 5 rival English methods side by side; value -> tie-count / fold-count / dye-zone mapping with no digit-reduction by default [COMPUTATIONAL].",
+  "Path Layouts: GD vs Yetzirah/Luria vs Achad-reversed vs Zain rival path attributions as switchable Tree geometries (horizontal/vertical/diagonal letter classes in Luria) for altar-cloth/lamen layouts; never collapse schemes.",
+  "Sefirot Color Layouts: Matt chart colors (Hesed white, Gevurah red, Tif'eret green/purple, Malkhut blue/black uncertain) + Zohar revealed-vs-hidden color schema (prism band over dark ground; purple absorbing light) as dye-gradient presets, tagged [SYMBOLIC] and rival to GD color scales from cluster A/H.",
+  "Planetary Banner Palette: Waite 7-banner table (banner + figure garment + bearer art) as a ready textile banner/pennant color schema.",
+  "Magic-Square Cloth: 7 planetary orders (3-9) with line sums/totals as grid-tie templates (kamea already in app; Godwin totals cross-check).",
+  "Motif Library: Fulcanelli/Waite motif inventories (dragon, salamander, green lion, crowned Mercury, stag/unicorn, fishes, mountain-in-vessel) as stencil/template subjects; Fulcanelli motto-by-motto Dampierre structure as a caption/motto band generator schema [SPECULATIVE decoding, tag it].",
+  "Garment Layers: Zohar garment/body/soul/soul-of-soul 4-layer schema maps directly to layered dye/resist passes."
+ ]
 }
