@@ -1,4 +1,4 @@
-# Schema — Provenance-First Correspondence Ontology v0.1.0
+# Schema — Provenance-First Correspondence Ontology v0.2.0
 
 ## Core rule
 **"Corresponds to" never means "is identical to."** Rival schemes and
@@ -16,7 +16,7 @@ silently picks a winner; no conflict is averaged away.
 | `anchor` | Page / chapter / table anchor inside that source, when known |
 | `tradition` | Tradition or scheme the claim belongs to (Agrippa, Picatrix, Golden Dawn, Chaldean faces…) |
 | `epistemic` | Epistemic category (below) — never collapsed |
-| `cluster` | Mining cluster the edge came from (A–H) |
+| `cluster` | Mining cluster the edge came from (A–Z) |
 | `variant_group` | Optional: groups rival-scheme edges about the same subject (e.g. decan rulers) |
 
 ## Conflict record (`edges.json` → `conflicts[]`)
@@ -30,7 +30,7 @@ Conflicts are first-class data, not errors. Example: Saturn's metal is
 - `HISTORICAL / PRIMARY LINEAGE` — what a cited source actually says
 - `SYMBOLIC / INTERPRETIVE` — correspondence attributions
 - `RITUAL / PRACTICE` — procedural rules from practice texts
-- `SPECULATIVE / EXPERIMENTAL` — reserved; none in v0.1.0
+- `SPECULATIVE / EXPERIMENTAL` — reserved; none in v0.2.0
 
 Parenthetical qualifiers (e.g. "Golden Dawn", "modern compilation") refine,
 never replace, the category.
@@ -41,6 +41,23 @@ Edges without anchors are marked by empty `anchor` and are candidates for
 verification before being treated as canon. OCR-derived values (e.g. 777
 Hebrew glyphs) are flagged in the mining reports and should be visually
 verified against the PDF before downstream reliance.
+
+## Merge criteria (v0.2.0, clusters I–Z)
+`tools/merge_clusters.py` merges the cluster extractions in
+`dataset/clusters/` into `edges.json`. A field becomes an edge only when
+it is a typed attribution (subject–relation–object) with a short scalar
+object and captured source provenance. Kept as cluster data, not edges:
+keyword-mention lists, procedure steps, inventories/censuses,
+counts/metadata, long prose fields, lists longer than 12 items (e.g.
+purpose→stone appendix lists, which would be a biased subset if capped),
+and positional row arrays with unlabelled columns. Exact
+(subject, relation, object, source) duplicates are dropped (126 in the
+I–Z merge); the same claim from a different source stays a separate edge.
+Mythology `associated_*_mention` edges are keyword mentions inside
+encyclopedia entries, labelled as mentions — not curated associations.
+Edges whose extraction captured no per-record source cite the cluster
+extraction file itself as immediate source, with empty anchor; treat
+those as candidates for source verification, not canon.
 
 ## Versioning
 Dataset version in `edges.json` (`version`). Edge IDs are stable within a

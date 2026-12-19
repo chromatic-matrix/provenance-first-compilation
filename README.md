@@ -1,8 +1,8 @@
 # Provenance-First Compilation
 
 ![Status](https://img.shields.io/badge/status-proof--in--progress-orange)
-![Dataset](https://img.shields.io/badge/edges-1%2C733-blue)
-![Conflicts preserved](https://img.shields.io/badge/conflicts%20preserved-13-purple)
+![Dataset](https://img.shields.io/badge/edges-9%2C726-blue)
+![Conflicts preserved](https://img.shields.io/badge/conflicts%20preserved-131-purple)
 ![Data license](https://img.shields.io/badge/data-CC--BY--SA--4.0-green)
 ![Code license](https://img.shields.io/badge/code-GPLv3-green)
 <!-- TODO Tony: replace badge placeholders / add CI badge after first push -->
@@ -36,20 +36,23 @@ This repository is the audit trail that lets you check.
 | Path | Contents |
 |---|---|
 | [`system/`](system/) | The method: architecture, JSON schemas, templates, starter kit, whitepaper draft |
-| [`dataset/`](dataset/) | 1,733-edge conflict-preserving correspondence ontology (v0.1.0, clusters A–H) + schema; `dataset/clusters/` adds clusters I–T extracted JSON + mining reports (alchemy, sound, alphabets/runes, crystals, mythology, geomancy, Lenormand, angels/demons, witchcraft, chakra/yoga — merging into edges v0.2 next) |
+| [`dataset/`](dataset/) | 9,726-edge conflict-preserving correspondence ontology (v0.2.0, clusters A–Z) + schema; `dataset/clusters/` holds the 20 cluster I–Z extraction JSONs + mining reports, including structured records that are honestly not edges |
 | [`proofs/`](proofs/) | Pre-registered proof protocols (predicted-vs-actual, blind benchmark) — designed, not yet run |
 | [`docs/lineage/`](docs/lineage/) | Ontology spec, book-mining protocol, UI Foundry/118-module summaries, sanitized mining ledger |
-| [`tools/`](tools/) | `validate_edges.py` + CI workflow enforcing the dataset contract |
+| [`tools/`](tools/) | `validate_edges.py` (dataset contract) + `merge_clusters.py` (reproducible I–Z merge) |
 | [`docs/`](docs/) | Architecture, whitepaper, starter kit (reading copies) |
 | [`licenses/`](licenses/) | GPL-3.0 full text; CC-BY-SA-4.0 note (see TODO) |
 
 ## The dataset at a glance
 
-1,733 typed edges (1,502 source-extracted + 231 combinatorial Gates pairs),
-13 explicit conflict records, epistemic tag on every edge, 632 page/chapter
-anchors. Saturn's metal is lead *and* iron; decans have two rival rulers;
-the Emperor is He *and* Tzaddi — each value cited to source, tradition, and
-category. Structured facts only; no copied prose; no personal data.
+9,726 typed edges, 131 explicit conflict records, epistemic tag on every
+edge, 4,095 page/chapter anchors. Saturn's metal is lead *and* iron;
+decans have two rival rulers; the Emperor is He *and* Tzaddi — each value
+cited to source, tradition, and category. Honest composition: 231 edges
+are combinatorial Gates pairs and 1,768 mythology edges are labelled
+associated-mentions, not curated associations (see
+`dataset/MERGE_V0.2_REPORT.md`). Structured facts only; no copied prose;
+no personal data.
 
 ## Companion project
 

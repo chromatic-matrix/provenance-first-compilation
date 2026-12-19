@@ -12,24 +12,43 @@ each value shipped with its source, page anchor, tradition, and epistemic
 category. "Corresponds to" never means "is identical to."
 
 ## Contents
-- `edges.json` — 1,733 typed edges + 13 explicit conflict records
-  (v0.1.0, generated 2026-12-18)
+- `edges.json` — 9,726 typed edges + 131 explicit conflict records
+  (v0.2.0, generated 2026-12-19; v0.1.0 clusters A–H plus merged
+  clusters I–Z — see `MERGE_V0.2_REPORT.md`)
+- `clusters/` — 20 cluster extraction JSONs + mining reports (I–Z),
+  including structured records that are honestly not edges
 - `SCHEMA.md` — record format, epistemic categories, provenance discipline
 
-## Composition (v0.1.0)
+## Composition (v0.2.0)
 | Cluster | Edges |
 |---|---|
-| H Kabbalah (sephiroth, paths, 231 Gates) | 493 |
-| D Astrology (signs, dignities, decans ×2 schemes, mansions, Behenian) | 399 |
-| F Picatrix mansions/garments + Cunningham herbs | 333 |
-| E Tarot / mythology / alphabets | 224 |
-| B Solomonic pentacles by need | 125 |
-| A Correspondence classics (Agrippa/777/Picatrix) | 105 |
-| G Sacred geometry | 54 |
+| M Mythology (figures, kinship, associated-mentions) | 3,746 |
+| A–H v0.1.0 subtotal (correspondences, pentacles, astrology, tarot, Picatrix/herbs, geometry, Kabbalah) | 1,733 |
+| L Crystals/minerals | 1,020 |
+| O Geomancy (4 rival schemes) | 399 |
+| X Egyptian/Celtic/Norse | 381 |
+| S Witchcraft/Wicca/Pagan | 325 |
+| K Alphabets/runes | 328 |
+| T Chakra/yoga/meditation | 276 |
+| J Divination/crystal | 273 |
+| R Angels/demons/grimoires | 237 |
+| W Shamanism/healing/Reiki | 161 |
+| I Sound/movement | 153 |
+| P Lenormand/numerology | 136 |
+| Z I Ching/Tao | 124 |
+| U Hermetic/Rosicrucian/Theosophy | 119 |
+| N Godwin/Zohar/Fulcanelli/Waite | 108 |
+| Y Sigil/chaos/ceremonial | 62 |
+| V Dream/astral/lucid | 54 |
+| J Sound | 36 |
+| I Alchemy | 30 |
+| Q Man Myth & Magic/Ferguson/Bardon | 25 |
 
-Note: 231 of the H edges are the combinatorial letter pairs of the
-231 Gates schema. Excluding them, the dataset still holds 1,502
-source-extracted edges.
+Honest composition notes: 231 of the H edges are combinatorial 231 Gates
+letter pairs; 1,768 of the M edges are `associated_*_mention` keyword
+mentions inside encyclopedia entries (labelled as mentions, not curated
+associations) and 1,119 are pantheon classifications. 4,095 edges carry
+page/chapter anchors. Non-edge structured records remain in `clusters/`.
 
 ## What this is not
 - No copied book prose — structured facts only, cited.
