@@ -1,0 +1,70 @@
+name: Validate
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install validation dependencies
+        run: pip install jsonschema
+
+      - name: Validate JSON files and schemas
+        run: |
+          python3 - <<'PY'
+          import csv, glob, json, sys
+          import jsonschema
+
+          failures = []
+
+          # 1. Every JSON file in the repo must parse.
+          json_files = sorted(glob.glob("**/*.json", recursive=True))
+          for path in json_files:
+              try:
+                  with open(path, encoding="utf-8") as fh:
+                      json.load(fh)
+              except Exception as exc:
+                  failures.append(f"JSON parse failed: {path}: {exc}")
+
+          # 2. Every JSON Schema in system/SCHEMAS must itself be a valid schema.
+          schema_files = sorted(glob.glob("system/SCHEMAS/*.schema.json"))
+          if not schema_files:
+              failures.append("No schema files found under system/SCHEMAS/")
+          for path in schema_files:
+              try:
+                  with open(path, encoding="utf-8") as fh:
+                      schema = json.load(fh)
+                  validator = jsonschema.validators.validator_for(schema)
+                  validator.check_schema(schema)
+              except Exception as exc:
+                  failures.append(f"Schema invalid: {path}: {exc}")
+
+          # 3. The CSV source catalog template must parse with a header row.
+          csv_files = sorted(glob.glob("**/*.csv", recursive=True))
+          for path in csv_files:
+              try:
+                  with open(path, encoding="utf-8", newline="") as fh:
+                      rows = list(csv.reader(fh))
+                  if not rows or not any(rows[0]):
+                      failures.append(f"CSV has no header row: {path}")
+              except Exception as exc:
+                  failures.append(f"CSV parse failed: {path}: {exc}")
+
+          print(f"Checked {len(json_files)} JSON files, {len(schema_files)} schemas, {len(csv_files)} CSV files.")
+          if failures:
+              print("\n".join(failures))
+              sys.exit(1)
+          print("All validations passed.")
+          PY
